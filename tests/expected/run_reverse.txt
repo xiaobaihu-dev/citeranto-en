@@ -1,0 +1,88 @@
+exit 0
+Citeranto <version> - to-zotero
+Document: en.docx
+  18 citations (EndNote 18); 0 bibliographies
+  18 different references cited
+  Note: reading EndNote citations is new; please check the converted document.
+  Note: Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import file holds every reference: importing it would duplicate the ones you already have. Give the database (--zotero-db, or "Zotero database" in the window; Zotero shows its folder under Settings > Advanced > Files and Folders), or a CSL JSON export of your library.
+  Note: EndNote does not keep the Abstract, Notes and Research Notes fields in Word documents, so the references from EndNote citations come without them. To have them in Zotero, export the EndNote library as XML (File > Export), import that file into Zotero (File > Import), and run this again: the citations are then linked to those Zotero items.
+Written: en_Zotero.docx
+Written: en_Zotero_import.json (18 references not linked to your Zotero library)
+Written: en_Zotero_tags.js (keywords of 2 references)
+      To add them as Zotero tags: first import the .json file; then in Zotero, Tools > Developer > Run JavaScript; paste the whole file; click Run. It only adds tags.
+Next: open the new file in Word and click Zotero > Refresh; choose a style when asked.
+      The citations work without your library (Zotero uses the data stored in them). To link them to your Zotero items, give Zotero's database and run again; import the .json file only for references that Zotero does not have, or it makes duplicates.
+Report saved: en_Zotero_report.txt
+
+--- itemData in the Zotero document
+{"authority": "Example Court", "container-title": "Example Court Reports", "container-title-short": "E.C.R.", "issued": {"date-parts": [[1990, 4, 3]]}, "journalAbbreviation": "E.C.R.", "note": "EndNote Subsidiary Author: Counsel, Carl\nEndNote Custom 1: filed note", "number": "1", "page": "345", "references": "Reheard 1991", "title": "Brown v. Example Board", "title-short": "Brown", "type": "legal_case", "volume": "12"}
+{"chapter-number": "12th Assembly", "container-title": "Example Code", "issued": {"date-parts": [[1985, 4, 2]]}, "note": "EndNote Publisher: Example Printing Office", "number": "99-9999", "references": "Amended 1995", "section": "201", "title": "Paper Sizes Act", "type": "legislation", "volume": "7"}
+{"author": [{"family": "Sponsor", "given": "Sam B."}], "authority": "Example Assembly", "chapter-number": "12th Assembly", "container-title": "E.B.", "issued": {"date-parts": [[2001]]}, "number": "1234", "references": "Referred to committee", "title": "Coloured Pencils Act", "type": "bill"}
+{"authority": "Example Assembly", "chapter-number": "12th Assembly, 1st session", "issued": {"date-parts": [[2005]]}, "note": "EndNote Custom 2: 12", "number": "12-34", "page": "120", "publisher": "Example Printing Office", "publisher-place": "Exampletown", "section": "Committee on Stationery", "title": "Review of the Paper Office", "type": "hearing"}
+{"authority": "Example Paper Agency", "container-title": "E.C.R.", "issued": {"date-parts": [[2011]]}, "note": "EndNote Reference Type: Legal Rule or Regulation\nEndNote Volume: 12\nEndNote ISBN/ISSN: RULE-2011-0001", "references": "Final rule 2012", "section": "12.34", "title": "General Envelope Regulations", "type": "legislation", "volume": "9"}
+{"author": [{"family": "Rivera", "given": "Ana M."}], "authority": "Example Patent Office", "call-number": "12/345,678", "issue": "EX 60/000,001", "issued": {"date-parts": [[2008, 5, 6]]}, "note": "EndNote Publisher: Paperworks Inc.\nEndNote Custom 4: Smith, Agent", "number": "EX 1,234,567 B2", "publisher-place": "United States", "references": "EX 1,111,111", "status": "Active", "title": "Method for folding paper with rulers", "type": "patent"}
+{"author": [{"literal": "Example Standards Organization"}], "genre": "International Standard", "issued": {"date-parts": [[2010]]}, "number": "STD 12345:2010", "publisher": "Example Standards Organization", "publisher-place": "Exampletown", "title": "Envelopes and boxes - Names of sizes", "type": "standard"}
+{"accessed": {"date-parts": [[2026, 10, 20]]}, "author": [{"literal": "ONSI"}], "container-title": "Example Stationers, Exampletown", "issued": {"date-parts": [[2026]]}, "title": "Online Sticker Index", "type": "webpage"}
+{"author": [{"literal": "Paper Office"}], "collection-number": "12", "collection-title": "Yearly Report Series", "genre": "Technical report", "issued": {"date-parts": [[1995]]}, "note": "EndNote Number: Doc 7", "number": "YR-1995-12", "publisher": "Example Printing Service", "title": "Yearly Report of the Paper Office", "type": "report"}
+{"DOI": "10.5555/bsr.2019", "author": [{"literal": "Register Team"}], "genre": "Table of sizes", "issued": {"date-parts": [[2019]]}, "number": "a1b2c3d4", "publisher": "Example Repository", "title": "Box Sizes Register", "type": "dataset", "version": "<date>"}
+{"author": [{"family": "Okonkwo", "given": "Ann"}], "genre": "PhD thesis", "issued": {"date-parts": [[2020]]}, "note": "EndNote Tertiary Author: Advisor, Pat\nEndNote Secondary Title: Example Department\nEndNote Volume: PhD", "number-of-pages": "212", "publisher": "Example University", "publisher-place": "Exampletown, EX", "title": "Pencil boxes in two sizes", "type": "thesis"}
+{"container-title": "On the Desk", "dimensions": "45 min", "director": [{"family": "Fischer", "given": "D."}], "genre": "Documentary", "issued": {"date-parts": [[2014]]}, "medium": "Streaming", "producer": [{"family": "Producer", "given": "Petra"}], "publisher": "Example Channel", "title": "Episode 3: Pencils", "type": "broadcast"}
+{"composer": [{"family": "Muster", "given": "Max van"}], "container-title": "The Songs", "editor": [{"family": "Beispiel", "given": "Eva von"}], "issued": {"date-parts": [[1901]]}, "medium": "CD", "publisher": "Example Records", "title": "Song No. 5", "type": "song"}
+{"author": [{"family": "Novik", "given": "Ivan"}], "collection-title": "Lecture Notes", "container-title": "Proceedings of ECP 4", "event-place": "Exampletown", "event-title": "Example Conference on Paper", "issued": {"date-parts": [[2012]]}, "page": "21-30", "publisher": "Example Press", "publisher-place": "Sampleton", "title": "Boxmaking trials", "type": "paper-conference"}
+{"ISSN": "1234-5679", "PMCID": "PMC123", "accessed": {"date-parts": [[2025, 1, 15]]}, "author": [{"family": "Doe", "given": "Jane"}], "container-title": "Pencils and Ribbons", "issue": "3", "issued": {"date-parts": [[2024]]}, "note": "EndNote Reference Type: Electronic Article", "number": "e1234", "title": "Online first paper", "type": "article-journal"}
+{"author": [{"family": "Moreau", "given": "Nina"}], "interviewer": [{"family": "Kim", "given": "Lee"}], "issued": {"date-parts": [[2021]]}, "medium": "Video call", "title": "On pencil boxes", "type": "interview"}
+{"author": [{"family": "Host", "given": "Hana"}], "collection-title": "Ribbon Talk", "dimensions": "35 min", "issued": {"date-parts": [[2022]]}, "medium": "MP3", "number": "42", "title": "Pencils in colour", "type": "broadcast"}
+{"author": [{"family": "Smith", "given": "Jane"}], "container-title": "Pencils and Ribbons", "contributor": [{"family": "Helper", "given": "Hal"}], "issued": {"date-parts": [[2020]]}, "license": "CC BY", "note": "My note\nsecond line", "page": "1-2", "publisher": "Example Press", "title": "Kept values come back", "type": "article-journal", "volume": "1"}
+
+--- Zotero import file (what Zotero keeps: fields + Extra)
+{"authority": "Example Court", "container-title": "Example Court Reports", "issued": {"date-parts": [[1990, 4, 3]]}, "note": "EndNote Subsidiary Author: Counsel, Carl\nEndNote Custom 1: filed note\ncontainer-title-short: E.C.R.\n[marker]", "number": "1", "page": "345", "references": "Reheard 1991", "title": "Brown v. Example Board", "title-short": "Brown", "type": "legal_case", "volume": "12"}
+{"chapter-number": "12th Assembly", "container-title": "Example Code", "issued": {"date-parts": [[1985, 4, 2]]}, "note": "EndNote Publisher: Example Printing Office\n[marker]", "number": "99-9999", "references": "Amended 1995", "section": "201", "title": "Paper Sizes Act", "type": "legislation", "volume": "7"}
+{"author": [{"family": "Sponsor", "given": "Sam B."}], "authority": "Example Assembly", "chapter-number": "12th Assembly", "container-title": "E.B.", "issued": {"date-parts": [[2001]]}, "note": "[marker]", "number": "1234", "references": "Referred to committee", "title": "Coloured Pencils Act", "type": "bill"}
+{"authority": "Example Assembly", "chapter-number": "12th Assembly, 1st session", "issued": {"date-parts": [[2005]]}, "note": "EndNote Custom 2: 12\n[marker]", "number": "12-34", "page": "120", "publisher": "Example Printing Office", "publisher-place": "Exampletown", "section": "Committee on Stationery", "title": "Review of the Paper Office", "type": "hearing"}
+{"container-title": "E.C.R.", "issued": {"date-parts": [[2011]]}, "note": "EndNote Reference Type: Legal Rule or Regulation\nEndNote Volume: 12\nEndNote ISBN/ISSN: RULE-2011-0001\nauthority: Example Paper Agency\n[marker]", "references": "Final rule 2012", "section": "12.34", "title": "General Envelope Regulations", "type": "legislation", "volume": "9"}
+{"author": [{"family": "Rivera", "given": "Ana M."}], "authority": "Example Patent Office", "call-number": "12/345,678", "issue": "EX 60/000,001", "issued": {"date-parts": [[2008, 5, 6]]}, "note": "EndNote Publisher: Paperworks Inc.\nEndNote Custom 4: Smith, Agent\n[marker]", "number": "EX 1,234,567 B2", "publisher-place": "United States", "references": "EX 1,111,111", "status": "Active", "title": "Method for folding paper with rulers", "type": "patent"}
+{"author": [{"literal": "Example Standards Organization"}], "genre": "International Standard", "issued": {"date-parts": [[2010]]}, "note": "[marker]", "number": "STD 12345:2010", "publisher": "Example Standards Organization", "publisher-place": "Exampletown", "title": "Envelopes and boxes - Names of sizes", "type": "standard"}
+{"accessed": {"date-parts": [[2026, 10, 20]]}, "author": [{"literal": "ONSI"}], "container-title": "Example Stationers, Exampletown", "issued": {"date-parts": [[2026]]}, "note": "[marker]", "title": "Online Sticker Index", "type": "webpage"}
+{"author": [{"literal": "Paper Office"}], "collection-number": "12", "collection-title": "Yearly Report Series", "genre": "Technical report", "issued": {"date-parts": [[1995]]}, "note": "EndNote Number: Doc 7\n[marker]", "number": "YR-1995-12", "publisher": "Example Printing Service", "title": "Yearly Report of the Paper Office", "type": "report"}
+{"DOI": "10.5555/bsr.2019", "author": [{"literal": "Register Team"}], "genre": "Table of sizes", "issued": {"date-parts": [[2019]]}, "note": "[marker]", "number": "a1b2c3d4", "publisher": "Example Repository", "title": "Box Sizes Register", "type": "dataset", "version": "<date>"}
+{"author": [{"family": "Okonkwo", "given": "Ann"}], "genre": "PhD thesis", "issued": {"date-parts": [[2020]]}, "note": "EndNote Tertiary Author: Advisor, Pat\nEndNote Secondary Title: Example Department\nEndNote Volume: PhD\n[marker]", "number-of-pages": "212", "publisher": "Example University", "publisher-place": "Exampletown, EX", "title": "Pencil boxes in two sizes", "type": "thesis"}
+{"container-title": "On the Desk", "dimensions": "45 min", "director": [{"family": "Fischer", "given": "D."}], "issued": {"date-parts": [[2014]]}, "medium": "Streaming", "note": "genre: Documentary\n[marker]", "producer": [{"family": "Producer", "given": "Petra"}], "publisher": "Example Channel", "title": "Episode 3: Pencils", "type": "broadcast"}
+{"composer": [{"family": "Muster", "given": "Max van"}], "issued": {"date-parts": [[1901]]}, "medium": "CD", "note": "editor: Beispiel || Eva von\ncontainer-title: The Songs\n[marker]", "publisher": "Example Records", "title": "Song No. 5", "type": "song"}
+{"author": [{"family": "Novik", "given": "Ivan"}], "collection-title": "Lecture Notes", "container-title": "Proceedings of ECP 4", "event-place": "Exampletown", "event-title": "Example Conference on Paper", "issued": {"date-parts": [[2012]]}, "note": "[marker]", "page": "21-30", "publisher": "Example Press", "publisher-place": "Sampleton", "title": "Boxmaking trials", "type": "paper-conference"}
+{"ISSN": "1234-5679", "PMCID": "PMC123", "accessed": {"date-parts": [[2025, 1, 15]]}, "author": [{"family": "Doe", "given": "Jane"}], "container-title": "Pencils and Ribbons", "issue": "3", "issued": {"date-parts": [[2024]]}, "note": "EndNote Reference Type: Electronic Article\nnumber: e1234\n[marker]", "title": "Online first paper", "type": "article-journal"}
+{"author": [{"family": "Moreau", "given": "Nina"}], "interviewer": [{"family": "Kim", "given": "Lee"}], "issued": {"date-parts": [[2021]]}, "medium": "Video call", "note": "[marker]", "title": "On pencil boxes", "type": "interview"}
+{"collection-title": "Ribbon Talk", "dimensions": "35 min", "issued": {"date-parts": [[2022]]}, "medium": "MP3", "note": "author: Host || Hana\n[marker]", "number": "42", "title": "Pencils in colour", "type": "broadcast"}
+{"author": [{"family": "Smith", "given": "Jane"}], "container-title": "Pencils and Ribbons", "contributor": [{"family": "Helper", "given": "Hal"}], "issued": {"date-parts": [[2020]]}, "license": "CC BY", "note": "My note\nsecond line\n[marker]", "page": "1-2", "publisher": "Example Press", "title": "Kept values come back", "type": "article-journal", "volume": "1"}
+
+--- tag script
+{
+ "marker:4cd842c76984": [
+  "red",
+  "blue"
+ ],
+ "marker:ab0c96374d6a": [
+  "database",
+  "stickers"
+ ]
+};
+
+--- and back to EndNote: the import file Citeranto writes from the Zotero document
+exit 3
+  Case                       keywords: ['red', 'blue'] -> []
+  Statute                    same
+  Bill                       same
+  Hearing                    same
+  Legal Rule or Regulation   same
+  Patent                     same
+  Standard                   same
+  Web Page                   access-date: '' -> '<date>'; keywords: ['database', 'stickers'] -> []
+  Report                     same
+  Dataset                    same
+  Thesis                     same
+  Film or Broadcast          same
+  Music                      same
+  Conference Proceedings     same
+  Electronic Article         access-date: '' -> '<date>'; periodical: {} -> {'full-title': 'Pencils and Ribbons', 'abbr-1': '', 'abbr-2': '', 'abbr-3': ''}
+  Interview                  type: 'Interview' -> 'Personal Communication'
+  Podcast                    custom5: '' -> 'MP3'; number: '42' -> ''; pages: '' -> '35 min'; section: '35 min' -> ''; type: 'Podcast' -> 'Film or Broadcast'; work-type: 'MP3' -> ''
+  Journal Article            periodical: {} -> {'full-title': 'Pencils and Ribbons', 'abbr-1': '', 'abbr-2': '', 'abbr-3': ''}

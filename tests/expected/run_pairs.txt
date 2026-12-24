@@ -1,0 +1,22 @@
+prepare 3
+convert 0
+   Library export: lib.xml (EndNote XML, 1 record)
+   Found in the library: 1 of 1 (1 by import marker)
+   Note: 1 reference in the Zotero bibliography is not cited in the text; EndNote will leave it out (add it in EndNote with Edit & Manage Citations > Sho
+   Note: citations 1 and 2 (the author, then the year with "Omit Author") became one EndNote "Author (Year)" citation.
+   Written: <work>/pairs/z_EndNote.docx
+   Next: open your EndNote library; open this file in Word; choose the style; click Update Citations and Bibliography.
+   Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+   Report saved: <work>/pairs/z_EndNote_report.txt
+   ['{Smith, 2020 #300@@author-year}', '{Smith, 2020 #300}']
+   paragraphs: ['Text {Smith, 2020 #300@@author-year}', 'Text ', 'Text {Smith, 2020 #300}', '']
+pairs 0
+   Library export: plib.xml (EndNote XML, 1 record)
+   Note: citations 1 and 2 (the author, then the year with "Omit Author") became one EndNote "Author (Year)" citation.
+   Note: citation 3: "author only" has no EndNote equivalent; written as a normal citation
+   Note: citation 5: "author only" has no EndNote equivalent; written as a normal citation
+   Written: <work>/pairs/p_EndNote.docx
+   Next: open your EndNote library; open this file in Word; choose the style; click Update Citations and Bibliography.
+   Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+   Report saved: <work>/pairs/p_EndNote_report.txt
+   paragraphs: ['Text {Smith, 2020 #11@25@author-year}', 'Text {Smith, 2020 #11} showed {, 2020 #11@25}', 'Text {Smith, 2020 #11}{, 2020 #11@25}'] | tab kept: True

@@ -1,0 +1,154 @@
+--- opened, no file yet
+task:    Convert to EndNote
+line:   [wait]
+Zotero options: on | For Zotero citations:
+box:    (empty)
+status: Choose a Word file, then click Run.
+second file: EndNote export (.xml) - leave empty the first time | (?) The first run writes a file to import into EndNote. Import it there, export your EndNote l
+--- an EndNote file while "Convert to EndNote" is chosen
+task:    Convert to Zotero
+line:   [note] Switched to "Convert to Zotero", which fits this file. 1 EndNote citation; no bibliography. Ready: click Run. See the notes below.
+Zotero options: greyed out | For Zotero citations (this file has none, so these are not used):
+box:    File: endnote.docx
+          Contains: 1 EndNote citation; no bibliography.
+          Note: Zotero's database: not found, so the citations will not be linked to the items you already have, and importing the import file would duplicate
+        Ready: click Run.
+status: Click Run, or read the notes first.
+second file: Zotero export (CSL JSON) - optional | (?) Usually leave it empty: the citations are linked to the items already in your Zotero libra
+--- then a Zotero file
+task:    Convert to EndNote
+line:   [ok] Switched to "Convert to EndNote", which fits this file. 1 Zotero citation; no bibliography. Ready: click Run.
+Zotero options: on | For Zotero citations:
+box:    File: zotero.docx
+          Contains: 1 Zotero citation; no bibliography.
+        Ready: click Run.
+status: Click Run.
+second file: EndNote export (.xml) - leave empty the first time | (?) The first run writes a file to import into EndNote. Import it there, export your EndNote l
+--- a Citavi file
+task:    Convert to EndNote
+line:   [ok] 5 Citavi citations (experimental); 1 bibliography. Ready: click Run.
+Zotero options: greyed out | For Zotero citations (this file has none, so these are not used):
+box:    File: citavi.docx
+          Contains: 5 Citavi citations (experimental); 1 bibliography.
+        Ready: click Run.
+status: Click Run.
+second file: EndNote export (.xml) - leave empty the first time | (?) The first run writes a file to import into EndNote. Import it there, export your EndNote l
+--- the same file after clicking "Convert to Zotero" (no switching back)
+task:    Convert to Zotero
+line:   [note] 5 Citavi citations (experimental); 1 bibliography. Ready: click Run. See the notes below.
+Zotero options: greyed out | For Zotero citations (this file has none, so these are not used):
+box:    File: citavi.docx
+          Contains: 5 Citavi citations (experimental); 1 bibliography.
+          Note: Zotero's database: not found, so the citations will not be linked to the items you already have, and importing the import file would duplicate
+        Ready: click Run.
+status: Click Run, or read the notes first.
+second file: Zotero export (CSL JSON) - optional | (?) Usually leave it empty: the citations are linked to the items already in your Zotero libra
+--- a file written by Convert to EndNote, not yet formatted by EndNote
+task:    Convert to Zotero
+line:   [stop] Nothing to convert: this file has 1 EndNote temporary citation that EndNote has not formatted yet, such as "{Smith, 2020 #12}". See below.
+Zotero options: on | For Zotero citations:
+box:    File: draft_EndNote.docx
+          Contains: no citations from a reference manager; no bibliography.
+          Note: The document has 1 EndNote temporary citation, such as "{Smith, 2020 #12}". EndNote has not formatted them yet, so they are plain text, not ci
+status: Not ready: see the notes below.
+second file: Zotero export (CSL JSON) - optional | (?) Usually leave it empty: the citations are linked to the items already in your Zotero libra
+--- a file downloaded from Google Docs
+task:    Convert to Zotero
+line:   [stop] Nothing to convert: this file has only links (Zotero citations from Google Docs), because it was downloaded from Google Docs. See below.
+Zotero options: on | For Zotero citations:
+box:    File: gdocs.docx
+          Contains: no citations from a reference manager; no bibliography.
+          Note: The text has 1 link to zotero.org/google-docs/... (Zotero citations from Google Docs). Likely reason: the document was downloaded from Google
+status: Not ready: see the notes below.
+second file: Zotero export (CSL JSON) - optional | (?) Usually leave it empty: the citations are linked to the items already in your Zotero libra
+--- a path pasted with quotes (Windows "Copy as path"): Word's own citations
+task:    Convert to Zotero
+line:   [note] 5 Word citations (made with Word's References > Insert Citation); 1 bibliography. Ready: click Run. See the notes below.
+Zotero options: greyed out | For Zotero citations (this file has none, so these are not used):
+box:    File: word.docx
+          Contains: 5 Word citations (made with Word's References > Insert Citation); 1 bibliography.
+          Note: Zotero's database: not found, so the citations will not be linked to the items you already have, and importing the import file would duplicate
+        Ready: click Run.
+status: Click Run, or read the notes first.
+second file: Zotero export (CSL JSON) - optional | (?) Usually leave it empty: the citations are linked to the items already in your Zotero libra
+--- a file that does not exist
+task:    Convert to Zotero
+line:   [stop] File not found: <work>/window/missing.docx
+Zotero options: on | For Zotero citations:
+box:    (empty)
+status: Choose a Word file, then click Run.
+second file: Zotero export (CSL JSON) - optional | (?) Usually leave it empty: the citations are linked to the items already in your Zotero libra
+--- Run (check only) on the Zotero file: the box shows the run
+task:    Convert to EndNote
+line:   [ok] Switched to "Convert to EndNote", which fits this file. 1 Zotero citation; no bibliography. Ready: click Run.
+Zotero options: on | For Zotero citations:
+box:    Citeranto <version> - to-endnote
+        Document: zotero.docx
+          1 citation (Zotero 1); 0 bibliographies
+          1 different reference cited
+status: Done.
+second file: EndNote export (.xml) - leave empty the first time | (?) The first run writes a file to import into EndNote. Import it there, export your EndNote l
+--- "Convert to Mendeley" with the same file
+task:    Convert to Mendeley
+line:   [ok] 1 Zotero citation; no bibliography. Ready: click Run.
+Zotero options: on | For Zotero citations:
+box:    File: zotero.docx
+          Contains: 1 Zotero citation; no bibliography.
+        Ready: click Run.
+status: Click Run.
+second file: Word file with Mendeley Cite citations - optional | (?) To link the citations to the references in your Mendeley library, give a Word file in whic
+--- notes that show only under the mouse
+Mendeley's, linked: Each citation is linked to the reference in your Mendeley library, as if you had inserted it with Mendeley Cit | gone after the mouse left: yes
+this document's, not linked: The citations keep the reference data this document has (types, access dates, italics...). Mendeley Cite forma | gone after the mouse left: yes
+Titles: italics as <i>...</i> (Mendeley  [ticked]: Mendeley keeps italics in a title only as <i>...</i> typed into the title. Mendeley Cite prints them in italic | gone: yes
+(?) marks shown for this task: 5
+last (?): Mendeley keeps italics in a title only as <i>...</i> typed into the title. Mendeley Cite prints them | gone: yes
+"Convert to Zotero": Writes Zotero citations, linked to the items your Zotero library already has, and a file to import t
+Run with "this document's, not linked" (check only): keeps the document's data
+--- an EndNote file while "Convert to Mendeley" is chosen (it stays chosen)
+task:    Convert to Mendeley
+line:   [ok] 1 EndNote citation; no bibliography. Ready: click Run.
+Zotero options: greyed out | For Zotero citations (this file has none, so these are not used):
+box:    File: endnote.docx
+          Contains: 1 EndNote citation; no bibliography.
+        Ready: click Run.
+status: Click Run.
+second file: Word file with Mendeley Cite citations - optional | (?) To link the citations to the references in your Mendeley library, give a Word file in whic
+status after the first run of "Convert to EndNote": The Word file is not written yet: do the steps under "Next" above, then run again.
+--- Convert to Word's own citations
+--- "Convert to Word's own citations" with a Zotero file
+task:    Convert to Word's own citations
+line:   [ok] 1 Zotero citation; no bibliography. Ready: click Run.
+Zotero options: on | For Zotero citations:
+box:    File: zotero.docx
+          Contains: 1 Zotero citation; no bibliography.
+        Ready: click Run.
+status: Click Run.
+second file: -
+options shown: ['Check only (write no files)']
+its note: Writes Word's own citations (References > Insert Citation) and puts the references into the document's source list (References > Manage Sources), so t ... | gone: yes
+--- a Word file with uncited sources in its source list
+option: shown True, ticked True
+its note: Word's bibliography lists every source in the document's source list (References > Manage Sources), cited or not. Ticked ... | gone: yes
+run with it unticked: the uncited source is left out
+a file without them: option shown False
+--- a Word file with Word citations side by side
+a Word file without them: option shown False
+option: shown True, ticked True
+its note: Word's own citations standing side by side, with only spaces between them, such as "(Smith, 2020) (Lee, 2019)". Ticked,  ... | gone: yes
+run with it ticked: 5 citations (Word 5), side-by-side note True
+run with it unticked: 9 citations (Word 9), side-by-side note False
+with "Convert to Word's own citations": option shown False
+Word file box: <work>/window/mixed.docx
+--- opened with a file (dropped onto citeranto.exe)
+task:    Convert to EndNote
+line:   [ok] 1 EndNote citation and 1 Zotero citation; no bibliography. Ready: click Run.
+Zotero options: on | For Zotero citations:
+box:    File: mixed.docx
+          Contains: 1 EndNote citation and 1 Zotero citation; no bibliography.
+        Ready: click Run. 1 EndNote citation will stay as it is.
+status: Click Run.
+second file: EndNote export (.xml) - leave empty the first time | (?) The first run writes a file to import into EndNote. Import it there, export your EndNote l
+"Convert to Zotero", first run: Done. To link the citations to your Zotero items: import the .json file into Zotero, then click Run again. | Linked to Zotero items: 0 of 1
+"Convert to Zotero", run again after the import: Done. | Linked to Zotero items: 1 of 1 (found by import marker 1)
+"Convert to Mendeley" without a file to link with: Done. To link the citations to your Mendeley references: once Mendeley has them, insert them with Mendeley Cite in a new Word document, save it, choose it as the second file, and click Run again.

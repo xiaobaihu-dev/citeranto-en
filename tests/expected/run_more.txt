@@ -1,0 +1,29 @@
+======== 14_all_caps | exit 1
+  Stopped: Citation in the text: this citation was damaged by Word's "All Caps" formatting. In Word, on the computer whose Zotero inserted it, click Zotero > Refresh, save, and run again.
+======== 15_bibliography_extras | exit 0
+  Found in the library: 1 of 1 (1 by DOI)
+  Note: 1 reference in the Zotero bibliography is not cited in the text; EndNote will leave it out (add it in EndNote with Edit & Manage Citations > Show Only in Bibliography).
+  Note: 1 entry in the Zotero bibliography was edited by hand; EndNote will generate it afresh.
+  Written: <work>/more/15/a_EndNote.docx
+  Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+  bibliography text left: False | kept _Ref123 bookmark: True | appendix paragraph kept: True
+======== 16_structures | exit 0
+  Found in the library: 1 of 1 (1 by DOI)
+  Written: <work>/more/16/a_EndNote.docx
+  Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+  text: ['{Smith, 2020 #11}', '{Smith, 2020 #11}'] | footnote: ['{Smith, 2020 #11@12}']
+  MyMark kept: 1 1 | comment kept: 1 1 1 | bold text kept: True
+======== 17_header | exit 1
+  Stopped: There are citations in word/header1.xml (headers, footers or comments). This program only converts the text, footnotes and endnotes. Move them, save, and run again.
+======== 18a_bookmarks | exit 1
+  Stopped: The Zotero citations are stored as bookmarks. In Word: Zotero > Document Preferences > store citations as "Fields", save, and run again.
+======== 18b_transfer | exit 1
+  Stopped: The document is in Zotero's transfer format. Open it in Word, click Zotero > Refresh, save, and run again.
+======== 18c_doc_file | exit 1
+  Stopped: <work>/more/18/c.docx is not a .docx file. Files saved as .doc, .rtf or with a password cannot be read. In Word: File > Save As > "Word Document (.docx)", without a password.
+======== 19_warnings | exit 0
+  Found in the library: 1 of 1 (1 by DOI)
+  Note: Track Changes is on in this document. Turn it off before updating citations in Word, or every update is recorded as a change.
+  Note: 1 paragraph already contains curly braces, which EndNote reads as citations, e.g. "Text Set {x | x > 0}". Change them, or set other Temporary Citation Delimiters in EndNote.
+======== 20_deleted_citation | exit 1
+  Stopped: A deleted citation is still kept as a tracked change in word/document.xml. In Word, accept or reject all changes (Review > Accept), save, and run again.

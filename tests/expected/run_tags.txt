@@ -1,0 +1,69 @@
+==================== no options | exit 3
+
+   Pencils in boxes       keywords=[] label='' notes=''
+   Pencils                keywords=[] label='' notes=''
+   Group report           keywords=[] label='' notes=''
+   Not in the database    keywords=[] label='' notes=''
+   Merged duplicate       keywords=[] label='' notes=''
+==================== all tags | exit 3
+  Zotero database: 4 of 5 references found (all tags -> Keywords).
+  (References from Mendeley, or Zotero items no longer in this Zotero database, get none.)
+   Pencils in boxes       keywords=['read', 'Ribbon making', '已看'] label='' notes=''
+   Pencils                keywords=['ribbon colours'] label='' notes=''
+   Group report           keywords=['read'] label='' notes=''
+   Not in the database    keywords=[] label='' notes=''
+   Merged duplicate       keywords=['merged'] label='' notes=''
+==================== only my own tags | exit 3
+  Zotero database: 4 of 5 references found (your own tags (not automatic ones) -> Keywords).
+  (References from Mendeley, or Zotero items no longer in this Zotero database, get none.)
+   Pencils in boxes       keywords=['read', '已看'] label='' notes=''
+   Pencils                keywords=[] label='' notes=''
+   Group report           keywords=['read'] label='' notes=''
+   Not in the database    keywords=[] label='' notes=''
+   Merged duplicate       keywords=['merged'] label='' notes=''
+==================== collections (Label) | exit 3
+  Zotero database: 4 of 5 references found (collections -> Label).
+  (References from Mendeley, or Zotero items no longer in this Zotero database, get none.)
+   Pencils in boxes       keywords=[] label='Thesis > Chapter 2' notes=''
+   Pencils                keywords=[] label='Thesis' notes=''
+   Group report           keywords=[] label='Group stuff' notes=''
+   Not in the database    keywords=[] label='' notes=''
+   Merged duplicate       keywords=[] label='Thesis' notes=''
+==================== tags + collections in notes | exit 3
+  Zotero database: 4 of 5 references found (all tags -> Keywords; collections -> Notes).
+  (References from Mendeley, or Zotero items no longer in this Zotero database, get none.)
+   Pencils in boxes       keywords=['read', 'Ribbon making', '已看'] label='' notes='Zotero collections: Thesis > Chapter 2'
+   Pencils                keywords=['ribbon colours'] label='' notes='Zotero collections: Thesis'
+   Group report           keywords=['read'] label='' notes='Zotero collections: Group stuff'
+   Not in the database    keywords=[] label='' notes=''
+   Merged duplicate       keywords=['merged'] label='' notes='Zotero collections: Thesis'
+==================== own tags + collections in keywords | exit 3
+  Zotero database: 4 of 5 references found (your own tags (not automatic ones) -> Keywords; collections -> Keywords).
+  (References from Mendeley, or Zotero items no longer in this Zotero database, get none.)
+   Pencils in boxes       keywords=['read', '已看', 'Zotero collection: Thesis > Chapter 2'] label='' notes=''
+   Pencils                keywords=['Zotero collection: Thesis'] label='' notes=''
+   Group report           keywords=['read', 'Zotero collection: Group stuff'] label='' notes=''
+   Not in the database    keywords=[] label='' notes=''
+   Merged duplicate       keywords=['merged', 'Zotero collection: Thesis'] label='' notes=''
+==================== notes | exit 3
+  Zotero database: 4 of 5 references found (child notes -> Research Notes).
+  (References from Mendeley, or Zotero items no longer in this Zotero database, get none.)
+   Pencils in boxes       keywords=[] label='' notes=''
+      research notes: '[marker] Source: http://zotero.org/users/42/items/AAAA1111\r\rZotero note:\rSummary\rPencils & buttons overlapping.\r- point one\r- point two'
+   Pencils                keywords=[] label='' notes=''
+      research notes: '[marker] Source: http://zotero.org/users/local/abcd/items/BBBB2222\r\rZotero note:\rtype: book\rpublisher: tricky'
+   Group report           keywords=[] label='' notes=''
+      research notes: '[marker] Source: http://zotero.org/groups/777/items/CCCC3333'
+   Not in the database    keywords=[] label='' notes=''
+      research notes: '[marker] Source: http://zotero.org/users/42/items/ZZZZ9999'
+   Merged duplicate       keywords=[] label='' notes=''
+      research notes: '[marker] Source: http://zotero.org/users/42/items/OLDD0001\r\rZotero note:\rMoved here by the merge'
+   kept read back: Pencils in boxes {}
+   kept read back: Pencils {}
+   kept read back: Group report {}
+   kept read back: Not in the database {}
+   kept read back: Merged duplicate {}
+==================== both tag options | exit 2
+citeranto to-endnote: error: argument --manual-tags: not allowed with argument --tags
+==================== missing database | exit 1
+Stopped: --zotero-db: not found: <work>/tags/nope.sqlite

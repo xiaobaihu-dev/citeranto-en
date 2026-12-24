@@ -1,0 +1,52 @@
+['Document: mc.docx', '  1 citation (Mendeley Cite 1); 1 bibliography', '  1 reference:']
+mendeley cite -> endnote 0 ['{Webb, 2021 #70@7}']
+  sdt left: 0 | bibliography text left: False
+mendeley cite -> zotero 0 [('zotero', '7', ['urn:citeranto:14fbe3d9e519'])] ['zotero']
+--check wrote files: 0
+second output: ['mc_EndNote.docx', 'mc_EndNote_2.docx']
+ascii console exit 0      1. 张 2020 "办公用纸常用尺寸的整理"
+RIS 0 ['Library export: lib.ris (RIS text, 1 record)', 'Found in the library: 1 of 1 (1 by DOI)']
+UTF-16 0 ['Found in the library: 1 of 1 (1 by DOI)']
+repeated numbers Stopped: Record numbers repeat in <work>/misc/dup.xml (11). The file may combine exports of different librarie
+two libraries Stopped: <work>/misc/two.xml mixes records from 2 EndNote libraries. Export from the one library you will use
+Zotero XML Stopped: The records in <work>/misc/zot.xml have no EndNote record numbers (made by: Zotero). Use a file that EndNote it
+Citeranto <version> - convert the citations in a Word file
+
+  1  Convert to EndNote   (from Zotero, Mendeley, Citavi or Word's own citations)
+  2  Convert to Zotero    (from EndNote, Mendeley, Citavi or Word's own citations)
+  3  Convert to Mendeley  (from Zotero, EndNote, Mendeley Desktop, Citavi or Word's own citations)
+  4  Convert to Word's own citations  (from Zotero, EndNote, Mendeley or Citavi)
+  5  Show what is in a document
+  6  Compare the bibliographies of two Word files
+interactive args: ['inspect', '<work>/misc/mc.docx']
+Citeranto <version> - convert the citations in a Word file
+
+  1  Convert to EndNote   (from Zotero, Mendeley, Citavi or Word's own citations)
+  2  Convert to Zotero    (from EndNote, Mendeley, Citavi or Word's own citations)
+  3  Convert to Mendeley  (from Zotero, EndNote, Mendeley Desktop, Citavi or Word's own citations)
+  4  Convert to Word's own citations  (from Zotero, EndNote, Mendeley or Citavi)
+  5  Show what is in a document
+  6  Compare the bibliographies of two Word files
+interactive args: ['to-word', '<work>/misc/mc.docx']
+Citeranto <version> - convert the citations in a Word file
+
+  1  Convert to EndNote   (from Zotero, Mendeley, Citavi or Word's own citations)
+  2  Convert to Zotero    (from EndNote, Mendeley, Citavi or Word's own citations)
+  3  Convert to Mendeley  (from Zotero, EndNote, Mendeley Desktop, Citavi or Word's own citations)
+  4  Convert to Word's own citations  (from Zotero, EndNote, Mendeley or Citavi)
+  5  Show what is in a document
+  6  Compare the bibliographies of two Word files
+interactive args: ['to-mendeley', '<work>/misc/mc.docx', '--keep-document-data']
+temporary citations, to-zotero 1
+  - The document has 2 EndNote temporary citations, such as "{Smith, 2020 #12;Lee, 2019 #7}". EndNote has not formatted them yet, so they are plain text, not citations. Likely reason: EndNote's Instant Formatting is off, "Convert to Unformatted Citations" was used, or the file was written by this program's "Convert to EndNote" (to-endnote). To format them, open the document in Word with your EndNote library open and click EndNote > Update Citations and Bibliography, then save.
+temporary citations, inspect 0
+  Note: The document has 2 EndNote temporary citations, such as "{Smith, 2020 #12;Lee, 2019 #7}". EndNote has not formatted them yet, so they are plain text, not citations. Likely reason: EndNote's Instant Formatting is off, "Convert to Unformatted Citations" was used, or the file was written by this program's "Convert to EndNote" (to-endnote). To format them, open the document in Word with your EndNote library open and click EndNote > Update Citations and Bibliography, then save.
+  Note: 1 paragraph already contains curly braces, which EndNote reads as citations, e.g. "Text A set {a, b} in the text.". Change them, or set other Temporary Citation Delimiters in EndNote.
+commands: [('to-endnote', True), ('to-zotero', True), ('to-mendeley', True), ('to-word', True), ('inspect', True), ('compare', True)]
+help to-endnote without explanation: []
+help to-zotero without explanation: []
+help to-mendeley without explanation: []
+help to-word without explanation: []
+help inspect without explanation: []
+help compare without explanation: []
+data warnings: ['"With neither": journal article with a volume but no pages or article number', '"Swapped": journal "J. Probe Res." and abbreviation "Journal of Probe Research" look swapped', '"English title": language is "zh-cn" but the title has no Chinese/Japanese/Korean text']

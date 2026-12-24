@@ -1,0 +1,16 @@
+prepare exit 3
+convert exit 0
+  3 different references cited
+Found in the library: 3 of 3 (3 by import marker)
+  All match.
+      Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+['{see \\Smith, 2020 #500@25, fig. 2}', '{ONSI, 2023 #501;, 2019 #502}', '{Smith, 2020 #500}']
+link exit 0
+  3 different references cited
+Linked to Zotero items: 3 of 3 (found by import marker 3)
+      title: document = Pencil repair; Zotero = Pencil sorting by colour
+  1 reference differs between the document and Zotero.
+  Note: 3 EndNote citations have different text in Word from what EndNote last wrote (citation 1 shows "1", EndNote wrote "(X)"). Likely reason: they were edited by hand in Word, or the document was not refreshed after a change (for example a new style or edited references). The conversion rebuilds citations from their reference data, so hand edits are not kept.
+Written: <work>/endnote/a/linked.docx
+[[['http://zotero.org/users/4242/items/ITEM0000']], [['http://zotero.org/users/4242/items/ITEM0001'], ['http://zotero.org/users/4242/items/ITEM0002']], [['http://zotero.org/users/4242/items/ITEM0000']]]
+skipped: tests/samples/mendeley_citations.docx (from https://github.com/jgm/pandoc/tree/main/test/docx) is not there

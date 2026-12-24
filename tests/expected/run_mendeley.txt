@@ -1,0 +1,238 @@
+==================== Zotero -> Mendeley Cite
+--- to-mendeley zotero.docx | exit 0
+  Linked to Mendeley references: 0 of 4
+  Note: citation 4 was edited by hand ("(Ferreira and Novik, 2019, my edit)"); it keeps that text as a Mendeley Cite "manual override", so Mendeley Cite will not change it.
+  Note: 1 entry in the Zotero bibliography is not cited in the text; Mendeley Cite lists only cited references, so it drops out when it updates the bibliography.
+  Note: Mendeley Cite is set to "APA 7th edition" in the new file. If you want another style, choose it in Mendeley Cite > Citation Settings; that formats every citation an
+  Note: citation 5 showed only the author ("Lund"); Mendeley Cite has no such citation, so it stays as plain text.
+  Written: zotero_Mendeley.docx (5 Mendeley Cite citations)
+  Written: zotero_Mendeley_import.xml (4 references not linked to your Mendeley library, in EndNote XML: Book 1, Journal Article 2, Web Page 1)
+  Next: 1. Word: open zotero_Mendeley.docx; References > Mendeley Cite (sign in). Click a citation: Mendeley Cite shows its references. To format everything again, choose a
+  2. If your Mendeley library does not have these references yet: Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose zotero_Mendeley_import
+  4 references are not linked to your Mendeley library; Mendeley Cite formats them from the data stored in the document.
+  3. To link them to your Mendeley references (optional), once your library has them: in a new Word document insert them all with Mendeley Cite (tick them, Insert citation)
+   "(Ferreira and Novik, 2019; Lund, 2001)" | Buttons in boxes=new; Sticker List=new | citeproc (Ferreira and Novik, 2019; Lund, 2001)
+   "(see Sizes Group, 2022, p. 12)" | Box Sizes Table=new locator:12 label:page prefix:see  | citeproc (see Sizes Group, 2022, p. 12)
+   "(张, 2020)" | 彩色画笔名称表整理=new | citeproc (张, 2020)
+   "(Ferreira and Novik, 2019, my edit)" | Buttons in boxes=new | citeproc (Ferreira and Novik, 2019, my edit) | MANUAL "(Ferreira and Novik, 2019, my edit)"
+   "(2001)" | Sticker List=new suppress-author:True | citeproc (2001)
+   bibliography: Ferreira, A., & Novik, J. (2019). Buttons in boxes. Box Notes, 4, 1-9. / Lund, P. (2001). Sticker List. North Press. / Sizes Group. (2022). Box Sizes Table (Version 2) [Data set]. | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 5 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+  compare: Bibliography: A has 3 entries, B has 3 entries. | 3 read the same; 0 differ only in capitals, punctuation or spacing; 0 have the same words in another order; 0 have different words. | Citations in the text: A has 6, B has 5.
+  heading outside the Mendeley bibliography: True | section break after it: True | Zotero fields left: 0
+  import file: ['Journal Article', 'Book', 'Web Page', 'Journal Article'] | reads back: 4
+  tag JSON as JavaScript writes it (compact, characters as they are): True
+==================== the same again: round trip back to Zotero and EndNote
+--- to-zotero zotero_Mendeley.docx | exit 0
+  Written: zotero_Mendeley_Zotero.docx
+  Written: zotero_Mendeley_Zotero_import.json (4 references not linked to your Zotero library)
+    [('zotero', 2), ('zotero', 1), ('zotero', 1), ('zotero', 1), ('zotero', 1)] ['zotero']
+--- to-endnote zotero_Mendeley.docx | exit 3
+  Written: zotero_Mendeley_EndNote_import.xml (4 references: Book 1, Dataset 1, Journal Article 2)
+--- to-mendeley on a file that has only Mendeley Cite citations | exit 1
+  Stopped: The citations are Mendeley Cite citations already: there is nothing to convert.
+==================== linking: a Word file with Mendeley Cite citations gives the Mendeley ids
+--- to-mendeley zotero.docx ids.docx | exit 0
+  Mendeley Cite citations in ids.docx: 2 references
+  Linked to Mendeley references: 2 of 4 (1 found in ids.docx by DOI; 1 found in ids.docx by title and year)
+  number of authors: document = 2; Mendeley = 1
+  volume: document = 4; Mendeley = (empty)
+  pages: document = 1-9; Mendeley = (empty)
+  Note: citation 4 was edited by hand ("(Ferreira and Novik, 2019, my edit)"); it keeps that text as a Mendeley Cite "manual override", so Mendeley Cite will not change it.
+  Note: 1 entry in the Zotero bibliography is not cited in the text; Mendeley Cite lists only cited references, so it drops out when it updates the bibliography.
+  Note: Mendeley Cite is set to "APA 7th edition" in the new file. If you want another style, choose it in Mendeley Cite > Citation Settings; that formats every citation an
+  Note: citation 5 showed only the author ("Lund"); Mendeley Cite has no such citation, so it stays as plain text.
+  Written: zotero_Mendeley_2.docx (5 Mendeley Cite citations)
+  Written: zotero_Mendeley_import_2.xml (2 references not found in ids.docx, in EndNote XML: Journal Article 1, Web Page 1)
+  Next: 1. Word: open zotero_Mendeley_2.docx; References > Mendeley Cite (sign in). Click a citation: Mendeley Cite shows its references. To format everything again, choose
+  2. If your Mendeley library does not have these references yet: Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose zotero_Mendeley_import
+  2 references are not linked to your Mendeley library; Mendeley Cite formats them from the data stored in the document.
+  3. To link them to your Mendeley references (optional), once your library has them: in a new Word document insert them all with Mendeley Cite (tick them, Insert citation)
+   "(Ferreira and Novik, 2019; Lund, 2001)" | Buttons in boxes=M_ART; Sticker list=M_BOOK | citeproc (Ferreira and Novik, 2019; Lund, 2001)
+   "(see Sizes Group, 2022, p. 12)" | Box Sizes Table=new locator:12 label:page prefix:see  | citeproc (see Sizes Group, 2022, p. 12)
+   "(张, 2020)" | 彩色画笔名称表整理=new | citeproc (张, 2020)
+   "(Ferreira and Novik, 2019, my edit)" | Buttons in boxes=M_ART | citeproc (Ferreira and Novik, 2019, my edit) | MANUAL "(Ferreira and Novik, 2019, my edit)"
+   "(2001)" | Sticker list=M_BOOK suppress-author:True | citeproc (2001)
+   bibliography: Ferreira, A., & Novik, J. (2019). Buttons in boxes. Box Notes, 4, 1-9. / Lund, P. (2001). Sticker List. North Press. / Sizes Group. (2022). Box Sizes Table (Version 2) [Data set]. | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 5 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+  import file now holds only: ['Box Sizes Table', '彩色画笔名称表整理']
+--- a second file without Mendeley Cite citations | exit 1
+  Stopped: zotero.docx has no Mendeley Cite citations, so it gives no Mendeley ids. Give a Word file in which the references were inserted with Mendeley Cite (References >
+==================== an export of the Mendeley library says which references it has: only the others are imported
+--- to-mendeley zotero.docx mendeley_library.xml (Mendeley's own EndNote XML export) | exit 0
+  Mendeley export: mendeley_library.xml (EndNote XML, 2 references)
+  Already in your Mendeley library: 2 of 4 (0 linked, 2 found in the export by DOI 1, title and year 1); not in it: 2
+  Not in your Mendeley library:
+  Lund 2001 "Sticker List"
+  张 2020 "彩色画笔名称表整理"
+  Written: zotero_Mendeley_3.docx (5 Mendeley Cite citations)
+  Written: zotero_Mendeley_import_3.xml (2 references that your Mendeley library does not have, in EndNote XML: Book 1, Journal Article 1)
+  2. Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose zotero_Mendeley_import_3.xml. It holds only the 2 references your library does not
+  4 references are not linked to your Mendeley library; Mendeley Cite formats them from the data stored in the document.
+  3. To link them to your Mendeley references (optional), once your library has them: in a new Word document insert them all with Mendeley Cite (tick them, Insert citation)
+  import file holds only: ['Sticker List', '彩色画笔名称表整理']
+--- ids.docx and a RIS export together | exit 0
+  Linked to Mendeley references: 2 of 4 (1 found in ids.docx by DOI; 1 found in ids.docx by title and year)
+  Mendeley export: mendeley_library.ris (RIS, 2 references)
+  Already in your Mendeley library: 3 of 4 (2 linked, 1 found in the export by title and year 1); not in it: 1
+  Written: zotero_Mendeley_4.docx (5 Mendeley Cite citations)
+  Written: zotero_Mendeley_import_4.xml (1 reference that your Mendeley library does not have, in EndNote XML: Web Page 1)
+--- a BibTeX export | exit 1
+  Stopped: A BibTeX export cannot be read. In Mendeley Reference Manager, export the library as EndNote XML (or RIS) instead: File > Export All.
+==================== a document that already has Mendeley Cite citations (one fills its paragraph) and its settings
+  inspect: 3 citations (Mendeley Cite 1, Zotero 2); 2 bibliographies
+--- to-mendeley mixed.docx | exit 0
+  Linked to Mendeley references: 1 of 2 (1 from Mendeley Cite citations already in the document)
+  Note: the Mendeley Cite citations already in the document stay as they are.
+  Note: Mendeley Cite keeps this document's style, "IEEE".
+  Note: the document already has a Mendeley Cite bibliography; the old Zotero bibliography stays as plain text. Delete it in Word.
+  Written: mixed_Mendeley.docx (2 Mendeley Cite citations)
+  Written: mixed_Mendeley_import.xml (1 reference not linked to your Mendeley library, in EndNote XML: Book 1)
+  Next: 1. Word: open mixed_Mendeley.docx; References > Mendeley Cite (sign in). Click a citation: Mendeley Cite shows its references. To format everything again, choose a
+  2. If your Mendeley library does not have these references yet: Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose mixed_Mendeley_import.
+  1 reference is not linked to your Mendeley library; Mendeley Cite formats it from the data stored in the document.
+  3. To link it to your Mendeley references (optional), once your library has it: in a new Word document insert it with Mendeley Cite (tick it, Insert citation), save it, a
+   "(Ferreira and Novik, 2019)" | Buttons in boxes=M_OLD | citeproc (Ferreira and Novik, 2019)
+   "(Ferreira and Novik, 2019)" | Buttons in boxes=M_OLD | citeproc (Ferreira and Novik, 2019)
+   "(Lund, 2001)" | Sticker List=new | citeproc (Lund, 2001)
+   bibliography: Ferreira, A. (2019). Buttons in boxes. | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 3 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style ieee | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+  the old citation is unchanged: True
+--- to-zotero on it (a citation that fills its paragraph) | exit 0
+  Written: mixed_Mendeley_Zotero.docx
+  Written: mixed_Mendeley_Zotero_import.json (2 references not linked to your Zotero library)
+--- to-endnote on it (a citation that fills its paragraph) | exit 3
+  Written: mixed_Mendeley_EndNote_import.xml (2 references: Book 1, Journal Article 1)
+  the paragraph stays, with its properties: True | sdt left: 0
+==================== EndNote -> Mendeley Cite: "Author (Year)", "show only in bibliography", links to the bibliography
+--- to-mendeley endnote.docx | exit 0
+  Linked to Mendeley references: 0 of 4
+  Note: Mendeley Cite is set to "APA 7th edition" in the new file. If you want another style, choose it in Mendeley Cite > Citation Settings; that formats every citation an
+  Note: citation 2 ("Author (Year)" form): the name is now text, followed by a citation without the author.
+  Note: in citation 3, Lee 2019 "Buttons" was "show only in bibliography"; Mendeley Cite has no such option, so it is now cited in the text (delete it there if you do not w
+  Note: citation 3 showed no text; it shows "(Lee, 2019)" until Mendeley Cite formats it.
+  Note: citation 4 hides the year; Mendeley Cite cannot, so the year will show.
+  Note: EndNote does not keep the Abstract, Notes and Research Notes fields in Word documents, so the references from EndNote citations come without them. To have them in M
+  Written: endnote_Mendeley.docx (4 Mendeley Cite citations)
+  Written: endnote_Mendeley_import.xml (4 references not linked to your Mendeley library, in EndNote XML: Journal Article 4)
+  Next: 1. Word: open endnote_Mendeley.docx; References > Mendeley Cite (sign in). Click a citation: Mendeley Cite shows its references. To format everything again, choose
+  2. If your Mendeley library does not have these references yet: Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose endnote_Mendeley_impor
+  4 references are not linked to your Mendeley library; Mendeley Cite formats them from the data stored in the document.
+  3. To link them to your Mendeley references (optional), once your library has them: in a new Word document insert them all with Mendeley Cite (tick them, Insert citation)
+   "1" | Paper clips=new | citeproc 1
+   "(2020)" | Pencil boxes=new suppress-author:True | citeproc (2020)
+   "(Lee, 2019)" | Buttons=new | citeproc (Lee, 2019)
+   "(Okafor)" | Stamps=new | citeproc (Okafor)
+   bibliography: (none) | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 4 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+  text: Text 1 | Text Smith (2020) | Text (Lee, 2019) | Text (Okafor) | field codes left: 0
+  EndNote keywords kept in the import file: True
+==================== Mendeley Desktop -> Mendeley Cite: the Mendeley document id is reused
+--- to-mendeley desktop.docx | exit 0
+  Linked to Mendeley references: 1 of 2 (1 from the links of Mendeley Desktop citations)
+  Written: desktop_Mendeley.docx (2 Mendeley Cite citations)
+  Written: desktop_Mendeley_import.xml (1 reference not linked to your Mendeley library, in EndNote XML: Book 1)
+   "(Ferreira and Novik, 2019)" | Buttons in boxes=DESKTOP_ID | citeproc (Ferreira and Novik, 2019)
+   "(Lund, 2001)" | Sticker List=new | citeproc (Lund, 2001)
+   bibliography: (none) | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 2 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+==================== citations in footnotes
+--- to-mendeley notes.docx | exit 0
+  Written: notes_Mendeley.docx (2 Mendeley Cite citations)
+  Written: notes_Mendeley_import.xml (2 references not linked to your Mendeley library, in EndNote XML: Book 1, Journal Article 1)
+   "(Ferreira and Novik, 2019)" | Buttons in boxes=new | citeproc (Ferreira and Novik, 2019)
+   "Lund, 2001, p. 7" | Sticker List=new locator:7 label:page | citeproc Lund, 2001, p. 7
+   bibliography: (none) | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 2 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+  in the footnote: ['See Lund, 2001, p. 7']
+==================== the import file is written for Mendeley: types it has, no access dates, fields within its limits
+  dataset         -> Web Page   (Mendeley Cite: webpage) | website/source 'Sizes Repository' | series '' | link ['https://doi.org/10.5555/bst.2'] | volume '' | number '' | access '' | authors 1, editors 0 | moved for length: - | notes: type: dataset; DOI: 10.5555/bst.2; URL: https://repo.example/bst; version: 2
+  software        -> Web Page   (Mendeley Cite: webpage) | website/source 'Code Hub' | series '' | link ['https://code.example/ribboncount'] | volume '' | number '' | access '' | authors 1, editors 0 | moved for length: - | notes: type: software; version: 1.2
+  webpage         -> Web Page   (Mendeley Cite: webpage) | website/source 'Pencil Society' | series '' | link ['https://pencil.example'] | volume '' | number '' | access '' | authors 0, editors 0 | moved for length: - | notes:
+  book            -> Book       (Mendeley Cite: book) | website/source '' | series '' | link [] | volume '' | number '' | access '' | authors 0, editors 1 | moved for length: - | notes: collection-title: Box Series; collection-number: 12
+  article-journal -> Journal Article (Mendeley Cite: article-journal) | website/source 'Box Notes' | series '' | link [] | volume '' | number '' | access '' | authors 2, editors 0 | moved for length: ['Short Title', 'Volume'] | notes: Short Title: Buttons Buttons Buttons Buttons Buttons Buttons Buttons Buttons Buttons; Volume: 4, supplement 2 (conference abstracts)
+==================== linking to poorer Mendeley data: what the bibliography will show; or keep the document's data
+--- to-mendeley poor.docx poor_ids.docx | exit 0
+  Linked to Mendeley references: 3 of 3 (2 found in poor_ids.docx by title and year; 1 found in poor_ids.docx by DOI)
+  in the bibliography: the title in Mendeley has lost its italics
+  in the bibliography: Mendeley has no journal abbreviation for it, so styles that abbreviate journal names print it in full
+  in the bibliography: Mendeley has it as Generic or Computer Program (CSL "article"), which Nature, Harvard and Chicago styles print as a preprint ("Preprint at https://..
+  in the bibliography: its Volume and Issue in Mendeley hold the access date (EndNote keeps a web page's access date in its Volume and Number, and Mendeley imported them as
+  With Mendeley's data the bibliography will show: the title without its italics for 1 reference; the journal name in full for 1 reference; "Preprint at" (Generic in Mendel
+  Written: poor_Mendeley.docx (1 Mendeley Cite citation)
+   "(Ferreira and Novik, 2019; Sizes Group, 2022; Sticker portal, 2025)" | Buttons of Example ribb…=M_ART; Box Sizes Table=M_DATA; Sticker portal=M_PAGE | citeproc (Ferreira and Novik, 2019; Sizes Group, 2022; Sticker portal, 2025)
+   bibliography: (none) | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 1 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+--- the same with --keep-document-data | exit 0
+  Found in your Mendeley library: 3 of 3 (2 found in poor_ids.docx by title and year; 1 found in poor_ids.docx by DOI)
+  Written: poor_kept.docx (1 Mendeley Cite citation)
+  The citations keep this document's data (--keep-document-data): Mendeley Cite formats them from it, and Refresh References does not change them. If you cite one of these
+   "(Ferreira and Novik, 2019; Sizes Group, 2022; Sticker portal, 2025)" | Buttons of Example ribb…=new; Box Sizes Table=new; Sticker portal=new | citeproc (Ferreira and Novik, 2019; Sizes Group, 2022; Sticker portal, 2025)
+   bibliography: (none) | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 1 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+  kept data: [('article-journal', 'Box Not.', False), ('dataset', '', False), ('webpage', '', True)]
+==================== "exclude author" on a reference without an author, in a numbered style (EndNote sets it itself)
+--- to-mendeley anon.docx | exit 0
+  Note: 1 reference without an author had "exclude author" set in citations shown as numbers. That shows nothing in a numbered style, and EndNote sets it by itself for such
+  Written: anon_Mendeley.docx (2 Mendeley Cite citations)
+  Written: anon_Mendeley_import.xml (3 references not linked to your Mendeley library, in EndNote XML: Journal Article 2, Web Page 1)
+   "1, 2" | Paper clips=new; Sticker portal=new | citeproc 1, 2
+   "3" | Buttons=new suppress-author:True | citeproc 3
+   bibliography: (none) | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 2 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+--- to-mendeley anon_ad.docx | exit 0
+  Written: anon_ad_Mendeley.docx (1 Mendeley Cite citation)
+  Written: anon_ad_Mendeley_import.xml (1 reference not linked to your Mendeley library, in EndNote XML: Web Page 1)
+   "(2025)" | Sticker portal=new suppress-author:True | citeproc (2025)
+   bibliography: (none) | sdt ids unique: True
+   settings: word/webextensions/webextension1.xml | 1 citations, same as the text and in its order: True | keys ['citationID', 'properties', 'isEdited', 'manualOverride', 'citationTag', 'citationItems'] | style apa | dirty true
+   package: taskpanes 1, root link 1, types 1, 1
+--- to-zotero anon.docx | exit 0
+  Note: 1 reference without an author had "exclude author" set in citations shown as numbers. That shows nothing in a numbered style, and EndNote sets it by itself for such
+  Written: anon_Zotero.docx
+  Written: anon_Zotero_import.json (3 references not linked to your Zotero library)
+  Zotero citations, "suppress author": [[False, False], [True]]
+--- to-endnote with a reference without an author | exit 3
+  Written: anon_z_EndNote_import.xml (1 reference: Web Page 1)
+--- ... and with the EndNote export | exit 0
+  Note: 1 reference has no author ("Sticker portal" 2025), so its temporary citation has no name before the comma, as in {, 2025 #900}. EndNote takes a missing author as "E
+  Written: anon_z_EndNote.docx
+==================== a document that already has another add-in (its task pane), or an empty list of them
+--- to-mendeley addin_none.docx | exit 0
+  Written: addin_none_Mendeley.docx (1 Mendeley Cite citation)
+  Written: addin_none_Mendeley_import.xml (1 reference not linked to your Mendeley library, in EndNote XML: Book 1)
+  task panes: 1 | linked: ['webextension2.xml'] | Mendeley settings in: ['word/webextensions/webextension2.xml']
+--- to-mendeley addin_other.docx | exit 0
+  Written: addin_other_Mendeley.docx (1 Mendeley Cite citation)
+  Written: addin_other_Mendeley_import.xml (1 reference not linked to your Mendeley library, in EndNote XML: Book 1)
+  task panes: 2 | linked: ['webextension1.xml', 'webextension2.xml'] | Mendeley settings in: ['word/webextensions/webextension2.xml']
+==================== the style a document was in: Zotero's stored preferences (in two pieces, stored out of order), Word's own
+  Zotero: {'bookmarks': False, 'transfer': False, 'style': 'http://www.zotero.org/styles/ieee', 'delayed': True} ('ieee', False)
+--- to-mendeley zprefs.docx | exit 0
+  Note: Mendeley Cite is set to "APA 7th edition" in the new file (the document was in "ieee"). If you want another style, choose it in Mendeley Cite > Citation Settings; t
+==================== --check, and what the window says
+  --check: exit 0 | files written: 0
+  window, zotero.docx, to-mendeley: [ok] 6 Zotero citations; 1 bibliography. Ready: click Run.
+  window, mixed_Mendeley.docx, to-mendeley: [stop] 3 Mendeley Cite citations: they are Mendeley's already. To move them to Zotero or EndNote, choose that task.
+  window, zotero_Mendeley.docx, to-zotero: [note] 5 Mendeley Cite citations; 1 bibliography. Ready: click Run. See the notes below.
+  window, endnote.docx, to-mendeley: [ok] 4 EndNote citations; no bibliography. Ready: click Run.
+==================== italics in titles: <i> typed into the title, or --plain-titles
+--- to-mendeley ital.docx  | exit 0
+  Written: ital_Mendeley.docx (1 Mendeley Cite citation)
+  Note: 1 title has italics, written as <i>...</i> typed into the title: Mendeley Cite prints them in italics in Word, but Mendeley's own list shows the tags. --plain-title
+  Written: ital_Mendeley_import.xml (1 reference not linked to your Mendeley library, in EndNote XML: Journal Article 1)
+  title in the import file: Card printing in <i>two colours</i> by hand
+--- to-mendeley ital.docx --plain-titles | exit 0
+  Written: ital_Mendeley.docx (1 Mendeley Cite citation)
+  Note: 1 title has italics or other formatting; with --plain-titles they go into Mendeley as plain text.
+  Written: ital_Mendeley_import.xml (1 reference not linked to your Mendeley library, in EndNote XML: Journal Article 1)
+  title in the import file: Card printing in two colours by hand

@@ -1,0 +1,601 @@
+== 1. Zotero item types
+--- Zotero -> EndNote, no library: exit 3 | Written: z_EndNote_import.xml (37 references: Artwork 1, Bill 1, Blog 1, Book 1, Book Section 1, Case 1, Computer Program 1, Conference Paper 1, Confe
+--- Zotero -> EndNote, with the records EndNote exported: exit 0 | Found in the library: 37 of 37 (37 by import marker) | Written: z_EndNote.docx
+--- EndNote -> Zotero: exit 0 | Written: ze_Zotero.docx | Written: ze_Zotero_import.json (37 references not linked to your Zotero library)
+--- Zotero -> Mendeley Cite: exit 0 | Written: z_Mendeley.docx (37 Mendeley Cite citations) | Note: Mendeley drops a thesis's university when it imports EndNote XML; after importing, add it in Mendeley (University) for FamAuthor 2021 "Title of  | Written: z_Mendeley_import.xml (37 references not linked to your Mendeley library, in EndNote XML: Bill 1, Book 1, Book Section 1, Case 1, Conference
+--- Mendeley Cite -> Zotero: exit 0 | Written: z_Mendeley_Zotero.docx | Written: z_Mendeley_Zotero_import.json (37 references not linked to your Zotero library)
+--- Mendeley Cite -> EndNote: exit 3 | Written: z_Mendeley_EndNote_import.xml (37 references: Artwork 1, Bill 1, Blog 1, Book 1, Book Section 1, Case 1, Computer Program 1, Conference Paper
+--- EndNote -> Mendeley Cite: exit 0 | Written: ze_Mendeley.docx (37 Mendeley Cite citations) | Written: ze_Mendeley_import.xml (37 references not linked to your Mendeley library, in EndNote XML: Bill 1, Book 1, Book Section 1, Case 1, Conference
+--- Zotero -> Word's own: exit 0 | Written: z_Word.docx (37 Word citations; 37 new sources in its source list)
+artwork: CSL graphic | EndNote Artwork, Research Notes keep archive, archive_location, event-place | Mendeley import as Web Page | back to Zotero as artwork | Word Art
+   Z>M(import)      type graphic -> webpage; -DOI; ~URL; -accessed; -archive; -archive_location; -call-number; -dimensions; -event-place; ~issued; -medium; -source; -extra text
+   Z>W              -abstract; -archive; -archive_location; -call-number; -dimensions; -event-place; ~language; -source
+audioRecording: CSL song | EndNote Music, Research Notes keep archive, archive_location, author, dimensions, original-author, translator | Mendeley import as Web Page | back to Zotero as audioRecording | Word SoundRecording
+   Z>M(import)      type song -> webpage; -DOI; -ISBN; ~URL; -accessed; -archive; -archive_location; -call-number; -collection-title; -composer; +container-title; -dimensions; ~issued; -medium; -number-of-volumes; -original-author; -publisher; -publisher-place; -source; -translator; -volume; -extra text
+   Z>W              -abstract; -archive; -archive_location; -call-number; -collection-title; -dimensions; ~language; -original-author; -source
+bill: CSL bill | EndNote Bill, Research Notes keep - | Mendeley import as Bill | back to Zotero as bill | Word Misc
+   Z>M(import)      -accessed; ~issued; -references; -extra text
+   Z>W              type bill -> document; -abstract; -authority; ~language; -number; -references; -section
+blogPost: CSL post-weblog | EndNote Blog, Research Notes keep ISSN, translator | Mendeley import as Web Page | back to Zotero as blogPost | Word DocumentFromInternetSite
+   Z>M(import)      type post-weblog -> webpage; -DOI; -ISSN; ~URL; -accessed; -genre; ~issued; -translator; -extra text
+   Z>W              type post-weblog -> webpage; -ISSN; -abstract; ~language
+book: CSL book | EndNote Book, Research Notes keep ISSN, archive, archive_location, medium, original-publisher, original-publisher-place | Mendeley import as Book | back to Zotero as book | Word Book
+   Z>M(import)      -ISSN; -accessed; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~issued; -medium; -number-of-pages; -number-of-volumes; -original-date; -original-publisher; -original-publisher-place; -source; -translator; -extra text
+   Z>W              -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~language; -number-of-pages; -original-date; -original-publisher; -original-publisher-place; -source
+bookSection: CSL chapter | EndNote Book Section, Research Notes keep ISSN, archive, archive_location, container-author, issued, medium, original-publisher, original-publisher-place | Mendeley import as Book Section | back to Zotero as bookSection | Word BookSection
+   Z>M(import)      -ISSN; -accessed; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -container-author; ~issued; -medium; -number-of-volumes; -original-date; -original-publisher; -original-publisher-place; -source; -translator; -extra text
+   Z>W              -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~language; -original-date; -original-publisher; -original-publisher-place; -source
+case: CSL legal_case | EndNote Case, Research Notes keep author | Mendeley import as Case | back to Zotero as case | Word Case
+   Z>M(import)      -accessed; ~issued; -references; -extra text
+   Z>W              -abstract; ~language; -references
+computerProgram: CSL software | EndNote Computer Program, Research Notes keep archive, archive_location, issued | Mendeley import as Web Page | back to Zotero as computerProgram | Word ElectronicSource
+   Z>M(import)      type software -> webpage; -DOI; -ISBN; ~URL; -accessed; -archive; -archive_location; -call-number; -collection-title; +container-title; -genre; ~issued; -medium; -publisher; -publisher-place; -source; -version; -extra text
+   Z>W              type software -> document; -abstract; -archive; -archive_location; -call-number; -collection-title; -source
+conferencePaper: CSL paper-conference | EndNote Conference Proceedings, Research Notes keep ISSN, archive, archive_location, collection-number, translator | Mendeley import as Conference Proceedings | back to Zotero as conferencePaper | Word ConferenceProceedings
+   Z>M(import)      -ISSN; -accessed; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~container-title; -event-place; -event-title; ~issued; -number-of-volumes; ~publisher-place; -source; -translator; -extra text
+   Z>W              -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -event-place; -event-title; ~language; -source
+dataset: CSL dataset | EndNote Dataset, Research Notes keep archive, archive_location, medium, number | Mendeley import as Web Page | back to Zotero as dataset | Word ElectronicSource
+   Z>M(import)      type dataset -> webpage; -DOI; ~URL; -accessed; -archive; -archive_location; -call-number; +container-title; -genre; ~issued; -medium; -number; -publisher; -publisher-place; -source; -version; -extra text
+   Z>W              type dataset -> document; -abstract; -archive; -archive_location; -call-number; ~language; -number; -source
+dictionaryEntry: CSL entry-dictionary | EndNote Dictionary, Research Notes keep archive, archive_location, collection-editor, collection-number, collection-title, issued | Mendeley import as Encyclopedia | back to Zotero as dictionaryEntry | Word BookSection
+   Z>M(import)      type entry-dictionary -> entry-encyclopedia; -accessed; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~issued; -number-of-volumes; -source; -translator; -extra text
+   Z>W              type entry-dictionary -> chapter; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~language; -source
+document: CSL document | EndNote Generic, Research Notes keep archive, archive_location, reviewed-author | Mendeley import as Generic | back to Zotero as document | Word Misc
+   Z>M(import)      type document -> article; -accessed; -archive; -archive_location; -call-number; -genre; ~issued; -reviewed-author; -source; -translator; -extra text
+   Z>W              -abstract; -archive; -archive_location; -call-number; ~language; -reviewed-author; -source
+email: CSL personal_communication | EndNote Personal Communication, Research Notes keep translator | Mendeley import as Generic | back to Zotero as letter | Word Misc
+   Z>M(import)      type personal_communication -> article; -accessed; ~issued; -recipient; -translator; -extra text
+   Z>W              type personal_communication -> document; -abstract; ~language; -recipient
+encyclopediaArticle: CSL entry-encyclopedia | EndNote Encyclopedia, Research Notes keep archive, archive_location, collection-editor, collection-number, collection-title | Mendeley import as Encyclopedia | back to Zotero as encyclopediaArticle | Word BookSection
+   Z>M(import)      -accessed; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~issued; -number-of-volumes; -source; -translator; -extra text
+   Z>W              type entry-encyclopedia -> chapter; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~language; -source
+film: CSL motion_picture | EndNote Film or Broadcast, Research Notes keep archive, archive_location, guest, host, narrator, script-writer, translator | Mendeley import as Film or Broadcast | back to Zotero as film | Word Film
+   Z>M(import)      -accessed; -archive; -archive_location; -call-number; -dimensions; -genre; -guest; -host; ~issued; -medium; -narrator; -performer; -producer; -script-writer; -source; -translator; -extra text
+   Z>W              -abstract; -archive; -archive_location; -call-number; -dimensions; -guest; -host; ~language; -narrator; -source
+forumPost: CSL post | EndNote Web Page, Research Notes keep type | Mendeley import as Web Page | back to Zotero as forumPost | Word DocumentFromInternetSite
+   Z>M(import)      type post -> webpage; -DOI; ~URL; -accessed; -genre; ~issued; -extra text
+   Z>W              type post -> webpage; -abstract; ~language
+hearing: CSL hearing | EndNote Hearing, Research Notes keep author | Mendeley import as Hearing | back to Zotero as hearing | Word Misc
+   Z>M(import)      -accessed; -authority; ~issued; -number-of-volumes; -references; -extra text
+   Z>W              type hearing -> document; -abstract; -authority; ~language; -number; -references; -section
+instantMessage: CSL personal_communication | EndNote Personal Communication, Research Notes keep - | Mendeley import as Generic | back to Zotero as letter | Word Misc
+   Z>M(import)      type personal_communication -> article; -accessed; ~issued; -recipient; -extra text
+   Z>W              type personal_communication -> document; -abstract; ~language; -recipient
+interview: CSL interview | EndNote Personal Communication, Research Notes keep archive, archive_location, interviewer, medium, translator, type | Mendeley import as Generic | back to Zotero as interview | Word Interview
+   Z>M(import)      type interview -> article; -accessed; -archive; -archive_location; -call-number; -interviewer; ~issued; -medium; -source; -translator; -extra text
+   Z>W              -abstract; -archive; -archive_location; -call-number; ~language; -source
+journalArticle: CSL article-journal | EndNote Journal Article, Research Notes keep archive, archive_location, collection-title, editor, part-title, publisher, publisher-place, reviewed-author, section, translator | Mendeley import as Journal Article | back to Zotero as journalArticle | Word JournalArticle
+   Z>M(import)      -PMCID; -PMID; -accessed; -archive; -archive_location; -call-number; -collection-title; -container-title-short; ~issued; -part-number; -part-title; -publisher; -publisher-place; -reviewed-author; -section; -source; -translator; -extra text
+   Z>W              -PMCID; -PMID; -abstract; -archive; -archive_location; -call-number; -collection-title; -container-title-short; ~language; -part-number; -part-title; -reviewed-author; -section; -source
+letter: CSL personal_communication | EndNote Personal Communication, Research Notes keep archive, archive_location, event-place, translator | Mendeley import as Generic | back to Zotero as letter | Word Misc
+   Z>M(import)      type personal_communication -> article; -accessed; -archive; -archive_location; -call-number; -event-place; -genre; ~issued; -recipient; -source; -translator; -extra text
+   Z>W              type personal_communication -> document; -abstract; -archive; -archive_location; -call-number; -event-place; ~language; -recipient; -source
+magazineArticle: CSL article-magazine | EndNote Magazine Article, Research Notes keep archive, archive_location, reviewed-author, translator | Mendeley import as Magazine Article | back to Zotero as magazineArticle | Word ArticleInAPeriodical
+   Z>M(import)      +ISBN; -ISSN; -accessed; -archive; -archive_location; -call-number; ~issued; -reviewed-author; -source; -translator; -extra text
+   Z>W              -abstract; -archive; -archive_location; -call-number; ~language; -reviewed-author; -source
+manuscript: CSL manuscript | EndNote Manuscript, Research Notes keep archive, archive_location, translator | Mendeley import as Generic | back to Zotero as manuscript | Word Misc
+   Z>M(import)      type manuscript -> article; -accessed; -archive; -archive_location; -call-number; -genre; +issue; ~issued; -number; -number-of-pages; -source; -translator; -extra text
+   Z>W              type manuscript -> document; -abstract; -archive; -archive_location; -call-number; ~language; -number; -number-of-pages; -source
+map: CSL map | EndNote Map, Research Notes keep archive, archive_location | Mendeley import as Web Page | back to Zotero as map | Word Art
+   Z>M(import)      type map -> webpage; -DOI; -ISBN; ~URL; -accessed; -archive; -archive_location; -call-number; -collection-editor; -collection-title; +container-title; -edition; -genre; ~issued; -publisher; -publisher-place; -scale; -source; -extra text
+   Z>W              type map -> graphic; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-title; ~language; -scale; -source
+newspaperArticle: CSL article-newspaper | EndNote Newspaper Article, Research Notes keep archive, archive_location, reviewed-author, translator | Mendeley import as Newspaper Article | back to Zotero as newspaperArticle | Word ArticleInAPeriodical
+   Z>M(import)      +ISBN; -ISSN; -accessed; -archive; -archive_location; -call-number; -issue; ~issued; -reviewed-author; -source; -translator; -extra text
+   Z>W              type article-newspaper -> article-magazine; -abstract; -archive; -archive_location; -call-number; ~language; -reviewed-author; -section; -source
+patent: CSL patent | EndNote Patent, Research Notes keep original-date, submitted | Mendeley import as Patent | back to Zotero as patent | Word Patent
+   Z>M(import)      -accessed; -call-number; -issue; ~issued; -original-date; -references; -status; -submitted; -extra text
+   Z>W              -abstract; -call-number; ~language; -original-date; -references; -status; -submitted
+podcast: CSL broadcast | EndNote Film or Broadcast, Research Notes keep collection-title, executive-producer, guest, host, number, script-writer, series-creator, translator, type | Mendeley import as Film or Broadcast | back to Zotero as podcast | Word Film
+   Z>M(import)      -accessed; -collection-title; +container-title; -dimensions; -executive-producer; -guest; -host; ~issued; -medium; -performer; -producer; -script-writer; -series-creator; -translator; -extra text
+   Z>W              type broadcast -> motion_picture; -abstract; -collection-title; -dimensions; -executive-producer; -guest; -host; ~language; -number; -series-creator
+preprint: CSL article | EndNote Journal Article, Research Notes keep archive, archive_location, collection-number, collection-title, editor, publisher, publisher-place, reviewed-author, translator, type | Mendeley import as Generic | back to Zotero as preprint | Word ElectronicSource
+   Z>M(import)      -accessed; -archive; -archive_location; -call-number; -collection-number; -collection-title; -genre; +issue; ~issued; -number; -reviewed-author; -source; -translator; -extra text
+   Z>W              type article -> document; -abstract; -archive; -archive_location; -call-number; -collection-number; -collection-title; ~language; -number; -reviewed-author; -source
+presentation: CSL speech | EndNote Conference Paper, Research Notes keep chair, collection-title, organizer, publisher-place, translator, type | Mendeley import as Conference Proceedings | back to Zotero as presentation | Word Misc
+   Z>M(import)      type speech -> paper-conference; -accessed; -chair; -collection-title; ~container-title; -event-title; -genre; ~issued; -organizer; -translator; -extra text
+   Z>W              type speech -> document; -abstract; -chair; -collection-title; -event-title; ~language; -organizer
+radioBroadcast: CSL broadcast | EndNote Film or Broadcast, Research Notes keep archive, archive_location, author, executive-producer, guest, host, number, script-writer, series-creator, translator, type | Mendeley import as Film or Broadcast | back to Zotero as radioBroadcast | Word Film
+   Z>M(import)      -accessed; -archive; -archive_location; -author; -call-number; -dimensions; -executive-producer; -guest; -host; ~issued; -medium; -performer; -producer; -script-writer; -series-creator; -source; -translator; -extra text
+   Z>W              type broadcast -> motion_picture; -abstract; -archive; -archive_location; -call-number; -container-title; -dimensions; -executive-producer; -guest; -host; ~language; -number; -series-creator; -source
+report: CSL report | EndNote Report, Research Notes keep ISBN, ISSN, archive, archive_location, editor, translator | Mendeley import as Report | back to Zotero as report | Word Report
+   Z>M(import)      -ISSN; -accessed; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -genre; ~issued; -source; -translator; -extra text
+   Z>W              -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~genre; ~language; -number; -source
+standard: CSL standard | EndNote Standard, Research Notes keep ISBN, archive, archive_location, authority, edition, editor, section, status, version | Mendeley import as Report | back to Zotero as standard | Word Misc
+   Z>M(import)      type standard -> report; -accessed; -archive; -archive_location; -authority; -call-number; -genre; ~issued; -number-of-pages; -part-number; -part-title; -section; -source; -status; -version; -extra text
+   Z>W              type standard -> document; -abstract; -archive; -archive_location; -authority; -call-number; ~language; -number; -number-of-pages; -part-number; -part-title; -section; -source; -status
+statute: CSL legislation | EndNote Statute, Research Notes keep author | Mendeley import as Statute | back to Zotero as statute | Word Misc
+   Z>M(import)      -accessed; ~issued; -references; -extra text
+   Z>W              type legislation -> document; -abstract; ~language; -number; -references; -section
+thesis: CSL thesis | EndNote Thesis, Research Notes keep ISBN, ISSN, archive, archive_location, collection-number, collection-title | Mendeley import as Thesis | back to Zotero as thesis | Word Report
+   Z>M(import)      -ISBN; -ISSN; -accessed; -archive; -archive_location; -call-number; -collection-number; -collection-title; -genre; ~issued; -number-of-pages; -publisher; -source; -extra text
+   Z>W              -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-number; -collection-title; ~language; -number-of-pages; -source
+tvBroadcast: CSL broadcast | EndNote Film or Broadcast, Research Notes keep archive, archive_location, executive-producer, guest, host, narrator, number, script-writer, series-creator, translator, type | Mendeley import as Film or Broadcast | back to Zotero as tvBroadcast | Word Film
+   Z>M(import)      -accessed; -archive; -archive_location; -call-number; -dimensions; -executive-producer; -guest; -host; ~issued; -medium; -narrator; -performer; -producer; -script-writer; -series-creator; -source; -translator; -extra text
+   Z>W              type broadcast -> motion_picture; -abstract; -archive; -archive_location; -call-number; -container-title; -dimensions; -executive-producer; -guest; -host; ~language; -narrator; -number; -series-creator; -source
+videoRecording: CSL motion_picture | EndNote Film or Broadcast, Research Notes keep ISBN, archive, archive_location, author, collection-title, executive-producer, guest, host, narrator, number-of-volumes, script-writer, translator, volume | Mendeley import as Film or Broadcast | back to Zotero as videoRecording | Word Film
+   Z>M(import)      -ISBN; -accessed; -archive; -archive_location; -author; -call-number; -collection-title; -dimensions; -executive-producer; -guest; -host; ~issued; -medium; -narrator; -number-of-volumes; -performer; -producer; -script-writer; -source; -translator; -volume; -extra text
+   Z>W              -abstract; -archive; -archive_location; -call-number; -collection-title; -dimensions; -executive-producer; -guest; -host; ~language; -narrator; -source
+webpage: CSL webpage | EndNote Web Page, Research Notes keep translator | Mendeley import as Web Page | back to Zotero as webpage | Word DocumentFromInternetSite
+   Z>M(import)      -accessed; -genre; ~issued; -translator; -extra text
+   Z>W              -abstract; ~language
+
+== 2. EndNote reference types
+--- EndNote -> Zotero: exit 0 | Written: e_Zotero.docx | Written: e_Zotero_import.json (55 references not linked to your Zotero library)
+--- EndNote -> Mendeley Cite: exit 0 | Written: e_Mendeley.docx (55 Mendeley Cite citations) | Written: e_Mendeley_import.xml (55 references not linked to your Mendeley library, in EndNote XML: Bill 1, Book 7, Book Section 2, Case 1, Conference
+--- back to EndNote, with the library: exit 0 | Found in the library: 55 of 55 (55 by DOI) | All match. | Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+--- Mendeley Cite -> EndNote, with the library: exit 0 | Found in the library: 55 of 55 (55 by DOI) | Written: e_Mendeley_EndNote.docx
+--- EndNote -> Word's own: exit 0 | Written: e_Word.docx (55 Word citations; 55 new sources in its source list)
+Aggregated Database: Zotero dataset | Mendeley import as Web Page | Word ElectronicSource
+   E>M(import)      type dataset -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; -container-title-short; -edition; -genre; ~issued; -number; -number-of-volumes; -page; -publisher; -publisher-place; -reviewed-title; -section; -source; -translator; -volume; -extra text
+   E>W>E            type dataset -> document; -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: type dataset -> document; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Generic
+Ancient Text: Zotero book | Mendeley import as Book | Word Book
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; -genre; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Book
+Artwork: Zotero artwork | Mendeley import as Web Page | Word Art
+   E>M(import)      type graphic -> webpage; -DOI; ~URL; -accessed; -call-number; +container-title; -container-title-short; -dimensions; -edition; ~issued; -medium; -publisher; -publisher-place; -reviewed-title; -source; -extra text
+   E>W>E            -abstract; -call-number; -container-title-short; -dimensions; ~language; -reviewed-title; -source; record: -abstract; record: -call-number; record: -container-title-short; record: -dimensions; record: ~language; record: -reviewed-title; record: -source
+Audiovisual Material: Zotero videoRecording | Mendeley import as Film or Broadcast | Word Film
+   E>M(doc)>E       -author; +director; record: -author; record: +director
+   E>M(import)      -ISBN; -accessed; -author; -call-number; -collection-editor; -collection-title; -container-title-short; -dimensions; +director; -genre; ~issued; -medium; -number-of-volumes; -performer; -reviewed-title; -source; -volume; -extra text
+   E>W>E            -abstract; -author; -call-number; -collection-editor; -collection-title; -container-title-short; -dimensions; +director; ~language; -number; -reviewed-title; -source; record: -abstract; record: -author; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: -dimensions; record: +director; record: ~language; record: -number; record: -reviewed-title; record: -source; written as Film or Broadcast
+Bill: Zotero bill | Mendeley import as Bill | Word Misc
+   E>M(import)      -accessed; -call-number; ~issued; -references; -reviewed-title; -source; -extra text
+   E>W>E            type bill -> document; -abstract; -authority; -call-number; ~language; -number; -references; -reviewed-title; -section; -source; record: type bill -> document; record: -abstract; record: -authority; record: -call-number; record: ~language; record: -number; record: -references; record: -reviewed-title; record: -section; record: -source; written as Generic
+Blog: Zotero blogPost | Mendeley import as Web Page | Word DocumentFromInternetSite
+   E>M(import)      type post-weblog -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -container-title-short; -edition; -genre; ~issued; -publisher; -publisher-place; -reviewed-title; -source; -extra text
+   E>W>E            type post-weblog -> webpage; -abstract; -call-number; -container-title-short; ~language; -reviewed-title; -source; record: type post-weblog -> webpage; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source; written as Web Page
+Book: Zotero book | Mendeley import as Book | Word Book
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; -genre; ~issued; -number-of-volumes; -reviewed-title; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; ~language; -reviewed-title; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-number; record: -collection-title; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source
+Book Section: Zotero bookSection | Mendeley import as Book Section | Word BookSection
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; -number-of-volumes; -reviewed-title; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; ~language; -reviewed-title; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-number; record: -collection-title; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source
+Case: Zotero case | Mendeley import as Case | Word Case
+   E>M(import)      -accessed; -call-number; -container-title-short; ~issued; -references; -reviewed-title; -source; -extra text
+   E>W>E            -abstract; -call-number; -container-title-short; ~language; -references; -reviewed-title; -source; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -references; record: -reviewed-title; record: -source
+Catalog: Zotero book | Mendeley import as Book | Word Book
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; -genre; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Book
+Chart or Table: Zotero artwork | Mendeley import as Web Page | Word Art
+   E>M(import)      type graphic -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; -container-title-short; -edition; -genre; ~issued; -number; -number-of-volumes; -page; -publisher; -publisher-place; -reviewed-title; -section; -source; -translator; -volume; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Artwork
+Classical Work: Zotero book | Mendeley import as Book | Word Book
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; -genre; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Book
+Computer Program: Zotero computerProgram | Mendeley import as Web Page | Word ElectronicSource
+   E>M(import)      type software -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; +container-title; -container-title-short; -edition; -genre; -medium; -publisher; -publisher-place; -reviewed-title; -source; -version; -extra text
+   E>W>E            type software -> document; -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -reviewed-title; -source; record: type software -> document; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source; written as Generic
+Conference Paper: Zotero conferencePaper | Mendeley import as Conference Proceedings | Word ConferenceProceedings
+   E>M(import)      -accessed; ~container-title; -event-place; -event-title; -genre; ~issued; ~publisher-place; -reviewed-title; -source; -extra text
+   E>W>E            -abstract; -event-place; -event-title; ~language; -reviewed-title; -source; record: -abstract; record: -event-place; record: -event-title; record: ~language; record: -reviewed-title; record: -source; written as Conference Proceedings
+Conference Proceedings: Zotero conferencePaper | Mendeley import as Conference Proceedings | Word ConferenceProceedings
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-title; ~container-title; -event-place; -event-title; ~issued; -number-of-volumes; ~publisher-place; -reviewed-title; -source; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -event-place; -event-title; ~language; -reviewed-title; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -event-place; record: -event-title; record: ~language; record: -reviewed-title; record: -source
+Dataset: Zotero dataset | Mendeley import as Web Page | Word ElectronicSource
+   E>M(import)      type dataset -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-title; -container-title-short; -genre; ~issued; -number; -publisher; -publisher-place; -reviewed-title; -source; -version; -extra text
+   E>W>E            type dataset -> document; -abstract; -call-number; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -source; record: type dataset -> document; record: -abstract; record: -call-number; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -source; written as Generic
+Dictionary: Zotero dictionaryEntry | Mendeley import as Encyclopedia | Word BookSection
+   E>M(import)      type entry-dictionary -> entry-encyclopedia; -accessed; -call-number; -container-title-short; -genre; -number; -number-of-volumes; -reviewed-title; -source; -translator; -version; -extra text
+   E>W>E            type entry-dictionary -> chapter; -abstract; -call-number; -container-title-short; ~language; -number; -reviewed-title; -source; record: type entry-dictionary -> chapter; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -source; written as Book Section
+Discussion Forum (newer EndNote): Zotero forumPost | Mendeley import as Web Page | Word DocumentFromInternetSite
+   E>Z(doc)>E       written as Web Page
+   E>Z(import)>E    written as Web Page
+   E>M(doc)>E       written as Web Page
+   E>M(import)      type post -> webpage; -DOI; ~URL; -accessed; -call-number; -container-title-short; -genre; ~issued; -original-author; -page; -publisher; -publisher-place; -reviewed-title; -source; -extra text
+   E>W>E            type post -> webpage; -abstract; -call-number; -container-title-short; ~language; -original-author; -reviewed-title; -source; record: type post -> webpage; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -original-author; record: -reviewed-title; record: -source; written as Web Page
+Edited Book: Zotero book | Mendeley import as Book | Word Book
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; -genre; ~issued; -number-of-volumes; -reviewed-title; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; ~language; -reviewed-title; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-number; record: -collection-title; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source
+Electronic Article: Zotero journalArticle | Mendeley import as Journal Article | Word JournalArticle
+   E>M(import)      -PMCID; -accessed; -container-title-short; -edition; -genre; -number; -publisher; -publisher-place; -reviewed-title; -source; -extra text
+   E>W>E            +ISBN; -ISSN; -PMCID; -abstract; -container-title-short; ~language; -number; -reviewed-title; -source; record: +ISBN; record: -ISSN; record: -PMCID; record: -abstract; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -source; written as Journal Article
+Electronic Book: Zotero book | Mendeley import as Book | Word Book
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; -genre; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Book
+Electronic Book Section: Zotero bookSection | Mendeley import as Book Section | Word BookSection
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; -genre; ~issued; -number-of-volumes; -reviewed-title; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; ~language; -reviewed-title; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-number; record: -collection-title; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source; written as Book Section
+Encyclopedia: Zotero encyclopediaArticle | Mendeley import as Encyclopedia | Word BookSection
+   E>M(import)      -accessed; -call-number; -container-title-short; ~issued; -number-of-volumes; -reviewed-title; -source; -translator; -extra text
+   E>W>E            type entry-encyclopedia -> chapter; -abstract; -call-number; -container-title-short; ~language; -reviewed-title; -source; record: type entry-encyclopedia -> chapter; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source; written as Book Section
+Equation: Zotero artwork | Mendeley import as Web Page | Word Art
+   E>M(import)      type graphic -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; -container-title-short; -edition; -genre; ~issued; -number; -number-of-volumes; -page; -publisher; -publisher-place; -reviewed-title; -section; -source; -translator; -volume; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Artwork
+Figure: Zotero artwork | Mendeley import as Web Page | Word Art
+   E>M(import)      type graphic -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; -container-title-short; -edition; -genre; ~issued; -number; -number-of-volumes; -page; -publisher; -publisher-place; -reviewed-title; -section; -source; -translator; -volume; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Artwork
+Film or Broadcast: Zotero tvBroadcast | Mendeley import as Film or Broadcast | Word Film
+   E>M(import)      type broadcast -> motion_picture; -accessed; -call-number; -dimensions; -genre; ~issued; -medium; -performer; -producer; -reviewed-title; -source; -extra text
+   E>W>E            type broadcast -> motion_picture; -abstract; -call-number; -container-title; -dimensions; ~language; -reviewed-title; -source; record: type broadcast -> motion_picture; record: -abstract; record: -call-number; record: -container-title; record: -dimensions; record: ~language; record: -reviewed-title; record: -source
+Generic: Zotero document | Mendeley import as Generic | Word Misc
+   E>M(import)      type document -> article; -accessed; -call-number; +chapter-number; -collection-editor; -collection-title; -container-title-short; -genre; +issue; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source
+Government Document: Zotero report | Mendeley import as Report | Word Report
+   E>M(import)      -accessed; -collection-title; -issue; ~issued; -reviewed-title; -section; -source; -extra text
+   E>W>E            -abstract; -collection-title; +genre; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -collection-title; record: +genre; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Report
+Grant: Zotero report | Mendeley import as Report | Word Report
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; -genre; ~issued; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; ~genre; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title; record: -container-title-short; record: ~genre; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Report
+Hearing: Zotero hearing | Mendeley import as Hearing | Word Misc
+   E>M(import)      -accessed; -authority; -call-number; ~issued; -number-of-volumes; -references; -reviewed-title; -source; -extra text
+   E>W>E            type hearing -> document; -abstract; -authority; -call-number; ~language; -number; -references; -reviewed-title; -section; -source; record: type hearing -> document; record: -abstract; record: -authority; record: -call-number; record: ~language; record: -number; record: -references; record: -reviewed-title; record: -section; record: -source; written as Generic
+Interview (newer EndNote): Zotero interview | Mendeley import as Generic | Word Interview
+   E>Z(doc)>E       written as Personal Communication
+   E>Z(import)>E    written as Personal Communication
+   E>M(doc)>E       written as Personal Communication
+   E>M(import)      type interview -> article; -accessed; -call-number; +chapter-number; -container-title-short; -director; -interviewer; +issue; ~issued; -medium; -number; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Personal Communication
+Journal Article: Zotero journalArticle | Mendeley import as Journal Article | Word JournalArticle
+   E>M(import)      -PMCID; -accessed; -call-number; -container-title-short; -genre; ~issued; -number; -part-number; -reviewed-title; -source; -extra text
+   E>W>E            +ISBN; -ISSN; -PMCID; -abstract; -call-number; -container-title-short; ~language; -number; -part-number; -reviewed-title; -source; record: +ISBN; record: -ISSN; record: -PMCID; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -number; record: -part-number; record: -reviewed-title; record: -source
+Legal Rule or Regulation: Zotero statute | Mendeley import as Statute | Word Misc
+   E>M(import)      -accessed; -authority; -call-number; -collection-editor; -edition; -genre; ~issued; -references; -reviewed-title; -source; -translator; -volume; -extra text
+   E>W>E            type legislation -> document; -abstract; -authority; -call-number; -collection-editor; ~language; -references; -reviewed-title; -section; -source; record: type legislation -> document; record: -abstract; record: -authority; record: -call-number; record: -collection-editor; record: ~language; record: -references; record: -reviewed-title; record: -section; record: -source; written as Generic
+Magazine Article: Zotero magazineArticle | Mendeley import as Magazine Article | Word ArticleInAPeriodical
+   E>M(import)      +ISBN; -ISSN; -accessed; -call-number; -container-title-short; -genre; ~issued; -reviewed-title; -source; -extra text
+   E>W>E            +ISBN; -ISSN; -abstract; -call-number; -container-title-short; ~language; -reviewed-title; -source; record: +ISBN; record: -ISSN; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source
+Manuscript: Zotero manuscript | Mendeley import as Generic | Word Misc
+   E>M(import)      type manuscript -> article; -accessed; -call-number; -container-title-short; -genre; +issue; ~issued; -number; -reviewed-title; -source; -extra text
+   E>W>E            type manuscript -> document; -abstract; -call-number; -container-title-short; ~language; -number; -reviewed-title; -source; record: type manuscript -> document; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -source; written as Generic
+Map: Zotero map | Mendeley import as Web Page | Word Art
+   E>M(import)      type map -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; +container-title; -container-title-short; -edition; -genre; ~issued; -publisher; -publisher-place; -reviewed-title; -scale; -source; -extra text
+   E>W>E            type map -> graphic; -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -reviewed-title; -scale; -source; record: type map -> graphic; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -reviewed-title; record: -scale; record: -source; written as Artwork
+Multimedia Application (newer EndNote): Zotero computerProgram | Mendeley import as Web Page | Word ElectronicSource
+   E>Z(doc)>E       written as Computer Program
+   E>Z(import)>E    written as Computer Program
+   E>M(doc)>E       written as Computer Program
+   E>M(import)      type software -> webpage; -DOI; ~URL; -accessed; -call-number; +container-title; -container-title-short; -contributor; -dimensions; -edition; -genre; ~issued; -medium; -publisher; -publisher-place; -source; -version; -extra text
+   E>W>E            type software -> document; -abstract; -call-number; -container-title-short; -contributor; -dimensions; ~language; -source; record: type software -> document; record: -abstract; record: -call-number; record: -container-title-short; record: -contributor; record: -dimensions; record: ~language; record: -source; written as Generic
+Music: Zotero audioRecording | Mendeley import as Web Page | Word SoundRecording
+   E>M(import)      type song -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; -composer; -edition; -genre; ~issued; -medium; -number-of-volumes; -page; -producer; -publisher; -publisher-place; -reviewed-title; -section; -source; -volume; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; ~language; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: ~language; record: -reviewed-title; record: -section; record: -source
+Newspaper Article: Zotero newspaperArticle | Mendeley import as Newspaper Article | Word ArticleInAPeriodical
+   E>M(import)      +ISBN; -ISSN; -accessed; -call-number; -genre; -issue; ~issued; -reviewed-title; -source; -extra text
+   E>W>E            type article-newspaper -> article-magazine; +ISBN; -ISSN; -abstract; -call-number; ~language; -reviewed-title; -section; -source; record: type article-newspaper -> article-magazine; record: +ISBN; record: -ISSN; record: -abstract; record: -call-number; record: ~language; record: -reviewed-title; record: -section; record: -source; written as Magazine Article
+Online Database: Zotero dataset | Mendeley import as Web Page | Word ElectronicSource
+   E>M(import)      type dataset -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -collection-editor; -collection-title; -container-title-short; -edition; -genre; ~issued; -number; -number-of-volumes; -page; -publisher; -publisher-place; -reviewed-title; -section; -source; -translator; -volume; -extra text
+   E>W>E            type dataset -> document; -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: type dataset -> document; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Generic
+Online Multimedia: Zotero webpage | Mendeley import as Web Page | Word DocumentFromInternetSite
+   E>M(import)      -accessed; -genre; -reviewed-title; -source; -volume; -extra text
+   E>W>E            -abstract; ~language; -reviewed-title; -source; record: -abstract; record: ~language; record: -reviewed-title; record: -source; written as Web Page
+Pamphlet: Zotero manuscript | Mendeley import as Generic | Word Misc
+   E>M(import)      type manuscript -> article; -accessed; -call-number; +chapter-number; -collection-editor; -collection-title; -container-title-short; -genre; +issue; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            type manuscript -> document; -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: type manuscript -> document; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Generic
+Patent: Zotero patent | Mendeley import as Patent | Word Patent
+   E>M(import)      -accessed; ~authority; -call-number; -genre; -issue; ~issued; -references; -reviewed-title; -source; -status; -extra text
+   E>W>E            -abstract; -call-number; -container-title; ~language; -references; -reviewed-title; -source; -status; record: -abstract; record: -call-number; record: -container-title; record: ~language; record: -references; record: -reviewed-title; record: -source; record: -status
+Personal Communication: Zotero letter | Mendeley import as Generic | Word Misc
+   E>M(import)      type personal_communication -> article; -accessed; -call-number; -container-title-short; -genre; ~issued; -recipient; -reviewed-title; -source; -extra text
+   E>W>E            type personal_communication -> document; -abstract; -call-number; -container-title-short; ~language; -recipient; -reviewed-title; -source; record: type personal_communication -> document; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -recipient; record: -reviewed-title; record: -source; written as Generic
+Podcast (newer EndNote): Zotero podcast | Mendeley import as Film or Broadcast | Word Film
+   E>Z(doc)>E       record: +genre; written as Film or Broadcast
+   E>Z(import)>E    record: +genre; written as Film or Broadcast
+   E>M(doc)>E       -author; +director; record: -author; record: +director; record: +genre; written as Film or Broadcast
+   E>M(import)      -ISBN; -accessed; -author; -call-number; -collection-title; +container-title; -container-title-short; -dimensions; +director; ~issued; -medium; -narrator; ~page; -producer; -reviewed-title; -source; -translator; -version; -extra text
+   E>W>E            type broadcast -> motion_picture; -abstract; -author; -call-number; -collection-title; -container-title-short; -dimensions; +director; ~language; -narrator; -number; -reviewed-title; -source; record: type broadcast -> motion_picture; record: -abstract; record: -author; record: -call-number; record: -collection-title; record: -container-title-short; record: -dimensions; record: +director; record: ~language; record: -narrator; record: -number; record: -reviewed-title; record: -source; written as Film or Broadcast
+Press Release (newer EndNote): Zotero report | Mendeley import as Report | Word Report
+   E>Z(doc)>E       record: +issue; written as Report
+   E>Z(import)>E    record: +issue; written as Report
+   E>M(doc)>E       record: +issue; written as Report
+   E>M(import)      -ISBN; -accessed; -call-number; -container-title; -container-title-short; -genre; ~issued; -number-of-pages; -producer; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -container-title; -container-title-short; ~language; -number-of-pages; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -container-title; record: -container-title-short; record: ~language; record: -number-of-pages; record: -reviewed-title; record: -section; record: -source; written as Report
+Report: Zotero report | Mendeley import as Report | Word Report
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; -genre; -issue; ~issued; -reviewed-title; -source; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-number; -collection-title; -container-title-short; ~genre; ~language; -number; -reviewed-title; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-number; record: -collection-title; record: -container-title-short; record: ~genre; record: ~language; record: -number; record: -reviewed-title; record: -source
+Serial: Zotero book | Mendeley import as Book | Word Book
+   E>M(import)      -accessed; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; -genre; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            -abstract; -call-number; -collection-editor; -collection-title; -container-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Book
+Social Media (newer EndNote): Zotero forumPost | Mendeley import as Web Page | Word DocumentFromInternetSite
+   E>Z(doc)>E       written as Web Page
+   E>Z(import)>E    written as Web Page
+   E>M(doc)>E       written as Web Page
+   E>M(import)      type post -> webpage; -DOI; -ISBN; ~URL; -accessed; -call-number; -container-title-short; -genre; ~issued; -original-author; -reviewed-title; -source; -extra text
+   E>W>E            type post -> webpage; -abstract; -call-number; -container-title-short; ~language; -original-author; -reviewed-title; -source; record: type post -> webpage; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -original-author; record: -reviewed-title; record: -source; written as Web Page
+Standard: Zotero standard | Mendeley import as Report | Word Misc
+   E>M(import)      type standard -> report; -accessed; -call-number; -container-title-short; -genre; ~issued; -part-number; -part-title; -reviewed-title; -source; -extra text
+   E>W>E            type standard -> document; -abstract; -call-number; -container-title-short; ~language; -number; -part-number; -part-title; -reviewed-title; -source; record: type standard -> document; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -number; record: -part-number; record: -part-title; record: -reviewed-title; record: -source; written as Generic
+Statute: Zotero statute | Mendeley import as Statute | Word Misc
+   E>M(import)      -accessed; -call-number; -container-title-short; ~issued; +publisher; +publisher-place; -references; -reviewed-title; -source; -extra text
+   E>W>E            type legislation -> document; -abstract; -call-number; -container-title-short; ~language; -number; -references; -reviewed-title; -section; -source; record: type legislation -> document; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -number; record: -references; record: -reviewed-title; record: -section; record: -source; written as Generic
+Television Episode (newer EndNote): Zotero tvBroadcast | Mendeley import as Film or Broadcast | Word Film
+   E>Z(doc)>E       written as Film or Broadcast
+   E>Z(import)>E    written as Film or Broadcast
+   E>M(doc)>E       written as Film or Broadcast
+   E>M(import)      -accessed; -call-number; -container-title-short; -dimensions; -genre; ~issued; -medium; -narrator; -producer; -reviewed-title; -script-writer; -source; -volume; -extra text
+   E>W>E            type broadcast -> motion_picture; -abstract; -call-number; -container-title; -container-title-short; -dimensions; ~language; -narrator; -number; -reviewed-title; -source; record: type broadcast -> motion_picture; record: -abstract; record: -call-number; record: -container-title; record: -container-title-short; record: -dimensions; record: ~language; record: -narrator; record: -number; record: -reviewed-title; record: -source; written as Film or Broadcast
+Thesis: Zotero thesis | Mendeley import as Thesis | Word Report
+   E>M(import)      -accessed; -call-number; -genre; +issue; ~issued; -number; -publisher; -reviewed-title; -source; -extra text
+   E>W>E            -abstract; -call-number; ~genre; ~language; -number; -reviewed-title; -source; record: -abstract; record: -call-number; record: ~genre; record: ~language; record: -number; record: -reviewed-title; record: -source
+Unpublished Work: Zotero manuscript | Mendeley import as Generic | Word Misc
+   E>M(import)      type manuscript -> article; -accessed; -call-number; +chapter-number; -collection-editor; -collection-title; -container-title-short; -genre; +issue; ~issued; -number; -number-of-volumes; -reviewed-title; -section; -source; -translator; -extra text
+   E>W>E            type manuscript -> document; -abstract; -call-number; -collection-editor; -collection-title; -container-title-short; ~language; -number; -reviewed-title; -section; -source; record: type manuscript -> document; record: -abstract; record: -call-number; record: -collection-editor; record: -collection-title; record: -container-title-short; record: ~language; record: -number; record: -reviewed-title; record: -section; record: -source; written as Generic
+Web Page: Zotero webpage | Mendeley import as Web Page | Word DocumentFromInternetSite
+   E>M(import)      -accessed; -call-number; -container-title-short; -genre; ~issued; -reviewed-title; -source; -extra text
+   E>W>E            -abstract; -call-number; -container-title-short; ~language; -reviewed-title; -source; record: -abstract; record: -call-number; record: -container-title-short; record: ~language; record: -reviewed-title; record: -source
+
+== 3. Mendeley types (the CSL Mendeley Cite gives them) -> Zotero and EndNote
+Mendeley Bill: read as publisher -> authority
+Mendeley Case: read as publisher -> authority
+Mendeley Hearing: read as container-title -> section; type speech -> hearing
+Mendeley Motion Picture: read as author -> director
+Mendeley Patent: read as publisher -> authority
+Mendeley Statute: read as publisher -> container-title
+Mendeley Television Broadcast: read as author -> director
+Mendeley Film, a TV episode from EndNote: read as author -> director; issue -> number; type motion_picture -> broadcast
+Mendeley Film in a series, no episode number: read as author -> director
+Mendeley Report, its number as ISBN: read as ISBN -> number
+Mendeley Book, its series number as issue: read as issue -> collection-number
+Mendeley Web Page, the website as abbreviation too: read as container-title-short -> -
+--- Mendeley Cite -> Zotero: exit 0 | Written: m_Zotero.docx | Written: m_Zotero_import.json (26 references not linked to your Zotero library)
+--- Mendeley Cite -> EndNote: exit 3 | Written: m_EndNote_import.xml (26 references: Bill 1, Book 2, Book Section 1, Case 1, Conference Proceedings 1, Encyclopedia 1, Film or Broadcast 4, G
+--- Mendeley Cite -> EndNote, with the records EndNote exported: exit 0 | Found in the library: 26 of 26 (26 by import marker) | All match.
+  Note: 4 references have no author ("Mendeley Bill" 2020; "Mendeley Case" 2020; "Mendeley Hearing" 2020; ...)
+--- Mendeley Cite -> Word's own: exit 0 | Written: m_Word.docx (26 Word citations; 26 new sources in its source list)
+Mendeley Bill (CSL bill): Zotero bill | EndNote Bill | Word Misc
+   M>W              type bill -> document; -abstract; -authority; ~language; -number
+Mendeley Book (CSL book): Zotero book | EndNote Book | Word Book
+   M>W              -abstract; -collection-title; ~language
+Mendeley Book Section (CSL chapter): Zotero bookSection | EndNote Book Section | Word BookSection
+   M>W              -abstract; ~language
+Mendeley Case (CSL legal_case): Zotero case | EndNote Case | Word Case
+   M>W              -abstract; ~language
+Mendeley Computer Program (CSL article): Zotero document | EndNote Generic | Word ElectronicSource
+   M>Z(doc)         type article -> document
+   M>Z(import)      type article -> document
+   M>E(file)        type article -> document
+   M>W              type article -> document; -abstract; ~language; -number
+Mendeley Conference Proceedings (CSL paper-conference): Zotero conferencePaper | EndNote Conference Proceedings | Word ConferenceProceedings
+   M>W              -abstract; ~language
+Mendeley Encyclopedia Article (CSL entry-encyclopedia): Zotero encyclopediaArticle | EndNote Encyclopedia | Word BookSection
+   M>W              type entry-encyclopedia -> chapter; -abstract; ~language
+Mendeley Generic (CSL article): Zotero document | EndNote Generic | Word ElectronicSource
+   M>Z(doc)         type article -> document
+   M>Z(import)      type article -> document
+   M>E(file)        type article -> document
+   M>W              type article -> document; -abstract; ~language
+Mendeley Generic preprint (CSL article): Zotero preprint | EndNote Journal Article | Word JournalArticle
+   M>Z(import)      -container-title; +publisher
+   M>W              type article -> article-journal; -abstract; ~language
+Mendeley Hearing (CSL hearing): Zotero hearing | EndNote Hearing | Word Misc
+   M>W              type hearing -> document; -abstract; ~language; -number; -section
+Mendeley Journal Article (CSL article-journal): Zotero journalArticle | EndNote Journal Article | Word JournalArticle
+   M>W              -abstract; ~language
+Mendeley Magazine Article (CSL article-magazine): Zotero magazineArticle | EndNote Magazine Article | Word ArticleInAPeriodical
+   M>W              -abstract; ~language
+Mendeley Motion Picture (CSL motion_picture): Zotero film | EndNote Film or Broadcast | Word Film
+   M>W              -abstract; ~language
+Mendeley Newspaper Article (CSL article-newspaper): Zotero newspaperArticle | EndNote Newspaper Article | Word ArticleInAPeriodical
+   M>W              type article-newspaper -> article-magazine; -abstract; ~language
+Mendeley Patent (CSL patent): Zotero patent | EndNote Patent | Word Patent
+   M>W              -abstract; ~language
+Mendeley Report (CSL report): Zotero report | EndNote Report | Word Report
+   M>W              -abstract; ~genre; ~language; -number
+Mendeley Statute (CSL legislation): Zotero statute | EndNote Statute | Word Misc
+   M>W              type legislation -> document; -abstract; ~language; -number
+Mendeley Television Broadcast (CSL broadcast): Zotero tvBroadcast | EndNote Film or Broadcast | Word Film
+   M>W              type broadcast -> motion_picture; -abstract; -container-title; ~language; -number
+Mendeley Thesis (CSL thesis): Zotero thesis | EndNote Thesis | Word Report
+   M>W              -abstract; ~language
+Mendeley Web Page (CSL webpage): Zotero webpage | EndNote Web Page | Word DocumentFromInternetSite
+   M>W              -abstract; ~language
+Mendeley Working Paper (CSL report): Zotero report | EndNote Report | Word Report
+   M>W              -abstract; -container-title; +genre; ~language; -number
+Mendeley Film, a TV episode from EndNote (CSL broadcast): Zotero tvBroadcast | EndNote Film or Broadcast | Word Film
+   M>W              type broadcast -> motion_picture; -abstract; -container-title; ~language; -number
+Mendeley Film in a series, no episode number (CSL motion_picture): Zotero film | EndNote Film or Broadcast | Word Film
+   M>E(file)        type motion_picture -> broadcast
+   M>W              -abstract; -container-title; ~language
+Mendeley Report, its number as ISBN (CSL report): Zotero report | EndNote Report | Word Report
+   M>W              -abstract; +genre; ~language; -number
+Mendeley Book, its series number as issue (CSL book): Zotero book | EndNote Book | Word Book
+   M>W              -abstract; -collection-number; -collection-title; ~language
+Mendeley Web Page, the website as abbreviation too (CSL webpage): Zotero webpage | EndNote Web Page | Word DocumentFromInternetSite
+   M>W              -abstract; ~language
+
+== 3b. Citavi reference types -> Zotero, EndNote, Mendeley Cite and Word
+  read from the document: 38 of 38 references
+--- Citavi -> Zotero: exit 0 | Written: cit_Zotero.docx | Written: cit_Zotero_import.json (38 references not linked to your Zotero library)
+--- Citavi -> EndNote: exit 3 | Written: cit_EndNote_import.xml (38 references: Book 7, Book Section 2, Case 1, Computer Program 2, Conference Paper 1, Conference Proceedings 1, Film
+--- Citavi -> Mendeley Cite: exit 0 | Written: cit_Mendeley.docx (38 Mendeley Cite citations) | Note: Mendeley drops a thesis's university when it imports EndNote XML; after importing, add it in Mendeley (University) for Rivera 2021 "Citavi Thesi | Written: cit_Mendeley_import.xml (38 references not linked to your Mendeley library, in EndNote XML: Book 7, Book Section 2, Case 1, Conference Procee
+--- Citavi -> Word's own: exit 0 | Written: cit_Word.docx (38 Word citations; 38 new sources in its source list)
+ArchiveMaterial: CSL manuscript | Zotero manuscript | EndNote Manuscript | Mendeley import as Generic | Word Misc
+   C>M(import)      type manuscript -> article; -accessed; -collection-title; -contributor; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              type manuscript -> document; -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+AudioBook: CSL book | Zotero book | EndNote Book | Mendeley import as Book | Word Book
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+AudioOrVideoDocument: CSL motion_picture | Zotero videoRecording | EndNote Film or Broadcast | Mendeley import as Film or Broadcast | Word Film
+   C>M(import)      -ISBN; -accessed; -collection-title; -contributor; ~issued; -number-of-pages; -number-of-volumes; -page; -volume; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+Book: CSL book | Zotero book | EndNote Book | Mendeley import as Book | Word Book
+   C>M(import)      -accessed; -collection-number; -collection-title; -contributor; ~issued; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-number; -collection-title; -contributor; ~language; -number-of-pages
+BookEdited: CSL book | Zotero book | EndNote Book | Mendeley import as Book | Word Book
+   C>M(import)      -accessed; -collection-number; -collection-title; -contributor; ~issued; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-number; -collection-title; -contributor; ~language; -number-of-pages
+Broadcast: CSL broadcast | Zotero podcast | EndNote Film or Broadcast | Mendeley import as Film or Broadcast | Word Film
+   C>M(import)      -ISBN; -accessed; -collection-title; +container-title; -contributor; -dimensions; ~issued; -number-of-pages; -number-of-volumes; ~page; -extra text
+   C>W              type broadcast -> motion_picture; -abstract; -collection-title; -contributor; -dimensions; ~language; -number; -number-of-pages
+CollectedWorks: CSL book | Zotero book | EndNote Book | Mendeley import as Book | Word Book
+   C>M(import)      -accessed; -collection-number; -collection-title; -contributor; ~issued; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-number; -collection-title; -contributor; ~language; -number-of-pages
+ComputerProgram: CSL software | Zotero computerProgram | EndNote Computer Program | Mendeley import as Web Page | Word ElectronicSource
+   C>M(import)      type software -> webpage; -DOI; -ISBN; ~URL; -accessed; -collection-title; +container-title; -contributor; -edition; ~issued; -number; -number-of-pages; -number-of-volumes; -page; -publisher; -publisher-place; -version; -volume; -extra text
+   C>W              type software -> document; -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+ConferenceProceedings: CSL book | Zotero book | EndNote Book | Mendeley import as Book | Word Book
+   C>M(import)      -accessed; -collection-number; -collection-title; -contributor; -event-place; -event-title; ~issued; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-number; -collection-title; -contributor; -event-place; -event-title; ~language; -number-of-pages
+Contribution: CSL chapter | Zotero bookSection | EndNote Book Section | Mendeley import as Book Section | Word BookSection
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+ContributionInLegalCommentary: CSL chapter | Zotero bookSection | EndNote Book Section | Mendeley import as Book Section | Word BookSection
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+CourtDecision: CSL legal_case | Zotero case | EndNote Case | Mendeley import as Case | Word Case
+   C>M(import)      -ISBN; -accessed; -collection-title; -contributor; -edition; ~issued; -number-of-pages; -number-of-volumes; -publisher; -publisher-place; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number-of-pages; -publisher
+File: CSL document | Zotero document | EndNote Generic | Mendeley import as Generic | Word Misc
+   C>M(import)      type document -> article; -accessed; -collection-title; -contributor; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+InternetDocument: CSL webpage | Zotero webpage | EndNote Web Page | Mendeley import as Web Page | Word DocumentFromInternetSite
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -page; -volume; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+InterviewMaterial: CSL interview | Zotero interview | EndNote Personal Communication | Mendeley import as Generic | Word Interview
+   C>M(import)      type interview -> article; -accessed; -collection-title; -interviewer; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; ~language; -number; -number-of-pages
+JournalArticle: CSL article-journal | Zotero journalArticle | EndNote Journal Article | Mendeley import as Journal Article | Word JournalArticle
+   C>M(import)      -ISBN; -accessed; -collection-title; -container-title-short; -contributor; -edition; ~issued; -number-of-pages; -publisher; -publisher-place; -extra text
+   C>W              -ISSN; -abstract; -collection-title; -container-title-short; -contributor; ~language; -number-of-pages
+Lecture: CSL speech | Zotero presentation | EndNote Conference Paper | Mendeley import as Conference Proceedings | Word Misc
+   C>M(doc)         +chapter-number; -edition
+   C>M(import)      type speech -> paper-conference; -accessed; -collection-title; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              type speech -> document; -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+LegalCommentary: CSL book | Zotero book | EndNote Book | Mendeley import as Book | Word Book
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+Manuscript: CSL manuscript | Zotero manuscript | EndNote Manuscript | Mendeley import as Generic | Word Misc
+   C>M(import)      type manuscript -> article; -accessed; -collection-title; -contributor; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              type manuscript -> document; -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+Map: CSL map | Zotero map | EndNote Map | Mendeley import as Web Page | Word Art
+   C>M(import)      type map -> webpage; -DOI; -ISBN; ~URL; -accessed; -collection-title; +container-title; -contributor; -edition; ~issued; -number-of-pages; -number-of-volumes; -page; -publisher; -publisher-place; -scale; -volume; -extra text
+   C>W              type map -> graphic; -abstract; -collection-title; -contributor; ~language; -number-of-pages; -scale
+Movie: CSL motion_picture | Zotero videoRecording | EndNote Film or Broadcast | Mendeley import as Film or Broadcast | Word Film
+   C>M(import)      -ISBN; -accessed; -collection-title; -contributor; -dimensions; ~issued; -number-of-pages; -number-of-volumes; ~page; -volume; -extra text
+   C>W              -abstract; -collection-title; -contributor; -dimensions; ~language; -number; -number-of-pages
+MusicAlbum: CSL song | Zotero audioRecording | EndNote Music | Mendeley import as Web Page | Word SoundRecording
+   C>M(import)      type song -> webpage; -DOI; -ISBN; ~URL; -accessed; -collection-title; +container-title; -contributor; -edition; ~issued; -number; -number-of-pages; -number-of-volumes; -page; -publisher; -publisher-place; -volume; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number-of-pages
+MusicTrack: CSL song | Zotero audioRecording | EndNote Music | Mendeley import as Web Page | Word SoundRecording
+   C>M(import)      type song -> webpage; -DOI; -ISBN; ~URL; -accessed; -collection-title; +container-title; -contributor; -edition; ~issued; -number; -number-of-pages; -number-of-volumes; -page; -publisher; -publisher-place; -volume; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number-of-pages
+NewsAgencyReport: CSL report | Zotero report | EndNote Report | Mendeley import as Report | Word Report
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; +genre; ~language; -number; -number-of-pages
+NewspaperArticle: CSL article-newspaper | Zotero newspaperArticle | EndNote Newspaper Article | Mendeley import as Newspaper Article | Word ArticleInAPeriodical
+   C>M(import)      ~ISBN; -ISSN; -accessed; -collection-title; -container-title-short; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              type article-newspaper -> article-magazine; -ISSN; -abstract; -collection-title; -container-title-short; -contributor; ~language; -number; -number-of-pages
+Patent: CSL patent | Zotero patent | EndNote Patent | Mendeley import as Patent | Word Patent
+   C>E(file)        -publisher
+   C>M(doc)         +authority; -publisher
+   C>M(import)      -accessed; +authority; -call-number; -collection-title; -contributor; -edition; -genre; ~issued; -number-of-pages; -number-of-volumes; -publisher; -volume; -extra text
+   C>W              -abstract; -call-number; -collection-title; -contributor; ~language; -number-of-pages; -publisher
+PersonalCommunication: CSL personal_communication | Zotero letter | EndNote Personal Communication | Mendeley import as Generic | Word Misc
+   C>M(import)      type personal_communication -> article; -accessed; -collection-title; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -recipient; -extra text
+   C>W              type personal_communication -> document; -abstract; -collection-title; ~language; -number; -number-of-pages; -recipient
+PressRelease: CSL report | Zotero report | EndNote Report | Mendeley import as Report | Word Report
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; +genre; ~language; -number; -number-of-pages
+RadioPlay: CSL broadcast | Zotero podcast | EndNote Film or Broadcast | Mendeley import as Film or Broadcast | Word Film
+   C>M(doc)         -author; +director
+   C>M(import)      -ISBN; -accessed; -author; -collection-title; +container-title; -contributor; +director; ~issued; -number-of-pages; -page; -volume; -extra text
+   C>W              type broadcast -> motion_picture; -abstract; -author; -collection-title; -contributor; +director; ~language; -number; -number-of-pages
+Software: CSL software | Zotero computerProgram | EndNote Computer Program | Mendeley import as Web Page | Word ElectronicSource
+   C>M(import)      type software -> webpage; -DOI; -ISBN; ~URL; -accessed; -collection-title; +container-title; -contributor; -edition; ~issued; -number; -number-of-pages; -number-of-volumes; -page; -publisher; -publisher-place; -version; -volume; -extra text
+   C>W              type software -> document; -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+SpecialIssue: CSL book | Zotero book | EndNote Book | Mendeley import as Book | Word Book
+   C>M(import)      -accessed; -collection-title; -contributor; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+Standard: CSL standard | Zotero standard | EndNote Standard | Mendeley import as Report | Word Misc
+   C>M(import)      type standard -> report; -accessed; -authority; -collection-title; -contributor; ~issued; -number-of-pages; -number-of-volumes; -extra text
+   C>W              type standard -> document; -abstract; -authority; -collection-title; -contributor; ~language; -number; -number-of-pages
+StatuteOrRegulation: CSL legislation | Zotero statute | EndNote Statute | Mendeley import as Statute | Word Misc
+   C>E(file)        -publisher; -publisher-place
+   C>M(doc)         +chapter-number; +container-title; -edition; -publisher
+   C>M(import)      -ISBN; -accessed; -authority; -collection-title; +container-title; -contributor; -edition; ~issued; -number-of-pages; -number-of-volumes; -publisher; -extra text
+   C>W              type legislation -> document; -abstract; -authority; -collection-title; -contributor; ~language; -number; -number-of-pages
+Thesis: CSL thesis | Zotero thesis | EndNote Thesis | Mendeley import as Thesis | Word Report
+   C>M(import)      -ISBN; -accessed; -collection-title; -contributor; -edition; -genre; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -publisher; -volume; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~genre; ~language; -number; -number-of-pages
+Unknown: CSL document | Zotero document | EndNote Generic | Mendeley import as Generic | Word Misc
+   C>M(import)      type document -> article; -accessed; -collection-title; -contributor; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+UnpublishedWork: CSL manuscript | Zotero manuscript | EndNote Manuscript | Mendeley import as Generic | Word Misc
+   C>M(import)      type manuscript -> article; -accessed; -collection-title; -contributor; +issue; ~issued; -number; -number-of-pages; -number-of-volumes; -extra text
+   C>W              type manuscript -> document; -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+Contribution in proceedings: CSL paper-conference | Zotero conferencePaper | EndNote Conference Proceedings | Mendeley import as Conference Proceedings | Word ConferenceProceedings
+   C>M(import)      -accessed; -collection-title; ~container-title; -contributor; -event-place; -event-title; ~issued; -number; -number-of-pages; -number-of-volumes; ~publisher-place; -extra text
+   C>W              -abstract; -collection-title; -contributor; -event-place; -event-title; ~language; -number; -number-of-pages
+Contribution in a special issue: CSL article-journal | Zotero journalArticle | EndNote Journal Article | Mendeley import as Journal Article | Word JournalArticle
+   C>M(import)      -ISBN; -accessed; -collection-title; -contributor; -edition; ~issued; -number; -number-of-pages; -number-of-volumes; -publisher; -publisher-place; -extra text
+   C>W              -abstract; -collection-title; -contributor; ~language; -number; -number-of-pages
+  keywords (each reference has one): EndNote file 38, Mendeley file 38, Zotero tag script 38 of 38
+
+== 4. Which references are one
+ok   the same e-mail cited through two reference managers           one
+ok   two e-mails of one subject and year, other days                two
+ok   two letters of one title and year, other months                two
+ok   an e-mail with its day, the same with only the year            one
+ok   two acts of one name, another code and number                  two
+ok   two acts of one name, another number only                      two
+ok   one act, its number in one source only                         one
+ok   a public law number written two ways                           one
+ok   two cases of one name, other courts, one without its reporter  two
+ok   data set versions 1.0 and 2.0 without a DOI                    two
+ok   data set versions "v1.0" and "1"                               one
+ok   reports R-1 and R-2                                            two
+ok   a patent number with and without its kind code                 one
+ok   editions 2 and 3 of one year                                   two
+ok   edition "2" and "2nd"                                          one
+ok   volumes 1 and 2 of one handbook                                two
+ok   "Introduction" by one editor in two books                      two
+ok   "Introduction" to two parts of one book                        two
+ok   a journal article, its journal abbreviated in one source       one
+ok   two "Pilot" episodes of other series                           two
+ok   episodes 1 and 2 of one title                                  two
+ok   two newspaper columns of one title, other days                 two
+ok   a web page without date, through two reference managers        one
+ok   a group author that EndNote read as a person                   one
+ok   a data set that Mendeley keeps as Generic                      one
+ok   a report that EndNote has as a web page                        one
+ok   an act and a book named after it                               two
+ok   a TV episode and a film of one title                           one
+ok   May 4, no day, June 12: not one through the one without day    2
+ok   journal and conference versions, both from one library         2
+ok   the May e-mail                                                 mail-may (title and year)
+ok   an act (the library has a book of its name only)               not linked
+ok   data set version 2.0                                           data-v2 (title and year)
+ok   the data set without its version (two versions in the library) not linked
+ok   the "Pilot" of another series                                  not linked
+ok   "Introduction" in another book                                 not linked
+ok   a web page without date; the library has its year              page (web address and title)
+ok   a TV episode in EndNote, found by its episode title            #7 (title and year)
+
+== 5. A citation of several references stays one citation
+c                    citations (manager, references): [('zotero', 3)]
+c_Mendeley           citations (manager, references): [('mendeley-cite', 3)]
+c_Mendeley_Zotero    citations (manager, references): [('zotero', 3)]
+ce                   citations (manager, references): [('endnote', 3)]
+ce_Zotero            citations (manager, references): [('zotero', 3)]
+ce_Mendeley          citations (manager, references): [('mendeley-cite', 3)]
+c_EndNote            EndNote citations, references in each: [3]
+c_Mendeley_EndNote   EndNote citations, references in each: [3]
+Zotero import of the EndNote document: ['statute', 'email', 'tvBroadcast']
+Note: 1 reference is in your Mendeley library more than once (1985 "Sample Probe Act"); the citations use one of each. If you merge such duplicates in Mendeley, it keeps one of them and removes the others: insert the references in
+Linked to Mendeley references: 1 of 3 (1 found in mlib.docx by title and year)
+
+== 6. tools/mendeley_probe.py
+12 references in each, titles starting "ZZPROBE E01" ... "ZZPROBE B12"; 23 more rarer types in the EndNote XML file only ("ZZPROBE E13" ... "ZZPROBE E35").
+EndNote XML records: 35 | types: Artwork, Audiovisual Material, Bill, Book, Book Section, Case, Computer Program, Conference Paper, Conference Proceedings, Dataset, Dictionary, Edited Book, Encyclopedia, Film or Broadcast, Generic, Hearing, Journal Article, Magazine Article, Manuscript, Map, Music, Newspaper Article, Patent, Personal Communication, Report, Statute, Thesis, Unpublished Work, Web Page
+Mendeley Cite references found: 2 of 59
+== 13 Statute: code, title number, act number, section, date
+   EndNote Statute -> Mendeley Cite type legislation
+   container-title        Probe Code                     | -
+   issued                 1985-04-02                     | 1985
+== 26 Generic: an e-mail (what Citeranto writes for personal communications)
+   EndNote Generic -> Mendeley Cite type article
+   author                 Rivera, Ana                    | Rivera, Ana
+   genre                  Email                          | -
+
+== 7. tools/app_probe.py
+37 Zotero item types (ZZPROBE Z01 ... Z37), 55 EndNote reference types (N01 ... N55), and reference type numbers 0 to 80 (T00 ... T80) and 7 type names (TN ...).
+type records: 88 | named: Discussion Forum, Interview, Multimedia Application, Podcast, Press Release, Social Media, Television Episode
+to-endnote zzprobe_zotero.docx: exit 3 | Written: zzprobe_zotero_EndNote_import.xml (37 references: Artwork 1, Bill 1, Blog 1, Book 1, Book Section 1,  | Not written yet: the Word file (zzprobe_zotero_EndNote.docx). Its citations need the record numbers EndNote gi
+to-zotero zzprobe_endnote.docx: exit 0 | Written: zzprobe_endnote_Zotero.docx | Written: zzprobe_endnote_Zotero_import.json (55 references not linked to your Zotero library)
+== EndNote reference type numbers (zzprobe_endnote_types.xml), as EndNote exported them
+   number 17                    -> Journal Article (17)
+   Podcast                      -> Podcast (64)
+== EndNote: what came back of zzprobe_zotero_EndNote_import.xml
+== zzprobe_zotero_EndNote.docx: citations none; temporary EndNote citations left: 37; bibliography: none
+records all kept: 37
+== Zotero: 55 ZZPROBE items in z.csv
+items all kept: 55 | errors: -

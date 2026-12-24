@@ -1,0 +1,87 @@
+============ zotero.docx
+to-endnote ok   | 1 Zotero citation; no bibliography. Ready: click Run.
+to-zotero  stop -> to-endnote | 1 Zotero citation: nothing to convert in this direction. Choose "Convert to EndNote".
+inspect    ok   | 1 Zotero citation; no bibliography.
+   File: zotero.docx
+     Contains: 1 Zotero citation; no bibliography.
+============ endnote.docx
+to-endnote stop -> to-zotero | 1 EndNote citation: nothing to convert in this direction. Choose "Convert to Zotero".
+to-zotero  note | 1 EndNote citation; no bibliography. Ready: click Run. See the notes below.
+inspect    ok   | 1 EndNote citation; no bibliography.
+   File: endnote.docx
+     Contains: 1 EndNote citation; no bibliography.
+     Note: Zotero's database: not found, so the citations will not be linked to the items you already have, and importing the import file would duplicate them. Give it under Options (Zotero shows its folder under Settings > Advanced > Files and Folders).
+   Ready: click Run.
+============ mixed.docx
+to-endnote ok   | 1 EndNote citation and 1 Zotero citation; no bibliography. Ready: click Run.
+to-zotero  note | 1 EndNote citation and 1 Zotero citation; no bibliography. Ready: click Run. See the notes below.
+inspect    ok   | 1 EndNote citation and 1 Zotero citation; no bibliography.
+   File: mixed.docx
+     Contains: 1 EndNote citation and 1 Zotero citation; no bibliography.
+     Note: Zotero's database: not found, so the citations will not be linked to the items you already have, and importing the import file would duplicate them. Give it under Options (Zotero shows its folder under Settings > Advanced > Files and Folders).
+   Ready: click Run. 1 Zotero citation will stay as it is.
+============ edited.docx
+to-endnote note | 1 Zotero citation; no bibliography. Ready: click Run. See the notes below.
+to-zotero  stop -> to-endnote | 1 Zotero citation: nothing to convert in this direction. Choose "Convert to EndNote".
+inspect    note | 1 Zotero citation; no bibliography.
+   File: edited.docx
+     Contains: 1 Zotero citation; no bibliography.
+     Note: 1 Zotero citation has different text in Word from what Zotero last wrote (citation 1 shows "(Smith et al., 2020, p. 4)", Zotero wrote "(Smith, 2020)"). Likely reason: it was edited by hand in Word, or the document was not refreshed after a change (for example a new style or edited references). The conversion rebuilds citations from their reference data, so hand edits are not kept.
+============ word.docx
+to-endnote ok   | 5 Word citations (made with Word's References > Insert Citation); 1 bibliography. Ready: click Run.
+to-zotero  note | 5 Word citations (made with Word's References > Insert Citation); 1 bibliography. Ready: click Run. See the notes below.
+inspect    ok   | 5 Word citations (made with Word's References > Insert Citation); 1 bibliography.
+   File: word.docx
+     Contains: 5 Word citations (made with Word's References > Insert Citation); 1 bibliography.
+     Note: Zotero's database: not found, so the citations will not be linked to the items you already have, and importing the import file would duplicate them. Give it under Options (Zotero shows its folder under Settings > Advanced > Files and Folders).
+   Ready: click Run.
+============ citavi.docx
+to-endnote ok   | 5 Citavi citations (experimental); 1 bibliography. Ready: click Run.
+to-zotero  note | 5 Citavi citations (experimental); 1 bibliography. Ready: click Run. See the notes below.
+inspect    ok   | 5 Citavi citations (experimental); 1 bibliography.
+   File: citavi.docx
+     Contains: 5 Citavi citations (experimental); 1 bibliography.
+     Note: Zotero's database: not found, so the citations will not be linked to the items you already have, and importing the import file would duplicate them. Give it under Options (Zotero shows its folder under Settings > Advanced > Files and Folders).
+   Ready: click Run.
+============ draft_EndNote.docx
+to-endnote stop | Nothing to convert: this file has 1 EndNote temporary citation that EndNote has not formatted yet, such as "{Smith, 2020 #12}". See below.
+to-zotero  stop | Nothing to convert: this file has 1 EndNote temporary citation that EndNote has not formatted yet, such as "{Smith, 2020 #12}". See below.
+inspect    note | This file has 1 EndNote temporary citation that EndNote has not formatted yet, such as "{Smith, 2020 #12}". See below.
+   File: draft_EndNote.docx
+     Contains: no citations from a reference manager; no bibliography.
+     Note: The document has 1 EndNote temporary citation, such as "{Smith, 2020 #12}". EndNote has not formatted them yet, so they are plain text, not citations. Likely reason: EndNote's Instant Formatting is off, "Convert to Unformatted Citations" was used, or the file was written by this program's "Convert to EndNote" (to-endnote). To format them, open the document in Word with your EndNote library open and click EndNote > Update Citations and Bibliography, then save.
+     Note: This looks like the file that "Convert to EndNote" (to-endnote) wrote from draft.docx. To use it, let EndNote format it as said above. To convert to Zotero, you do not need it: the original, draft.docx, still has its citations.
+============ gdocs.docx
+to-endnote stop | Nothing to convert: this file has only links (Zotero citations from Google Docs), because it was downloaded from Google Docs. See below.
+to-zotero  stop | Nothing to convert: this file has only links (Zotero citations from Google Docs), because it was downloaded from Google Docs. See below.
+inspect    note | This file has only links (Zotero citations from Google Docs), because it was downloaded from Google Docs. See below.
+   File: gdocs.docx
+     Contains: no citations from a reference manager; no bibliography.
+     Note: The text has 1 link to zotero.org/google-docs/... (Zotero citations from Google Docs). Likely reason: the document was downloaded from Google Docs as .docx, which keeps only a link for each citation, not its data. What to do: in the Google Doc, use File > Make a copy; in the copy, Zotero > Switch word processors...; download it as .docx; open that file in Word and click Zotero > Refresh. Then run this again.
+============ plain.docx
+to-endnote stop | Nothing to convert: this file has a bibliography in plain text but no citation fields. See below.
+to-zotero  stop | Nothing to convert: this file has a bibliography in plain text but no citation fields. See below.
+inspect    note | This file has a bibliography in plain text but no citation fields. See below.
+   File: plain.docx
+     Contains: no citations from a reference manager; no bibliography.
+     Note: The bibliography is plain text (2 paragraphs in the "Bibliography" style, but no citation fields). Likely reason: the citations were turned into plain text (in Zotero, Mendeley or Word: Unlink Citations, Convert to Plain Text or Remove Field Codes), or the text was pasted from another file. Plain text cannot be converted: use a copy saved before that step.
+============ static.docx
+to-endnote stop | Nothing to convert: this file has a Word source list but no Word citations in the text. See below.
+to-zotero  stop | Nothing to convert: this file has a Word source list but no Word citations in the text. See below.
+inspect    note | This file has a Word source list but no Word citations in the text. See below.
+   File: static.docx
+     Contains: no citations from a reference manager; no bibliography.
+     Note: Word's source list in this file holds 7 sources, but the text has no Word citations. Likely reason: they were converted to static text (References > Citations > Convert citation to static text) or deleted.
+============ empty.docx
+to-endnote stop | Nothing to convert: this file has no citations from a reference manager.
+to-zotero  stop | Nothing to convert: this file has no citations from a reference manager.
+inspect    ok   | This file has no citations from a reference manager.
+   File: empty.docx
+     Contains: no citations from a reference manager; no bibliography.
+============ old.docx
+to-endnote stop | This file cannot be read: see below.
+to-zotero  stop | This file cannot be read: see below.
+inspect    stop | This file cannot be read: see below.
+   File: old.docx
+     <work>/look/old.docx is not a .docx file. Files saved as .doc, .rtf or with a password cannot be read. In Word: File > Save As > "Word Document (.docx)", without a password.
+replaced while open: True | parts still readable: True

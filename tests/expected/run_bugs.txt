@@ -1,0 +1,138 @@
+======== 00_baseline | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/00_baseline/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}']
+======== 01_id_collision | exit 0
+    2 citations (Zotero 2); 0 bibliographies
+    2 different references cited
+  Library export: export.xml (EndNote XML, 2 records)
+  Found in the library: 2 of 2 (2 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/01_id_collision/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}', '{Lee, 2019 #12}']
+======== 02_chinese_title | exit 3
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 0 of 1 (none)
+  Not in the library: 1 reference
+     张 2020 "办公用纸常用尺寸的整理"
+======== 03a_no_keyword | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/03a_no_keyword/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}']
+======== 03b_trailing_RND | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/03b_trailing_RND/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}']
+======== 04_doi_with_tag | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/04_doi_with_tag/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}']
+======== 05_numeric_page | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/05_numeric_page/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}']
+======== 06_untitled | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by author and year (no title))
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/06_untitled/draft_EndNote.docx
+  ->  ['{Novik, 2024 #11}']
+======== 07_org_in_family | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by title and year)
+  Checking the library records against the reference data stored in the document:
+    #11 World Ribbon Organization 2021 "Ribbon report 2021"
+    1 reference differs.
+    Likely reason: the references were edited in the reference manager or in EndNote after the citations in Word were last updated, or the EndNote records came from an older import. EndNote will use its own records. If the document's values are the right ones, correct the records in EndNote (or delete them and import again), export, and run again.
+  Written: <work>/bugs/07_org_in_family/draft_EndNote.docx
+  ->  ['{Organization, 2021 #11}']
+======== 08_subscript | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    #11 Smith 2020 "Storage of A4 in drawers"
+    1 reference differs.
+    Likely reason: the references were edited in the reference manager or in EndNote after the citations in Word were last updated, or the EndNote records came from an older import. EndNote will use its own records. If the document's values are the right ones, correct the records in EndNote (or delete them and import again), export, and run again.
+  Written: <work>/bugs/08_subscript/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}']
+======== 09_book_fields | exit 0
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by title and year)
+  Checking the library records against the reference data stored in the document:
+    #11 Kim 2016 "Boxmaking"
+    1 reference differs.
+    Likely reason: the references were edited in the reference manager or in EndNote after the citations in Word were last updated, or the EndNote records came from an older import. EndNote will use its own records. If the document's values are the right ones, correct the records in EndNote (or delete them and import again), export, and run again.
+  Written: <work>/bugs/09_book_fields/draft_EndNote.docx
+  ->  ['{Kim, 2016 #11}']
+======== 10_locator | exit 0
+    2 citations (Zotero 2); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+    Note: citation 2: "figure 3" written as text after the citation (EndNote only knows page numbers)
+  Written: <work>/bugs/10_locator/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11@25}', '{see \\, 2020 #11, fig. 3}']
+======== 11_typo_flag | exit 2
+  usage: citeranto [-h] [--version] command ...
+  citeranto: error: unrecognized arguments: --strcit
+======== 12_moveTo | exit 1
+    1 citation (Zotero 1); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Stopped: Citation 1 is inside tracked changes. In Word, accept or reject all changes (Review > Accept), save, and run again.
+======== 13_merged_twice | exit 0
+    3 citations (Zotero 3); 0 bibliographies
+    1 different reference cited
+  Library export: export.xml (EndNote XML, 1 record)
+  Found in the library: 1 of 1 (1 by DOI)
+  Checking the library records against the reference data stored in the document:
+    All match.
+  Written: <work>/bugs/13_merged_twice/draft_EndNote.docx
+  ->  ['{Smith, 2020 #11}', '{Smith, 2020 #11}', '{Smith, 2020 #11}']
+======== 14_file_as_reference | exit 3
+    2 citations (Zotero 2); 0 bibliographies
+    2 different references cited
+  Possible mistakes in the reference data (they come from the reference manager; fix them there, refresh the citations in Word, and run again):
+     "Draft_Zotero_import_2": its title is the name of a file this tool wrote: probably a wrong entry, made when that file was added to the reference manager as a document. Delete it there, and its citation in Word

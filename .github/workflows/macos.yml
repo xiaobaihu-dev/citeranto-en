@@ -1,0 +1,20 @@
+name: tests on macOS
+
+# Started by hand (Actions > tests on macOS > Run workflow): GitHub often has no free Mac, and a run
+# that never gets one counts as failed.
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: macOS, Python 3.13
+    runs-on: macos-26-intel
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Compile
+        run: python -m py_compile citeranto.py
+      - name: Run the tests
+        run: python tests/run_all.py

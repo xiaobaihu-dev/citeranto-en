@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: Citeranto
+abstract: "This software converts citations in Word documents between Zotero, EndNote, Mendeley and Word's built-in format. Citations stay editable and can be linked to your library."
+version: 0.17.4
+date-released: "2026-12-23"
+authors:
+  - family-names: Hu
+    given-names: Xiaobai
+repository-code: "https://github.com/xiaobaihu-dev/citeranto-en"
+license: MIT
+keywords:
+  - citations
+  - Zotero
+  - EndNote
+  - Mendeley
+  - Microsoft Word

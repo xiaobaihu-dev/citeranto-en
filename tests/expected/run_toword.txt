@@ -1,0 +1,139 @@
+== 1. every Zotero item type -> Word -> back
+--- to-word zall.docx | exit 0
+  37 different references cited
+  Note: Word has no source type of their own for these, so they get the nearest one: broadcast (3) as "Film"; letter or e-mail (3) as "Miscellaneous"; preprint or generic reference (1) as "Electronic Source"; bill (1) as "Miscellane
+  Note: Word's source list has no place for these, so they are left out: abstract (37 references); call number (26 references); archive (25 references); place in the archive (25 references); library catalogue (25 references); series
+  Note: Word keeps its own copy of each reference in the document (References > Manage Sources): it is not linked to Zotero, EndNote or Mendeley, so corrections there do not reach it.
+  Written: zall_Word.docx (37 Word citations; 37 new sources in its source list)
+  Word source types: Art 2, ArticleInAPeriodical 2, Book 1, BookSection 3, Case 1, ConferenceProceedings 1, DocumentFromInternetSite 3, ElectronicSource 3, Film 5, Interview 1, JournalArticle 1, Misc 10, Patent 1, Report 2, SoundRecording 1
+  artwork                Art                      -abstract; -archive; -archive_location; -call-number; -dimensions; -event-place; -source
+  audioRecording         SoundRecording           -abstract; -archive; -archive_location; -call-number; -collection-title; -dimensions; -original-author; -source
+  bill                   Misc                     type bill -> document; -abstract; -authority; -number; -references; -section
+  blogPost               DocumentFromInternetSite type post-weblog -> webpage; -ISSN; -abstract
+  book                   Book                     -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -number-of-pages; -original-date; -original-publisher; -original-publisher-place; -source
+  bookSection            BookSection              -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -original-date; -original-publisher; -original-publisher-place; -source
+  case                   Case                     -abstract; -references
+  computerProgram        ElectronicSource         type software -> document; -abstract; -archive; -archive_location; -call-number; -collection-title; -source
+  conferencePaper        ConferenceProceedings    -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -event-place; -event-title; -source
+  dataset                ElectronicSource         type dataset -> document; -abstract; -archive; -archive_location; -call-number; -number; -source
+  dictionaryEntry        BookSection              type entry-dictionary -> chapter; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -source
+  document               Misc                     -abstract; -archive; -archive_location; -call-number; -reviewed-author; -source
+  email                  Misc                     type personal_communication -> document; -abstract; -recipient
+  encyclopediaArticle    BookSection              type entry-encyclopedia -> chapter; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; -source
+  film                   Film                     -abstract; -archive; -archive_location; -call-number; -dimensions; -guest; -host; -narrator; -source
+  forumPost              DocumentFromInternetSite type post -> webpage; -abstract
+  hearing                Misc                     type hearing -> document; -abstract; -authority; -number; -references; -section
+  instantMessage         Misc                     type personal_communication -> document; -abstract; -recipient
+  interview              Interview                -abstract; -archive; -archive_location; -call-number; -source
+  journalArticle         JournalArticle           -PMCID; -PMID; -abstract; -archive; -archive_location; -call-number; -collection-title; -part-number; -part-title; -reviewed-author; -section; -source
+  letter                 Misc                     type personal_communication -> document; -abstract; -archive; -archive_location; -call-number; -event-place; -recipient; -source
+  magazineArticle        ArticleInAPeriodical     -abstract; -archive; -archive_location; -call-number; -reviewed-author; -source
+  manuscript             Misc                     type manuscript -> document; -abstract; -archive; -archive_location; -call-number; -number; -number-of-pages; -source
+  map                    Art                      type map -> graphic; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-title; -scale; -source
+  newspaperArticle       ArticleInAPeriodical     type article-newspaper -> article-magazine; -abstract; -archive; -archive_location; -call-number; -reviewed-author; -section; -source
+  patent                 Patent                   -abstract; -call-number; -original-date; -references; -status; -submitted
+  podcast                Film                     type broadcast -> motion_picture; -abstract; -collection-title; -dimensions; -executive-producer; -guest; -host; -number; -series-creator
+  preprint               ElectronicSource         type article -> document; -abstract; -archive; -archive_location; -call-number; -collection-number; -collection-title; -number; -reviewed-author; -source
+  presentation           Misc                     type speech -> document; -abstract; -chair; -collection-title; -event-title; -organizer
+  radioBroadcast         Film                     type broadcast -> motion_picture; -abstract; -archive; -archive_location; -call-number; -container-title; -dimensions; -executive-producer; -guest; -host; -number; -series-creator; -source
+  report                 Report                   -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-editor; -collection-number; -collection-title; ~genre; -number; -source
+  standard               Misc                     type standard -> document; -abstract; -archive; -archive_location; -authority; -call-number; -number; -number-of-pages; -part-number; -part-title; -section; -source; -status
+  statute                Misc                     type legislation -> document; -abstract; -number; -references; -section
+  thesis                 Report                   -ISSN; -abstract; -archive; -archive_location; -call-number; -collection-number; -collection-title; -number-of-pages; -source
+  tvBroadcast            Film                     type broadcast -> motion_picture; -abstract; -archive; -archive_location; -call-number; -container-title; -dimensions; -executive-producer; -guest; -host; -narrator; -number; -series-creator; -source
+  videoRecording         Film                     -abstract; -archive; -archive_location; -call-number; -collection-title; -dimensions; -executive-producer; -guest; -host; -narrator; -source
+  webpage                DocumentFromInternetSite -abstract
+== 2. the converted file
+  first citation: CITATION Riv21
+  source list: <b:Sources SelectedStyle="\APASixthEditionOfficeOnline.xsl" StyleName="APA" Version="6" xmlns:b="http://schemas.openxmlformats.org/officeDoc
+  sources: 37 | tags unique: True | Chinese language (2052): 36
+  parts: ['customXml/_rels/item1.xml.rels', 'customXml/item1.xml', 'customXml/itemProps1.xml']
+  relationships: [('customXml', '../customXml/item1.xml')]
+  content type: ['/customXml/itemProps1.xml']
+  citations as content controls: 37 of 37
+== 3. citation forms
+--- to-word forms.docx | exit 0
+  2 different references cited
+  Note: 1 entry in the Zotero bibliography is not cited in the text; the document holds only its Zotero address, not its data, so it is not in Word's source list (add it in Word: References > Manage Sources).
+  Note: citation 3 showed only the author ("Kim"); Word has no such citation, so it stays as plain text.
+  Note: citation 5 showed no text; it shows "(Smith, 2020)" until Word updates it.
+  Written: forms_Word.docx (4 Word citations; 2 new sources in its source list)
+  field: CITATION Smi20 \p 25-27 \f "see “also” " \s " and elsewhere"
+  field: CITATION Kim19 \v 3 \p 120 \m Smi20 \s " fig. 4"
+  field: CITATION Kim19 \n \t
+  field: CITATION Smi20
+  field: BIBLIOGRAPHY
+  text: Text  | (see "also" Smith, 2020) | Text  | (Kim, 2019; Smith, 2020) | Text  | Kim |   | (2019) | Text  | (Smith, 2020) | References | Kim, Y. (2019). Handbook of pencils. | Smith, J. (2020). Ribbon tying. | After the bibliography.
+  bibliography content controls: 1 1 | heading kept outside: True
+  read back: 4 citations (Word 4); 1 bibliography | 2 references: | 1. Kim 2019 "Handbook of pencils" | 2. Smith 2020 "Ribbon tying by Example"
+--- to-word many.docx | exit 0
+  14 different references cited
+  Note: citation 1 has 14 references, more than one Word citation can hold (Word reads 10 switches in a field, and each reference after the first needs one): it is now 2 Word citations side by side, which Word formats one after the
+  Written: many_Word.docx (2 Word citations; 14 new sources in its source list)
+  field: 9 references, 10 switches | CITATION Smi00 \m Smi01 \p 11 \m Smi02 \m Smi03 \m Smi04 \m Smi05 \p 1
+  field: 5 references, 5 switches | CITATION Smi09 \p 19 \m Smi10 \m Smi11 \m Smi12 \m Smi13
+  text: Text  | (Smith, 2000, ...) |
+  read back: 2 Word citations, 14 references, pages ['11', '15', '19']
+== 4. EndNote and Mendeley Cite citations
+--- to-word en.docx  | exit 0
+  2 different references cited
+  Note: 1 reference shown only in the bibliography (Lee 2019 "Buttons") goes into Word's source list without a citation: Word's bibliography lists every source in that list.
+  Note: citation 2 ("Author (Year)" form): the name is now text, followed by a citation without the author.
+  Written: en_Word0.docx (3 Word citations; 3 new sources in its source list)
+  fields: ['CITATION Kim18', 'CITATION Nov17 \\n \\t', 'CITATION Kim18 \\y'] | sources: ['Paper clips', 'Buttons', 'Pencil boxes']
+  text: Text  | (Kim, 2018) | Text  | Novik  | (2017) | Text  | (Kim)
+--- to-word en.docx --no-uncited | exit 0
+  2 different references cited
+  Note: citation 2 ("Author (Year)" form): the name is now text, followed by a citation without the author.
+  Written: en_Word1.docx (3 Word citations; 2 new sources in its source list)
+  fields: ['CITATION Kim18', 'CITATION Nov17 \\n \\t', 'CITATION Kim18 \\y'] | sources: ['Paper clips', 'Pencil boxes']
+  text: Text  | (Kim, 2018) | Text  | Novik  | (2017) | Text  | (Kim)
+--- to-word mc.docx | exit 0
+  1 different reference cited
+  Written: mc_Word.docx (1 Word citation; 1 new source in its source list)
+  fields: ['CITATION Riv22'] | Mendeley content controls left: 0
+--- to-word on its own output | exit 1
+  Stopped: The citations are Word's own citations already: there is nothing to convert.
+== 5. a document with a source list already
+--- to-word mixed.docx | exit 0
+  2 different references cited
+  Note: the document's own Word citations stay as they are.
+  Note: 1 reference is already in the document's source list; its citations use it.
+  Note: the document has no bibliography: insert one in Word where you want it (References > Bibliography).
+  Written: mixed_Word.docx (1 Word citation; 1 new source in its source list)
+  fields: ['CITATION Smi20 \\l 1033', 'CITATION Smi20 \\m Kim19']
+  source list: <b:Sources SelectedStyle="\IEEE2006OfficeOnline.xsl" StyleName="IEEE"  | sources: ['Smi20', 'Kim19']
+== 6. the uncited sources in a Word document's source list
+  window, to-zotero: 2 uncited | 1 Word citation (made with Word's References > Insert Citation); 1 bibliography.
+  window, to-endnote: 2 uncited | 1 Word citation (made with Word's References > Insert Citation); 1 bibliography.
+  window, to-mendeley: 2 uncited | 1 Word citation (made with Word's References > Insert Citation); 1 bibliography.
+  window, to-word on zall.docx: 37 Zotero citations; no bibliography. Ready: click Run. | on en.docx: uncited 1
+--- to-zotero wun.docx zlib.json | exit 0
+  1 different reference cited
+  2 sources from Word's source list, not cited in the text, come along (Word's bibliography listed them)
+  Linked to Zotero items: 2 of 3 (found by title and year 2)
+  Note: 1 uncited source from Word's source list is an uncited item of the Zotero bibliography (Zotero > Add/Edit Bibliography lists it).
+  Note: 1 uncited source from Word's source list is not in your Zotero library yet, and Zotero lists an uncited item in its bibliography only once the library has it: import the import file (it holds it), then run this again on the
+  Written: wun_Zotero.docx
+  Written: wun_Zotero_import.json (1 reference that the Zotero library does not have yet)
+  Zotero bibliography, uncited: [['http://zotero.org/users/42/items/WUNC0001']]
+  import file: ['Another uncited book']
+  --no-uncited: exit 0 | uncited: [] | ['1 different reference cited', 'Cited 2020 "A cited book"']
+--- to-endnote wun.docx (first run) | exit 3
+  1 different reference cited
+  2 sources from Word's source list, not cited in the text, come along (Word's bibliography listed them)
+  Written: wun_EndNote_import.xml (3 references: Book 3)
+--- to-endnote wun.docx wun_lib.xml | exit 0
+  1 different reference cited
+  2 sources from Word's source list, not cited in the text, come along (Word's bibliography listed them)
+  All match.
+  Note: 2 uncited sources from Word's source list are written as EndNote citations shown only in the bibliography ({Uncited, 2019 #801@@hidden}, EndNote's "Show Only in Bibliography"), where the old bibliography was.
+  Written: wun_EndNote.docx
+  temporary citations: ['{Cited, 2020 #800}', '{Uncited, 2019 #801@@hidden}', '{Unlisted, 2018 #802@@hidden}']
+  --record-only: ['{#800}', '{#801@@hidden}', '{#802@@hidden}']
+  no bibliography: exit 0 | ['{Cited, 2020 #850}', '{Uncited, 2019 #851@@hidden}', '{Unlisted, 2018 #852@@hidden}'] | one paragraph: True
+--- to-mendeley wun.docx | exit 0
+  1 different reference cited
+  2 sources from Word's source list, not cited in the text, come along (Word's bibliography listed them)
+  Note: Mendeley Cite cannot list a reference that is not cited in the text, so the 2 uncited sources from Word's source list are not in the new bibliography; the import file holds them (unless your Mendeley library has them already
+  Written: wun_Mendeley_import.xml (3 references not linked to your Mendeley library, in EndNote XML: Book 3)

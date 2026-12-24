@@ -1,0 +1,5 @@
+citeranto.exe exit code 0
+the window script started: True
+the dropped Word file was passed on: True
+it ran in the folder of citeranto.exe: True
+with pythonw (no console window): True

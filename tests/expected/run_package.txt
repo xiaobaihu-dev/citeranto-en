@@ -1,0 +1,7 @@
+package.py --check: exit 0
+Written: citeranto-en.zip
+  checked: files, links, start file and launcher, --version
+citeranto-en.zip: citeranto.exe, citeranto.py, start_citeranto.pyw, start_citeranto.command, README.md, COMMANDS.txt, LICENSE
+  to-endnote: exit 3 | Report saved: Draft_EndNote_report.txt
+  to-word: exit 0 | Report saved: Draft_Word_report.txt
+written: Draft_EndNote_import.xml, Draft_Word.docx

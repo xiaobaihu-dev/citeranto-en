@@ -1,0 +1,29 @@
+== no library | exit 0
+   3 citations (EndNote 3); 1 bibliography
+   Note: reading EndNote citations is new; please check the converted document.
+   Note: Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import file holds
+   Note: 2 EndNote citations have different text in Word from what EndNote last wrote (citation 1 shows "Smith (2020)", EndNote wrote "X"). Likely reason: they wer
+   Note: citation 1 ("Author (Year)" form) became two Zotero citations: the author, then the year with "Omit Author".
+   Note: in citation 2, Kim 2018 "Buttons in boxes" is "show only in bibliography"; Zotero can do that only for items in your library, so it becomes a normal citat
+   Note: in citation 3, Kim 2018 "Buttons in boxes" is "show only in bibliography"; Zotero can do that only for items in your library, so it becomes a normal citat
+   Note: EndNote does not keep the Abstract, Notes and Research Notes fields in Word documents, so the references from EndNote citations come without them. To have
+   citation 1 [('4ad368eb', 'author-only', '')]
+   citation 2 [('4ad368eb', '', 'suppress')]
+   citation 3 [('51b01a57', '', '')]
+   citation 4 [('4ad368eb', '', ''), ('51b01a57', '', '')]
+   shown: ['Text Smith (2020)', 'Text {Citation}', 'Text (Smith 2020)']
+   bold runs: 3 | uncited: [[]]
+== library | exit 0
+   3 citations (EndNote 3); 1 bibliography
+   Linked to Zotero items: 2 of 2 (found by DOI 2)
+   The Zotero items agree with the document data.
+   Note: reading EndNote citations is new; please check the converted document.
+   Note: 2 EndNote citations have different text in Word from what EndNote last wrote (citation 1 shows "Smith (2020)", EndNote wrote "X"). Likely reason: they wer
+   Note: citation 1 ("Author (Year)" form) became two Zotero citations: the author, then the year with "Omit Author".
+   Note: in citation 2, Kim 2018 "Buttons in boxes" was "show only in bibliography"; it is now an uncited item of the Zotero bibliography (see Zotero > Add/Edit Bi
+   Note: in citation 3, Kim 2018 "Buttons in boxes" was "show only in bibliography"; it is now an uncited item of the Zotero bibliography (see Zotero > Add/Edit Bi
+   citation 1 [('SMITH001', 'author-only', '')]
+   citation 2 [('SMITH001', '', 'suppress')]
+   citation 3 [('SMITH001', '', '')]
+   shown: ['Text Smith (2020)', 'Text ', 'Text (Smith 2020)']
+   bold runs: 3 | uncited: [[['http://zotero.org/users/9/items/KIM00001']]]

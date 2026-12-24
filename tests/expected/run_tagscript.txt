@@ -1,0 +1,4 @@
+node: 2 items tagged
+2 items tagged
+1 blue | old | red saved 1
+2 database | old | stickers saved 1

@@ -1,0 +1,98 @@
+== record-only + place-bibliography | exit 0
+    1 different reference cited
+    Library export: lib.xml (EndNote XML, 1 record)
+    Found in the library: 1 of 1 (1 by DOI)
+    Note: --record-only: author-date styles show nothing in the text for {#12}; use this only with a numbered style.
+    Written: <work>/opts/ro.docx
+    Next: open your EndNote library; open this file in Word; choose the style; click Update Citations and Bibliography.
+    Report saved: <work>/opts/a_EndNote_report.txt
+   temp: ['{#11@5}'] | EN.REFLIST: 1 | old bib text: False | ZOTERO: 0
+== strict | exit 1
+    1 different reference cited
+    Library export: lib2.xml (EndNote XML, 1 record)
+    Found in the library: 1 of 1 (1 by DOI)
+    year: document = 2020; library = 2021
+    journal / book / website / series: document = Box Making; library = Box Mak.
+    1 reference differs.
+    Likely reason: the references were edited in the reference manager or in EndNote after the citations in Word were last updated, or the EndNote records
+    Stopped: --strict: references differ, so nothing was written.
+    files written: 0
+== duplicates | exit 0
+    1 different reference cited
+    Library export: dup.xml (EndNote XML, 2 records)
+    Found in the library: 1 of 1 (1 by DOI)
+    Note: Smith 2020 "Pencils in boxes": your library has duplicates (records 17, 31); using record 17. If you remove duplicates in EndNote, keep that one
+    Written: <work>/opts/a_EndNote.docx
+    Next: open your EndNote library; open this file in Word; choose the style; click Update Citations and Bibliography.
+    Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+    Report saved: <work>/opts/a_EndNote_report.txt
+    ['{Smith, 2020 #17@5}']
+== short title, other first author, single record | exit 0
+    1 different reference cited
+    Library export: g1.xml (EndNote XML, 1 record)
+    Found in the library: 0 of 1 (none)
+    Not in the library: 1 reference
+    Lee 2020 "Introduction"
+== short title, two other records | exit 0
+    1 different reference cited
+    Library export: g2.xml (EndNote XML, 2 records)
+    Found in the library: 0 of 1 (none)
+    Not in the library: 1 reference
+    Lee 2020 "Introduction"
+== two references, one record | exit 0
+    2 different references cited
+    Library export: g1.xml (EndNote XML, 1 record)
+    Found in the library: 1 of 2 (1 by title and year)
+    Not in the library: 1 reference
+    Lee 2020 "Introduction"
+== inspect mixed
+      3 citations (EndNote 1, Mendeley Desktop 1, Zotero 1); 0 bibliographies
+== mixed, first step | exit 3
+    3 citations (EndNote 1, Mendeley Desktop 1, Zotero 1); 0 bibliographies
+    2 different references cited
+    Note: the document also has 1 EndNote citation; it is left as it is.
+    Note: 1 reference is also cited by EndNote citations already in the document, so it is left out of the import file (it should already be in your EndNo
+    Written: <work>/opts/mix_EndNote_import.xml (1 reference: Journal Article 1)
+    Not written yet: the Word file (mix_EndNote.docx). Its citations need the record numbers EndNote gives these references when it imports them, so it is
+    Next: 1. EndNote: File > Import > File; choose this file; Import Option "EndNote generated XML"; Duplicates "Import All".
+    2. EndNote: File > Export; type XML; the whole library (or at least every reference this document cites).
+    3. Run again with the exported file: to-endnote "mix.docx" "<the exported .xml>" (in the window: choose it as "EndNote export"). That writes mix_EndNo
+    Some of these references in your EndNote library already? Then skip 1, which would list them twice: do 2 and 3, and only the ones the export lacks go
+    Report saved: <work>/opts/mix_EndNote_report.txt
+== mixed, library numbers differ | exit 0
+    3 citations (EndNote 1, Mendeley Desktop 1, Zotero 1); 0 bibliographies
+    2 different references cited
+    Library export: mixlib57.xml (EndNote XML, 2 records)
+    Found in the library: 2 of 2 (1 by DOI, 1 by import marker)
+    Note: Smith 2020 "Pencils in boxes": the EndNote citations already in the document point to record #11, but in your library it is record #57 (the cita
+    Note: the document also has 1 EndNote citation; it is left as it is.
+== mixed -> EndNote | exit 0
+    3 citations (EndNote 1, Mendeley Desktop 1, Zotero 1); 0 bibliographies
+    2 different references cited
+    Library export: mixlib.xml (EndNote XML, 2 records)
+    Found in the library: 2 of 2 (1 by DOI, 1 by import marker)
+    Note: the document also has 1 EndNote citation; it is left as it is.
+    Written: <work>/opts/mix_EndNote.docx
+    Next: open your EndNote library; open this file in Word; choose the style; click Update Citations and Bibliography.
+    Temporary citations look like {Smith, 2020 #12}; EndNote formats them for any style.
+    Report saved: <work>/opts/mix_EndNote_report.txt
+    ['{Smith, 2020 #11}', '{Kim, 2018 #200}'] | EN.CITE kept: 1
+== mixed -> Zotero | exit 0
+    3 citations (EndNote 1, Mendeley Desktop 1, Zotero 1); 0 bibliographies
+    2 different references cited
+    Note: 1 reference is also cited by Zotero citations already in the document; the converted citations use the same Zotero item.
+    Note: Zotero can also read Mendeley Desktop citations directly; converting them here keeps their Mendeley links, so Zotero relinks them if you importe
+    Note: reading EndNote citations is new; please check the converted document.
+    Note: Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import f
+    Written: <work>/opts/mix_Zotero.docx
+    Written: <work>/opts/mix_Zotero_import.json (1 reference not linked to your Zotero library)
+    The citations work without your library (Zotero uses the data stored in them). To link them to your Zotero items, give Zotero's database and run again
+    [('zotero', [['http://zotero.org/users/1/items/AAAAAAAA']]), ('zotero', [['http://www.mendeley.com/documents/?uuid=1111']]), ('zotero', [['http://zotero.org/users/1/items/AAAAAAAA']])]
+== citation keys | exit 0
+    3 citations (EndNote 1, Mendeley Desktop 1, Zotero 1); 0 bibliographies
+    2 different references cited
+    Linked to Zotero items: 0 of 2
+    Note: 1 reference matched an item whose export carries a citation key instead of the Zotero address, so it could not be linked (the Zotero data is use
+    Note: 1 reference is also cited by Zotero citations already in the document; the converted citations use the same Zotero item.
+    Note: Zotero can also read Mendeley Desktop citations directly; converting them here keeps their Mendeley links, so Zotero relinks them if you importe
+    Note: reading EndNote citations is new; please check the converted document.

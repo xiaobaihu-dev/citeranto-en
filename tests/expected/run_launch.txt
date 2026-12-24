@@ -1,0 +1,7 @@
+exit 3 | citeranto.py is not in the folder of this file: <work>/launch / Put both files in the same folder.
+exit 3 | The window could not open: this Python has no tkinter (Tk), or there is no screen. / Install Python from python.org (keep "tcl/tk and IDLE" ticked), or run "py citeranto.py --console".
+citeranto.exe present: True
+start_citeranto.command present: True
+tools/launcher/launcher.c present: True
+tools/launcher/citeranto.ico present: True
+citeranto.exe is a Windows program: True | holds all 7 sizes of the icon: True | starter version 1.1.0: True

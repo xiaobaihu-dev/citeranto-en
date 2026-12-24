@@ -1,0 +1,175 @@
+==================== Word's own citations: inspect
+exit 0
+Citeranto <version> - inspect
+Document: word.docx
+  5 citations (Word 5); 1 bibliography
+  6 references:
+     1. 1990 "Brown v. Example Board"
+     2. Kim 2018 "Pencil boxes"
+     3. Lee 2019 "Buttons in boxes"  doi:10.5555/test.2019.1
+     4. Okonkwo 2020 "Pencil boxes in two sizes"
+     5. ONSI 2026 "Online Sticker Index"
+     6. Smith 2020 "Coloured Pencils"
+
+==================== Word's own citations -> Zotero
+exit 0
+Document: word.docx
+  5 citations (Word 5); 1 bibliography
+  Note: reading Word's own citations (References > Insert Citation) is new; check the converted references.
+  Note: 1 source in Word's source list is not cited in the text (Nobody 2000 "An uncited book"). Word's bibliography listed every source in that list, so it comes along (--no-uncited, or unticking "Uncited sources" in the window, leaves it out).
+  Note: Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import file holds every reference: importing it would duplicate the ones you already have. Give the database (--zotero-db, or "Zotero database" in the window; Zotero shows its folder under Settings > Advanced > Files and Folders), or a CSL JSON export of your library.
+  Note: 1 uncited source from Word's source list is not in your Zotero library yet, and Zotero lists an uncited item in its bibliography only once the library has it: import the import file (it holds it), then run this again on the original document.
+Written: <work>/sources/word_Zotero.docx
+Written: <work>/sources/word_Zotero_import.json (7 references not linked to your Zotero library)
+   {"ISBN": "978-0-00-000000-0", "author": [{"family": "Smith", "given": "John A."}], "edition": "2", "issued": {"date-parts": [[2020]]}, "publisher": "Example Press", "publisher-place": "Exampletown, EX", "title": "Coloured Pencils", "type": "book"} {}
+   {"DOI": "10.5555/test.2019.1", "author": [{"family": "Lee", "given": "Kim"}, {"family": "van den Burg", "given": "Anna"}], "container-title": "Paper and Ink", "issue": "3", "issued": {"date-parts": [[2019, 5, 3]]}, "note": "checked in the library", "page": "45-67", "title": "Buttons in boxes", "type": "article-journal", "volume": "12"} {"label": "page", "locator": "45"}
+   {"author": [{"family": "Kim", "given": "Young"}], "container-title": "Handbook of Pencils", "editor": [{"family": "Novik", "given": "Ivan"}], "issued": {"date-parts": [[2018]]}, "note": "Word Department: Example Department", "page": "1-20", "publisher": "Example Press", "publisher-place": "Sampleton", "title": "Pencil boxes", "type": "chapter"} {}
+   {"author": [{"family": "Okonkwo", "given": "Ann"}], "genre": "PhD thesis", "issued": {"date-parts": [[2020]]}, "publisher": "Example University", "publisher-place": "Exampletown", "title": "Pencil boxes in two sizes", "type": "thesis"} {"prefix": "see", "suffix": "for details"}
+   {"URL": "https://example.org/index", "accessed": {"date-parts": [[2026, 12, 1]]}, "author": [{"literal": "ONSI"}], "container-title": "Example Stationers, Exampletown", "issued": {"date-parts": [[2026]]}, "title": "Online Sticker Index", "type": "webpage"} {"suppress-author": true}
+   {"authority": "Example Court", "container-title": "Ex.R.", "issued": {"date-parts": [[1990]]}, "number": "1", "page": "345", "title": "Brown v. Example Board", "type": "legal_case", "volume": "12"} {"label": "volume", "locator": "3"}
+   text: Pencils travel far  | (Smith, 2020) | . | Buttons too  | (Lee &amp; van den Burg, 2019, p. 45; Kim, 2018) | . | A thesis  | (see Okonkwo, 2020, for details) | . | Online  | (2026) |  and a case  | (Brown v. Example Board, 1990, vol. 3) | . | References | {Bibliography} | After the bibliography.
+   content controls left: 0 | Word fields left: 0 | Citavi fields left: 0
+   import file types: ['book', 'article-journal', 'chapter', 'thesis', 'webpage', 'legal_case', 'book']
+==================== Word's own citations -> EndNote
+exit 3 |       3. Run again with the exported file: to-endnote "word.docx" "<the exported .xml>" (in the window: choose it as "EndNote export"). That writes word_EndNote.docx.
+   import record types: ['Book', 'Journal Article', 'Book Section', 'Thesis', 'Web Page', 'Case', 'Book']
+exit 0
+   text: Pencils travel far  | {Smith, 2020 #100} | . | Buttons too  | {Lee, 2019 #101@45;Kim, 2018 #102} | . | A thesis  | {see \Okonkwo, 2020 #103 for details} | . | Online  | {, 2026 #104} |  and a case  | {, 1990 #105, vol. 3} | . | References | {Nobody, 2000 #106@@hidden} | After the bibliography.
+   content controls left: 0
+==================== Word's own citations -> Mendeley Cite
+exit 0
+  Note: reading Word's own citations (References > Insert Citation) is new; check the converted references.
+  Note: 1 source in Word's source list is not cited in the text (Nobody 2000 "An uncited book"). Word's bibliography listed every source in that list, so it comes along (--no-uncited, or unticking "Uncited sources" in the window, leaves it out).
+  Note: Mendeley Cite cannot list a reference that is not cited in the text, so the 1 uncited source from Word's source list is not in the new bibliography; the import file holds it (unless your Mendeley library has it already). To have it in the bibliography, cite it in the text.
+  Note: Mendeley Cite is set to "APA 7th edition" in the new file (the document was in "APA 6"). If you want another style, choose it in Mendeley Cite > Citation Settings; that formats every citation and the bibliography again.
+  Note: Mendeley drops a thesis's university when it imports EndNote XML; after importing, add it in Mendeley (University) for Okonkwo 2020 "Pencil boxes in two sizes".
+Written: <work>/sources/word_Mendeley_import.xml (7 references not linked to your Mendeley library, in EndNote XML: Book 2, Book Section 1, Case 1, Journal Article 1, Thesis 1, Web Page 1)
+      2. If your Mendeley library does not have these references yet: Mendeley Reference Manager: + Add references > Import library > EndNote XML; choose word_Mendeley_import.xml. Not for references it already has: they would be listed twice. To have only the missing ones in this file, export your Mendeley library (File > Export All > EndNote XML) and give that file too (--mendeley-export, or "Mendeley export" in the window). Mendeley cannot read .json files.
+    (Smith, 2020) [('Coloured Pencils', {})]
+    (Lee &#38; van den Burg, 2019, p. 45; Kim, 2018) [('Buttons in boxes', {'locator': '45', 'label': 'page'}), ('Pencil boxes', {})]
+    (see Okonkwo, 2020, for details) [('Pencil boxes in two sizes', {'prefix': 'see', 'suffix': 'for details'})]
+    (2026) [('Online Sticker Index', {'suppress-author': True})]
+    (Brown v. Example Board, 1990, vol. 3) [('Brown v. Example Board', {'locator': '3', 'label': 'volume'})]
+   text: Pencils travel far  | (Smith, 2020) | . | Buttons too  | (Lee &amp; van den Burg, 2019, p. 45; Kim, 2018) | . | A thesis  | (see Okonkwo, 2020, for details) | . | Online  | (2026) |  and a case  | (Brown v. Example Board, 1990, vol. 3) | . | References | Smith, J. A. (2020). Coloured Pencils. | Lee, K. (2019). Buttons in boxes. | After the bibliography.
+   Mendeley bibliographies: 1 | Word fields left: 0 | Word content controls left: 0
+==================== Word's own citations, harder cases: inspect
+exit 0
+Citeranto <version> - inspect
+Document: word2.docx
+  5 citations (Word 5); 0 bibliographies
+  6 references:
+     1. 2019 "Pencil report without author"
+     2. Dale 2018 "Default language"
+     3. Mott 2017 "A month as a number"
+     4. Pia 2016 "One name only"
+     5. Probe Society 2021 "Handbook of Probes"
+     6. 王 2020 "画笔与彩色贴纸"
+
+==================== ... -> Zotero
+exit 0
+  Note: citation 2 hides the year; Zotero cannot, so the year will show.
+  Note: citation 3 hides the title (Word's "Suppress Title"); Zotero cannot, so where the style shows a title (for a reference without an author), it will show.
+Written: <work>/sources/word2_Zotero.docx
+Written: <work>/sources/word2_Zotero_import.json (6 references not linked to your Zotero library)
+   {"author": [{"literal": "Probe Society"}], "issued": {"date-parts": [[2021]]}, "language": "en-US", "number-of-volumes": "4", "publisher": "Probe Press", "title": "Handbook of Probes", "type": "book", "volume": "3"} {"label": "volume", "locator": "3, pp. 120-125"}
+   {"author": [{"family": "王", "given": "小明"}, {"family": "李", "given": "华"}], "container-title": "示例研究", "issue": "3", "issued": {"date-parts": [[2020]]}, "language": "zh-CN", "page": "45-67", "title": "画笔与彩色贴纸", "type": "article-journal", "volume": "12"} {}
+   {"issued": {"date-parts": [[2019]]}, "note": "Word LCID: 9999", "publisher": "Probe Agency", "title": "Pencil report without author", "type": "report"} {}
+   {"author": [{"family": "Dale", "given": "Ruth"}], "issued": {"date-parts": [[2018]]}, "title": "Default language", "type": "book"} {"label": "page", "locator": "7"}
+   {"author": [{"family": "Mott", "given": "Ivo"}], "container-title": "Probe Letters", "issued": {"date-parts": [[2017, 3, 5]]}, "title": "A month as a number", "type": "article-journal"} {}
+   {"author": [{"literal": "Pia"}], "issued": {"date-parts": [[2016]]}, "title": "One name only", "type": "document"} {"suppress-author": true}
+   text: Volume and page  | (Probe Society, 2021, Vol. 3, pp. 120-125) | No year  | (王 &amp; 李) | No title  | (2019) | A simple field  | (Dale, 2018, p. 7) | Two sources  | (Mott, 2017; 2016)
+   content controls left: 0 | Word fields left: 0 | Citavi fields left: 0
+   import file languages: [('Handbook of Probes', 'en-US'), ('画笔与彩色贴纸', 'zh-CN'), ('Pencil report without author', None), ('Default language', None), ('A month as a number', None), ('One name only', None)]
+   import file notes: ['[citeranto:af9a21a1b3fb] Imported by Citeranto from word2.docx on <date>', '[citeranto:27376d6fbcfa] Imported by Citeranto from word2.docx on <date>', 'Word LCID: 9999\n[citeranto:ef028c3b0a56] Imported by Citeranto from word2.docx on <date>', '[citeranto:e41572d884f4] Imported by Citeranto from word2.docx on <date>', '[citeranto:65dcac24d12d] Imported by Citeranto from word2.docx on <date>', '[citeranto:283157167258] Imported by Citeranto from word2.docx on <date>']
+==================== ... -> Mendeley Cite
+exit 0
+  Note: citation 2 hides the year; Mendeley Cite cannot, so the year will show.
+  Note: citation 3 hides the title (Word's "Suppress Title"); Mendeley Cite cannot, so where the style shows a title (for a reference without an author), it will show.
+==================== ... -> EndNote
+exit 3 | no notes
+   import languages: ['en-US', 'zh-CN']
+exit 0
+  All match.
+  Note: 1 reference has no author ("Pencil report without author" 2019), so its temporary citation has no name before the comma, as in {, 2019 #702}. EndNote takes a missing author as "Exclude Author" (EndNote Preferences > Formatting: "Omit Author and/or Year from formatted citation if removed from temporary citation", on by default). Numbered styles look the same; for an author-date style, turn that preference off before Update Citations and Bibliography, or these citations will show only the year.
+  Note: citation 1: "volume 3, pp. 120-125" written as text after the citation (EndNote only knows page numbers)
+  Note: citation 3: Word's "Suppress Title" has no EndNote equivalent; where the style shows a title (for a reference without an author), it will show
+   temporary citations: ['{Probe Society, 2021 #700, vol. 3, pp. 120-125}', '{王, #701}', '{, 2019 #702}', '{Dale, 2018 #703@7}', '{Mott, 2017 #704;, 2016 #705}']
+==================== tracked change in a citation, first EndNote run: exit 1
+1 different reference cited
+  5 sources from Word's source list, not cited in the text, come along (Word's bibliography listed them)
+Stopped:
+Citation 1 contains tracked changes. In Word, accept or reject all changes (Review > Accept), save, and run again.
+Nothing was written, not even the import file: fix this first, so that the Word file can be written once EndNote has the references.
+   import file written: False
+==================== Word's own citations side by side: inspect (not joined)
+exit 0 | 9 citations (Word 9); 0 bibliographies
+==================== ... -> Zotero
+exit 0
+  5 citations (Word 5); 0 bibliographies
+  Note: 7 Word citations that stand side by side (only spaces between them) are read as 3 citations of several references, as the other reference managers keep it (--no-join, or unticking "Join Word citations side by side" in the window, keeps them apart).
+  Note: reading Word's own citations (References > Insert Citation) is new; check the converted references.
+   citation: Coloured Pencils + Buttons in boxes [locator 45]
+   citation: Pencil boxes [prefix see] + Pencil boxes in two sizes + Online Sticker Index [suppress-author True]
+   citation: Brown v. Example Board
+   citation: Coloured Pencils
+   citation: Coloured Pencils + Buttons in boxes + Pencil boxes [suffix ch. 2]
+   text: Two  | (Smith, 2020) |   | (Lee &amp; van den Burg, 2019, p. 45) | . | Three  | (see Kim, 2018) |   | (Okonkwo, 2020) | (2026) | . | Text between  | (Brown v. Example Board, 1990) |  and  | (Smith, 2020) | . | Already two  | (Smith, 2020; Lee &amp; van den Burg, 2019) |   | (Kim, 2018, ch. 2) | .
+==================== ... -> Zotero with --no-join: exit 0 | side-by-side note: False
+   citations: 9 | references in each: [1, 1, 1, 1, 1, 1, 1, 2, 1]
+==================== ... -> EndNote
+exit 3 | Note: 7 Word citations that stand side by side (only spaces
+exit 0
+   temporary citations: ['{Smith, 2020 #800;Lee, 2019 #801@45}', '{see \\Kim, 2018 #802;Okonkwo, 2020 #803;, 2026 #804}', '{, 1990 #805}', '{Smith, 2020 #800}', '{Smith, 2020 #800;Lee, 2019 #801;Kim, 2018 #802 ch. 2}', '{Nobody, 2000 #806@@hidden}']
+==================== ... -> Mendeley Cite
+exit 0 | Note: 7 Word citations that stand side by side (only spaces
+   citation: Coloured Pencils + Buttons in boxes
+   citation: Pencil boxes + Pencil boxes in two sizes + Online Sticker Index
+   citation: Brown v. Example Board
+   citation: Coloured Pencils
+   citation: Coloured Pencils + Buttons in boxes + Pencil boxes
+==================== Citavi: inspect
+exit 0
+Citeranto <version> - inspect
+Document: citavi.docx
+  5 citations (Citavi 5); 1 bibliography
+  6 references:
+     1. 1990 "Brown v. Example Board"
+     2. Kim 2019 "Coloured Pencils"
+     3. Lee 2018 "Pencil boxes"
+     4. Okonkwo 2020 "Pencil boxes in two sizes"
+     5. ONSI 2026 "Online Sticker Index"
+     6. Smith 2020 "Ribbon tying by hand: a sample study"  doi:10.5555/test.2020.7
+
+==================== Citavi -> Zotero
+exit 0
+  5 citations (Citavi 5); 1 bibliography
+  Note: reading Citavi citations is experimental: it follows published descriptions of Citavi's format and was tested on generated files, not yet on many files made by Citavi itself. Check every converted reference, and please report problems. Citavi data with no field in the target are kept as "Citavi ...: ..." lines in the note.
+  Note: Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import file holds every reference: importing it would duplicate the ones you already have. Give the database (--zotero-db, or "Zotero database" in the window; Zotero shows its folder under Settings > Advanced > Files and Folders), or a CSL JSON export of your library.
+  Note: in citation 5, 1990 "Brown v. Example Board" is "show only in bibliography"; Zotero can do that only for items in your library, so it becomes a normal citation. Run again with your Zotero export to link it, or delete it and use Zotero > Add/Edit Bibliography.
+Written: <work>/sources/citavi_Zotero.docx
+Written: <work>/sources/citavi_Zotero_import.json (6 references not linked to your Zotero library)
+   {"DOI": "10.5555/test.2020.7", "ISSN": "1234-5678", "author": [{"family": "Smith", "given": "Jane B."}, {"family": "Berg", "given": "Anna", "non-dropping-particle": "van den"}], "container-title": "Paper and Ink", "container-title-short": "Paper Ink", "issue": "3", "issued": {"date-parts": [[2020]]}, "keyword": "pencils, stickers", "language": "en", "note": "Citavi SpecificField1: Web of Science", "page": "45-67", "title": "Ribbon tying by hand: a sample study", "type": "article-journal", "volume": "12"} {"label": "page", "locator": "50", "prefix": "Vgl."}
+   {"ISBN": "978-0-00-000000-0", "author": [{"family": "Kim", "given": "Young"}], "collection-number": "7", "collection-title": "Pencil Letters", "edition": "2", "issued": {"date-parts": [[2019]]}, "publisher": "Example Press", "publisher-place": "Exampletown", "title": "Coloured Pencils", "type": "book"} {}
+   {"ISBN": "978-1-11-111111-1", "author": [{"family": "Lee", "given": "Kim"}], "container-title": "Handbook of Pencils", "editor": [{"family": "Novik", "given": "Ivan"}], "issued": {"date-parts": [[2018]]}, "page": "1-20", "publisher": "Example Press", "publisher-place": "Sampleton", "title": "Pencil boxes", "type": "chapter"} {"label": "column", "locator": "5-6"}
+   {"author": [{"family": "Okonkwo", "given": "Ann"}], "genre": "Dissertation", "issued": {"date-parts": [[2020]]}, "publisher": "Example University", "publisher-place": "Exampletown", "title": "Pencil boxes in two sizes", "type": "thesis"} {}
+   {"URL": "https://example.org/index", "accessed": {"date-parts": [[2026, 12, 1]]}, "author": [{"literal": "ONSI"}], "issued": {"date-parts": [[2026, 3, 15]]}, "title": "Online Sticker Index", "type": "webpage"} {}
+   {"DOI": "10.5555/test.2020.7", "ISSN": "1234-5678", "author": [{"family": "Smith", "given": "Jane B."}, {"family": "Berg", "given": "Anna", "non-dropping-particle": "van den"}], "container-title": "Paper and Ink", "container-title-short": "Paper Ink", "issue": "3", "issued": {"date-parts": [[2020]]}, "keyword": "pencils, stickers", "language": "en", "note": "Citavi SpecificField1: Web of Science", "page": "45-67", "title": "Ribbon tying by hand: a sample study", "type": "article-journal", "volume": "12"} {"label": "page", "locator": "60"}
+   {"authority": "Example Court", "issued": {"date-parts": [[1990, 4, 3]]}, "note": "Citavi SpecificField2: a filed note", "number": "1", "title": "Brown v. Example Board", "type": "legal_case"} {}
+   text: Colours  | (Vgl. Smith et al. 2020, S. 50) | . | Books  | (Kim 2019; Lee 2018, Sp. 5-6) | . | Thesis and web  | (Okonkwo 2020; ONSI 2026) | . | Again, without the data repeated  | (Smith et al. 2020, S. 60) |  and a case  | {Citation} | . | {Bibliography} | The end.
+   content controls left: 0 | Word fields left: 0 | Citavi fields left: 0
+==================== Citavi -> EndNote
+exit 3
+   import record types: ['Journal Article', 'Book', 'Book Section', 'Thesis', 'Web Page', 'Case']
+exit 0
+   text: Colours  | {Vgl. \Smith, 2020 #100@50} | . | Books  | {Kim, 2019 #101;Lee, 2018 #102, col. 5-6} | . | Thesis and web  | {Okonkwo, 2020 #103;ONSI, 2026 #104} | . | Again, without the data repeated  | {Smith, 2020 #100@60} |  and a case  | {, 1990 #105@@hidden} | . | The end.
+   content controls left: 0 | Citavi left: 0
+==================== diagnoses
+Google Docs download, to-zotero: exit 1
+Stopped:
+The document has no EndNote, Mendeley, Citavi or Word citations to convert.
+  - The text has 1 link to zotero.org/google-docs/... (Zotero citations from Google Docs). Likely reason: the document was downloaded from Google Docs as .docx, which keeps only a link for each citation, not its data. What to do: in the Google Doc, use File > Make a copy; in the copy, Zotero > Switch word processors...; download it as .docx; open that file in Word and click Zotero > Refresh. Then run this again.
+plain-text bibliography, to-endnote: exit 1
+The document has no Zotero, Mendeley, Citavi or Word citations to convert.
+  - The bibliography is plain text (2 paragraphs in the "Bibliography" style, but no citation fields). Likely reason: the citations were turned into plain text (in Zotero, Mendeley or Word: Unlink Citations, Convert to Plain Text or Remove Field Codes), or the text was pasted from another file. Plain text cannot be converted: use a copy saved before that step.
+Word sources, no citations, inspect: exit 0
+  Note: Word's source list in this file holds 7 sources, but the text has no Word citations. Likely reason: they were converted to static text (References > Citations > Convert citation to static text) or deleted.

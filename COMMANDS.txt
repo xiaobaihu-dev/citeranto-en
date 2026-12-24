@@ -1,0 +1,247 @@
+Citeranto - all commands and options
+=====================================
+
+Starting the program
+--------------------
+  Double-click citeranto.exe           opens the window (Windows; the file with the Citeranto icon)
+  Drag a Word file onto citeranto.exe  opens the window with that file
+  Double-click start_citeranto.pyw     opens the window too (Windows; no console window)
+  py citeranto.py                      opens the window
+  py citeranto.py Draft.docx           opens the window with that file (a Word file and nothing else)
+  py citeranto.py --console            asks step by step in the console instead
+  py citeranto.py --help               lists the commands
+  py citeranto.py to-endnote --help    lists the options of one command
+  py citeranto.py --version            shows the version
+
+  "py" is the Python launcher on Windows. On macOS and Linux write "python3" instead.
+  Run the commands in the folder that holds citeranto.py and your Word file, or give full paths.
+  Put a path that contains spaces in double quotes: "C:\My papers\Draft.docx".
+  The tool never changes your files: it writes new files next to them (see "Files written").
+  Type commands after a prompt such as C:\Citeranto>. If the program is asking something
+  (such as "Type a number from 1 to 6"), press Ctrl+C first.
+
+  In the window, choosing a Word file is enough to see what it holds: the line under
+  "Word file" says which citations it has and whether the chosen task can run (green: ready;
+  amber: ready, with notes; red: not as it is). The box at the bottom shows the details,
+  including the likely reason and what to do. If only the other conversion between EndNote and
+  Zotero fits the file, the window switches to it. The Zotero options are greyed out for files
+  without Zotero citations. Nothing is written until you click Run.
+
+
+to-endnote   Zotero, Mendeley, Citavi or Word citations -> EndNote
+-----------------------------------------------------------------
+  py citeranto.py to-endnote DOCUMENT [LIBRARY] [options]
+
+  DOCUMENT   the Word file (.docx or .docm) with Zotero, Mendeley, Citavi or Word's own citations
+  LIBRARY    the EndNote XML export of your EndNote library (File > Export, type XML).
+             Leave it out the first time.
+
+  Two runs:
+    1. py citeranto.py to-endnote Draft.docx
+       writes Draft_EndNote_import.xml, not yet the Word file (its citations need the record
+       numbers EndNote gives the references when it imports them). In EndNote: File > Import > File, choose it,
+       Import Option "EndNote generated XML", Duplicates "Import All".
+       Then File > Export, type XML, the whole library (or at least every reference the document cites).
+    2. py citeranto.py to-endnote Draft.docx library.xml
+       writes Draft_EndNote.docx with EndNote temporary citations such as {Smith, 2020 #12}.
+       Open it in Word with the library open and click EndNote > Update Citations and Bibliography.
+  If every reference is already in the library, step 1 can be skipped.
+
+  Options
+  --tags                    put each reference's Zotero tags (all of them) into EndNote's Keywords field
+  --manual-tags             the same, but only the tags you added yourself (not the automatic ones that
+                            came with imports). Use --tags or --manual-tags, not both.
+  --collections             put the Zotero collections each reference is in ("Thesis > Chapter 2")
+                            into an EndNote field, by default Label
+  --collections-field X     where --collections writes: label (default), notes, or keywords
+                            (as "Zotero collection: Thesis > Chapter 2")
+  --notes                   put each reference's Zotero child notes, as plain text, into Research Notes
+  --zotero-db FILE          Zotero's database (zotero.sqlite), needed by --tags, --manual-tags,
+                            --collections and --notes. Only if it is not found (it is looked for
+                            where Zotero's settings say, then in the Zotero folder in your home folder).
+  --record-only             write {#12} instead of {Smith, 2020 #12}. Only for numbered styles.
+  --place-bibliography      leave an empty EndNote bibliography where the old bibliography was
+  --no-uncited              leave out the sources in Word's source list that the text does not cite
+                            (by default they come along, shown only in the bibliography: {Smith, 2020 #12@@hidden})
+  --no-join                 keep Word citations that stand side by side (only spaces between them) apart
+                            (by default they become one citation of several references)
+  --check                   check only; write no files
+  --strict                  write no document if any reference differs from the library
+  --out FILE                name of the converted document (default: DOCUMENT_EndNote.docx)
+  --debug                   on an unexpected error, show the full Python error (for bug reports)
+
+  Tags, collections and notes go into the import file of step 1, so give these options in step 1.
+
+  Example:
+    py citeranto.py to-endnote Draft.docx --manual-tags --collections --notes
+
+
+to-zotero   EndNote, Mendeley, Citavi or Word citations -> Zotero
+-----------------------------------------------------------------
+  py citeranto.py to-zotero DOCUMENT [LIBRARY] [options]
+
+  DOCUMENT   the Word file with EndNote citations (formatted by EndNote, not temporary citations
+             like {Smith, 2020 #12}), Mendeley, Citavi or Word's own citations
+  LIBRARY    optional, and usually not needed: a Zotero "CSL JSON" export of your library or a
+             collection, used instead of Zotero's database (see --zotero-db)
+
+  Writes Draft_Zotero.docx. Open it in Word and click Zotero > Refresh. Each citation carries its own
+  data, so it works at once.
+  It also looks for each reference in your Zotero library (My Library and group libraries), in a copy
+  of Zotero's database, by DOI, title and year, or the marker of an earlier import, and links the
+  citations of the references it finds to those Zotero items. References that Zotero does not have
+  go into Draft_Zotero_import.json: in Zotero, File > Import it, then run to-zotero again to link
+  them too. The file holds only missing references, so importing it makes no duplicates.
+  EndNote does not keep Abstract, Notes and Research Notes in Word documents; references from
+  EndNote citations come without them.
+
+  Options
+  --zotero-db FILE  Zotero's zotero.sqlite, if it is not found (it is looked for where Zotero's
+                  settings say, then in the Zotero folder in your home folder). Read from a copy,
+                  so Zotero can stay open; the database is never changed.
+  --tags          also write Draft_Zotero_tags.js, a script that adds the keywords (EndNote, Citavi) as Zotero tags.
+                  After importing the .json file: Zotero > Tools > Developer > Run JavaScript,
+                  paste the whole file, click Run.
+  --no-uncited    leave out the sources in Word's source list that the text does not cite (by default
+                  they come along: uncited items of the Zotero bibliography, once your library has them)
+  --no-join       keep Word citations that stand side by side (only spaces between them) apart
+                  (by default they become one citation of several references)
+  --check         check only; write no files
+  --strict        write no document if any reference differs from the library
+  --out FILE      name of the converted document (default: DOCUMENT_Zotero.docx)
+  --debug         on an unexpected error, show the full Python error
+
+  Example:
+    py citeranto.py to-zotero Draft_EndNote.docx --tags
+
+
+to-mendeley   Zotero, EndNote, Mendeley Desktop, Citavi or Word citations -> Mendeley Cite
+--------------------------------------------------------------------------------------
+  py citeranto.py to-mendeley DOCUMENT [MENDELEY_FILE] [options]
+
+  DOCUMENT       the Word file with Zotero, EndNote (formatted by EndNote), Mendeley Desktop, Citavi or
+                 Word's own citations
+  MENDELEY_FILE  optional: a Word file with Mendeley Cite citations of your references (insert them
+                 once with Mendeley Cite in a new document and save it). The citations are then linked
+                 to those Mendeley references, found by DOI or by title and year.
+                 Or: an export of your Mendeley library (File > Export All > EndNote XML, or RIS); the
+                 import file then holds only the references the library does not have.
+
+  Writes Draft_Mendeley.docx, for Mendeley Cite (the Mendeley add-in for Word): every citation is a
+  Mendeley Cite citation that carries its own data, and the bibliography is a Mendeley Cite
+  bibliography. Both keep their text until Mendeley Cite formats them again. In Word: References >
+  Mendeley Cite; choose a style under Citation Settings (the file is set to APA 7th edition).
+  Also writes Draft_Mendeley_import.xml (EndNote XML) with the references that are not linked to your
+  Mendeley library. Mendeley Reference Manager: + Add references > Import library > EndNote XML. Give an
+  export of your Mendeley library (see MENDELEY_FILE and --mendeley-export) and it holds only the
+  references the library lacks, so importing it makes no duplicates. Mendeley cannot read .json files.
+  Mendeley Cite citations already in the document stay; Mendeley Desktop citations keep their
+  Mendeley id. The import file is written for what Mendeley keeps: data and software as web pages
+  (Mendeley has no such types; as Generic, Nature styles print them as preprints), edited books as
+  books with editors, no access dates (Mendeley reads a web page's as its volume and issue), no field
+  longer than Mendeley allows (it drops such records). Linked citations show Mendeley's data; the run
+  lists what that changes in the bibliography.
+
+  Options
+  --tags            put each reference's Zotero tags (all of them) into the keywords of the import file
+  --manual-tags     the same, but only the tags you added yourself
+  --collections     put each reference's Zotero collections into those keywords, as
+                    "Zotero collection: Thesis > Chapter 2"
+  --mendeley-export FILE  an export of your Mendeley library (EndNote XML or RIS), when MENDELEY_FILE is
+                    the Word file for linking: the import file holds only what the library lacks
+  --keep-document-data  do not link: the citations keep this document's reference data (types, access
+                    dates, italics). Refresh References then does not update them, and citing one of
+                    them again from your library lists it twice
+  --plain-titles    titles without italics in the import file. By default italics are written as <i>...</i>
+                    typed into the title: Mendeley Cite prints them in italics, but Mendeley's own
+                    list shows the tags
+  --zotero-db FILE  Zotero's zotero.sqlite, for --tags, --manual-tags and --collections, if it is not found
+  --no-uncited      leave out the sources in Word's source list that the text does not cite (by default
+                    they go into the import file; Mendeley Cite cannot list references that are not cited)
+  --no-join         keep Word citations that stand side by side (only spaces between them) apart
+                    (by default they become one citation of several references)
+  --check           check only; write no files
+  --strict          write no document if a reference differs between the document and MENDELEY_FILE
+  --out FILE        name of the converted document (default: DOCUMENT_Mendeley.docx)
+  --debug           on an unexpected error, show the full Python error
+
+  Examples:
+    py citeranto.py to-mendeley Draft.docx
+    py citeranto.py to-mendeley Draft.docx Library.xml
+    py citeranto.py to-mendeley Draft.docx Cited_with_Mendeley_Cite.docx --mendeley-export Library.xml
+    py citeranto.py to-mendeley Draft.docx Cited_with_Mendeley_Cite.docx --keep-document-data
+
+
+to-word   Zotero, EndNote, Mendeley or Citavi citations -> Word's own citations
+-----------------------------------------------------------------------------
+  py citeranto.py to-word DOCUMENT [options]
+
+  DOCUMENT   the Word file with Zotero, EndNote (formatted by EndNote), Mendeley or Citavi citations
+
+  Writes DOCUMENT_Word.docx: Word citations (References > Insert Citation), the references in the
+  document's source list (References > Manage Sources), and Word's bibliography. Open it in Word and
+  choose a style under References > Style (if it is chosen already: Ctrl+A, then F9). Word has 17
+  source types and a dozen styles; abstracts, keywords, series, journal abbreviations and italics
+  inside titles are not kept, and the references are no longer linked to a reference manager.
+  The run lists what each reference loses.
+
+  Options
+  --no-uncited   leave out the references shown only in the bibliography (by default they go into
+                 Word's source list, whose sources Word's bibliography lists)
+  --check        check only; write no files
+  --out FILE     name of the converted document (default: DOCUMENT_Word.docx)
+  --debug        on an unexpected error, show the full Python error
+
+  Example:
+    py citeranto.py to-word Draft.docx
+
+
+compare   compare the bibliographies and citations of two Word files
+---------------------------------------------------------------------
+  py citeranto.py compare DOCUMENT OTHER [--all]
+
+  DOCUMENT   the first Word file, for example the original
+  OTHER      the second Word file, for example the converted one after EndNote or Zotero formatted it
+  --all      show every difference, not only the first ones
+  --debug    on an unexpected error, show the full Python error
+
+  Writes DOCUMENT_compare.txt (replaced each time).
+
+  Example:
+    py citeranto.py compare Draft.docx Draft_EndNote.docx
+
+
+inspect   show what is in a Word file
+-------------------------------------
+  py citeranto.py inspect DOCUMENT
+
+  Lists the citations, bibliographies and references found, and problems such as Track Changes,
+  citations that were not updated (with their likely reason and what to do), or citations from
+  managers this tool cannot read. Writes nothing.
+  --debug    on an unexpected error, show the full Python error
+
+
+Files written (next to the Word file; an existing file is never replaced: _2, _3 ... are added)
+---------------------------------------------------------------------------------------------
+  Draft_EndNote_import.xml          to-endnote, step 1: import this into EndNote
+  Draft_EndNote.docx                to-endnote, step 2: the converted document
+  Draft_EndNote_report.txt          to-endnote: what was done and what to check
+  Draft_EndNote_journal_terms.txt   to-endnote: journal abbreviations for EndNote's Journals term list
+  Draft_Zotero.docx                 to-zotero: the converted document
+  Draft_Zotero_import.json          to-zotero: references to import into Zotero
+  Draft_Zotero_tags.js              to-zotero --tags: the tag script
+  Draft_Zotero_report.txt           to-zotero: what was done and what to check
+  Draft_Mendeley.docx               to-mendeley: the converted document
+  Draft_Mendeley_import.xml         to-mendeley: references to import into Mendeley (EndNote XML)
+  Draft_Mendeley_report.txt         to-mendeley: what was done and what to check
+  Draft_Word.docx                   to-word: the converted document
+  Draft_Word_report.txt             to-word: what was done and what to check
+  Draft_compare.txt                 compare: the full comparison
+
+
+Exit codes (for scripts)
+------------------------
+  0   done
+  3   to-endnote step 1 done: import the file into EndNote, then run step 2
+  1   stopped; the message says why and what to do
+  2   the command was typed wrongly

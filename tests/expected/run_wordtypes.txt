@@ -1,0 +1,42 @@
+== Word source types, every field: what Citeranto reads, and what each import file holds
+inspect: exit 0 | 17 citations (Word 17); 0 bibliographies
+to-zotero: exit 0 | Written: w_Zotero.docx | Written: w_Zotero_import.json (17 references not linked to your Zotero library)
+to-endnote: exit 3 | Written: w_EndNote_import.xml (17 references: Artwork 1, Book 1, Book Section 1, Case 1, Conference Proceedings 1, Film
+to-mendeley: exit 0 | Written: w_Mendeley.docx (17 Mendeley Cite citations) | Written: w_Mendeley_import.xml (17 references not linked to your Mendeley library, in EndNote XML: Book 1, Book Section
+ArticleInAPeriodical: CSL article-magazine | Zotero magazineArticle | EndNote Magazine Article | Mendeley Magazine Article
+Art: CSL graphic | Zotero artwork | EndNote Artwork | Mendeley Web Page
+Book: CSL book | Zotero book | EndNote Book | Mendeley Book
+BookSection: CSL chapter | Zotero bookSection | EndNote Book Section | Mendeley Book Section
+Case: CSL legal_case | Zotero case | EndNote Case | Mendeley Case
+ConferenceProceedings: CSL paper-conference | Zotero conferencePaper | EndNote Conference Proceedings | Mendeley Conference Proceedings
+DocumentFromInternetSite: CSL webpage | Zotero webpage | EndNote Web Page | Mendeley Web Page
+ElectronicSource: CSL document | Zotero document | EndNote Generic | Mendeley Generic
+Film: CSL motion_picture | Zotero videoRecording | EndNote Film or Broadcast | Mendeley Film or Broadcast
+InternetSite: CSL webpage | Zotero webpage | EndNote Web Page | Mendeley Web Page
+Interview: CSL interview | Zotero interview | EndNote Personal Communication | Mendeley Generic
+JournalArticle: CSL article-journal | Zotero journalArticle | EndNote Journal Article | Mendeley Journal Article
+Misc: CSL document | Zotero document | EndNote Generic | Mendeley Generic
+Patent: CSL patent | Zotero patent | EndNote Patent | Mendeley Patent
+   Mendeley file  not there: CountryRegion
+Performance: CSL document | Zotero document | EndNote Generic | Mendeley Generic
+Report: CSL report | Zotero report | EndNote Report | Mendeley Report
+SoundRecording: CSL song | Zotero audioRecording | EndNote Music | Mendeley Web Page
+== the same file through Zotero and back to Word's own citations
+to-word wz.docx: exit 0 | Written: wz_Word.docx (17 Word citations; 17 new sources in its source list)
+ArticleInAPeriodical     back as ArticleInAPeriodical     not there: PatentNumber
+Art                      back as Art                      not there: PatentNumber
+Book                     back as Book                     not there: PatentNumber, PublicationTitle
+BookSection              back as BookSection              not there: PatentNumber
+Case                     back as Case                     not there: Publisher, ThesisType
+ConferenceProceedings    back as ConferenceProceedings    not there: PatentNumber
+DocumentFromInternetSite back as DocumentFromInternetSite not there: PatentNumber
+ElectronicSource         back as Misc                     not there: PatentNumber
+Film                     back as Film                     not there: PatentNumber, PublicationTitle
+InternetSite             back as DocumentFromInternetSite not there: PatentNumber
+Interview                back as Interview                not there: PatentNumber
+JournalArticle           back as JournalArticle           not there: PatentNumber
+Misc                     back as Misc                     not there: PatentNumber
+Patent                   back as Patent                   not there: PublicationTitle, Publisher
+Performance              back as Misc                     not there: PatentNumber
+Report                   back as Report                   not there: PublicationTitle
+SoundRecording           back as SoundRecording           not there: Performer

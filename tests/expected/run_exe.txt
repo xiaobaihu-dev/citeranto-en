@@ -1,0 +1,65 @@
+compiled: True
+--- double-click (.pyw files open with Python)
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- a Word file dropped onto it (Explorer quotes the path)
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto.pyw | arguments: "D:\My papers\论文 draft (2).docx" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- .pyw files open in an editor, not Python: the "pyw" launcher
+asks which program opens .pyw files: C:\Program Files\Editor\editor.exe
+start pyw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- started from a console without quotes, with a file; no .pyw program
+asks which program opens .pyw files: (none)
+start pyw.exe | arguments: "<folder>\start_citeranto.pyw" D:\a.docx | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- Python started through the .pyw program quits at once: the next ways are tried
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pyw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pythonw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 0
+--- every way quits at once: the user is told what was tried
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pyw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+start pythonw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+message box [Citeranto] OK: Citeranto could not start Python. Tried:
+- the program that opens .pyw files: started, but quit at once (exit code 1)
+- pyw.exe (Python launcher): started, but quit at once (exit code 101)
+- pythonw.exe: started, but quit at once (exit code 1)
+
+Double-click start_citeranto.pyw instead. To see Python's error message, open Command Prompt and type:
+
+py "<folder>\start_citeranto.pyw"
+exit code 1
+--- start_citeranto.pyw showed its own message (exit code 3): nothing more
+asks which program opens .pyw files: C:\Windows\pyw.exe
+start <folder>\start_citeranto.pyw | arguments: (none) | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> quits at once
+exit code 1
+--- no Python; the user clicks Yes
+asks which program opens .pyw files: (none)
+start pyw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+start pythonw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+message box [Citeranto] Yes/No: Citeranto needs Python 3.8 or later, and Python was not found on this computer.
+
+Open the Python download page now? Install Python, then double-click citeranto.exe again.
+  clicked: Yes
+start https://www.python.org/downloads/ | arguments: (none) | folder: (none) | no dialogs: yes, wait: yes, watch: yes -> keeps running
+exit code 1
+--- no Python; the user clicks No
+asks which program opens .pyw files: (none)
+start pyw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+start pythonw.exe | arguments: "<folder>\start_citeranto.pyw" | folder: <folder> | no dialogs: yes, wait: yes, watch: yes -> not found
+message box [Citeranto] Yes/No: Citeranto needs Python 3.8 or later, and Python was not found on this computer.
+
+Open the Python download page now? Install Python, then double-click citeranto.exe again.
+  clicked: No
+exit code 1
+--- start_citeranto.pyw is not next to it (e.g. opened inside the .zip)
+message box [Citeranto] OK: start_citeranto.pyw was not found next to citeranto.exe.
+
+Keep citeranto.exe, start_citeranto.pyw and citeranto.py together in one folder. If you opened citeranto.exe inside a .zip file, extract the .zip first (right-click it > Extract All), then double-click citeranto.exe in the new folder.
+exit code 1

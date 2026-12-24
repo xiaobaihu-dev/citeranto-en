@@ -1,0 +1,23 @@
+exit 0
+Citeranto <version> - to-zotero
+Document: en.docx
+  3 citations (EndNote 3); 1 bibliography
+  3 different references cited
+  Note: reading EndNote citations is new; please check the converted document.
+  Note: Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import file holds every reference: importing it would duplicate the ones you already have. Give the database (--zotero-db, or "Zotero database" in the window; Zotero shows its folder under Settings > Advanced > Files and Folders), or a CSL JSON export of your library.
+  Note: 3 EndNote citations have different text in Word from what EndNote last wrote (citation 1 shows "1", EndNote wrote "(X)"). Likely reason: they were edited by hand in Word, or the document was not refreshed after a change (for example a new style or edited references). The conversion rebuilds citations from their reference data, so hand edits are not kept.
+  Note: EndNote does not keep the Abstract, Notes and Research Notes fields in Word documents, so the references from EndNote citations come without them. To have them in Zotero, export the EndNote library as XML (File > Export), import that file into Zotero (File > Import), and run this again: the citations are then linked to those Zotero items.
+Written: <work>/endnote/a/en_Zotero.docx
+Written: <work>/endnote/a/en_Zotero_import.json (3 references not linked to your Zotero library)
+Next: open the new file in Word and click Zotero > Refresh; choose a style when asked.
+      The citations work without your library (Zotero uses the data stored in them). To link them to your Zotero items, give Zotero's database and run again; import the .json file only for references that Zotero does not have, or it makes duplicates.
+Report saved: <work>/endnote/a/en_Zotero_report.txt
+
+1 zotero [('article-journal', 'Ribbon tying by hand in Example', '25', 'see ', ', fig. 2', False, ['urn:citeranto:9ecae7bcf77a'])]
+2 zotero [('webpage', 'Online Sticker Index', '', '', '', False, ['urn:citeranto:a8650b548286']), ('chapter', 'Pencil repair', '', '', '', True, ['urn:citeranto:c245d98ca8bd'])]
+3 zotero [('article-journal', 'Ribbon tying by hand in Example', '', '', '', False, ['urn:citeranto:9ecae7bcf77a'])]
+bibliographies: [('zotero', {'uncited': [], 'omitted': [], 'custom': []})]
+visible text kept: ['1', '2,3', '1', '{Bibliography}'] | superscript kept: 2
+itemData 1: {"type": "article-journal", "title": "Ribbon tying by hand in <i>Example</i>", "author": [{"family": "Smith", "given": "Jane"}, {"family": "van den Burg", "given": "Anna"}], "container-title": "Pencils and Ribbons", "volume": "12", "issue": "3-4", "page": "34-56", "issued": {"date-parts": [[2020]]}, "DOI": "10.1000/a", "id": "citeranto-9ecae7bcf77a"}
+itemData 2: {"type": "webpage", "title": "Online Sticker Index", "author": [{"literal": "ONSI"}], "container-title": "Example Stationers, Exampletown", "issued": {"date-parts": [[2023]]}, "URL": "https://index.example.org/", "id": "citeranto-a8650b548286"}
+itemData 3: {"type": "chapter", "title": "Pencil repair", "author": [{"family": "Lee", "given": "Kim"}], "editor": [{"family": "Novik", "given": "Ivan"}], "container-title": "Boxmaking handbook", "page": "1-20", "issued": {"date-parts": [[2019]]}, "id": "citeranto-c245d98ca8bd"}

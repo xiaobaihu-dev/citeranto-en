@@ -1,0 +1,36 @@
+================ without Zotero's database
+exit 0
+   Note: Ferreira 2018 "Register of Paper Sizes": version "4th" is written as "4" (EndNote keeps the version in its Edition field, where an earlier conversion added the ending).
+   Note: Zotero's database (zotero.sqlite) was not found, so the citations cannot be linked to the items already in your Zotero library, and the import file holds every reference: importing it would duplicate the ones you already hav
+   Written: <work>/zlink/paper_Zotero_import.json (7 references not linked to your Zotero library)
+   The citations work without your library (Zotero uses the data stored in them). To link them to your Zotero items, give Zotero's database and run again; import the .json file only for references that Zotero does not have, or it mak
+import file: 7 references; CSL types: article-journal, book, article-journal, webpage, dataset, book, article-journal
+every type is one Zotero's CSL JSON import accepts: True
+the Computer Program: {"type": "book", "publisher": "Zenodo", "DOI": "10.5555/zl.6"} | Extra starts with: type: software
+the dataset version: 4
+================ the library as read from the database
+   groups/777/items/GRPA0001 | Lab | article-journal | Pencil making in small numbers | [[2020]] | Box Journal
+   groups/777/items/GRPC0004 | Lab | article-journal | Ribbon boxes and stickers | [[2022]] |
+   users/4242/items/USRB0002 | My Library | book | Pencils of the World | [[2019]] |
+   users/4242/items/USRC0003 | My Library | article-journal | Ribbon boxes and stickers | [[2022]] |
+   users/4242/items/USRD0005 | My Library | webpage | Sticker List Online (archive) | [[2023]] | Sticker Trust
+================ with Zotero's database
+exit 0
+   Zotero database: <work>/zlink/Zotero data/zotero.sqlite (5 items)
+   Linked to Zotero items: 4 of 7 (found by DOI 2, title and year 1, import marker 1)
+   Note: EndNote does not keep the Abstract, Notes and Research Notes fields in Word documents, so the references from EndNote citations come without them. To have them in Zotero, export the EndNote library as XML (File > Export), im
+   Written: <work>/zlink/paper_Zotero_2.docx
+   Written: <work>/zlink/paper_Zotero_import_2.json (3 references that the Zotero library does not have yet)
+   To add the 3 missing references to Zotero: in Zotero's left pane first click "My Library" (it holds most of this document's references), since Zotero imports into the library that is selected; then File > Import, choose the .json
+   Pencil making in small numbers   -> groups/777/items/GRPA0001
+   Pencils of the World             -> users/4242/items/USRB0002
+   Ribbon boxes and stickers        -> users/4242/items/USRC0003
+   Sticker List Online              -> users/4242/items/USRD0005
+   Register of Paper Sizes          -> urn:citeranto:2d1dfc71d995
+   stickcheck: a sticker checker    -> urn:citeranto:c15d40700f09
+   Keys in the trash                -> urn:citeranto:0bcbfc28e8d6
+import file now: Register of Paper Sizes, stickcheck: a sticker checker, Keys in the trash
+the database file itself is unchanged: True
+================ Zotero's data folder from its settings (prefs.js)
+   Zotero database: <work>/zlink/Zotero data/zotero.sqlite (5 items)
+   Linked to Zotero items: 4 of 7 (found by DOI 2, title and year 1, import marker 1)

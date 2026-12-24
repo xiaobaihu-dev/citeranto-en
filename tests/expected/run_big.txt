@@ -1,0 +1,8 @@
+prepare: <t> s 3
+convert: <t> s 0
+Found in the library: 299 of 299 (299 by import marker)
+  All match.
+Journal abbreviations: for 6 journals, the abbreviation in EndNote's Journals term list differs from the one stored in the document. Styles that print abbreviations use the term list:
+  Written: <work>/big/big_EndNote_journal_terms.txt. To use it: in EndNote, Library > Open Term Lists > Journals Term List (Tools menu in older versions); delete these journals; on the Lists tab click Import List and choose this file.
+Written: <work>/big/big_EndNote.docx
+b'Journal 11\tJ. 11\tJ 11\r\nJournal 18\tJ. 18\tJ 18\r\nJournal 29\tJ. 29\tJ 29\r\nJournal 37\tJ. 37\tJ 37\r\nJournal 38\tJ. 38\tJ 38\r\nJourn'
